@@ -11,7 +11,8 @@
   {%- for img in imgs -%}
     {%- assign name = img | strip -%}
     {%- if name != '' -%}
-      <img src="{{ folder | append: '/' | append: name | relative_url }}" alt="" loading="lazy" decoding="async">
+      {%- assign src = folder | append: '/' | append: name | replace: ' ', '%20' -%}
+      <img src="{{ src | relative_url }}" alt="" loading="lazy" decoding="async">
     {%- endif -%}
   {%- endfor -%}
   {%- if type == 'carousel' -%}

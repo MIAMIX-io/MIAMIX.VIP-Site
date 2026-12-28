@@ -16,7 +16,6 @@ _thumbnail: /images/intermia/AD103225.jpg
 Under the bright lights of Chase Stadium, Inter Miami once again delivered what fans have come to expect: football as spectacle. The stands pulsed with music, color, and the unmistakable Miami energy that turns every match into a cultural event. On this night, the city’s biggest star, Lionel Messi, shone with effortless brilliance, guiding his team to a thrilling 3-2 victory over D.C. United.
 
 <!-- SINGLE IMAGE -->
-![Inter Miami vs D.C. United](/images/inter-miami/IMG_6980.jpg)
 
 From the first whistle, it was clear that this wasn’t just a game, it was a show. Celebrities filled the IO boxes, fans waved pink flags, and the rhythm of the drums echoed through the stands. Miami has turned soccer into performance art, and Inter Miami into the hottest ticket in town.
 
@@ -27,14 +26,12 @@ Off the field, the spectacle was just as vivid. Cameras flashed as the stadium f
 Tadeo Allende also added his name to the story of the night, scoring after a genius pass from Messi that sliced through the defense. The celebration that followed, arms outstretched in front of a roaring crowd, was pure Miami: passion, joy, and style.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/inter-miami" images="Untitled-1.png|Untitled.png" cols=2 %}
 
 Messi’s performance not only kept the fans on their feet but also etched another record into MLS history. His 16th game with both a goal and an assist puts him among the league’s elite, yet what truly stands out is the ease with which he turns every match into a masterclass in entertainment.
 
 As the scoreboard lit up 3-2, the crowd refused to leave. Music blared, pink smoke filled the air, and fans chanted Messi’s name long after the final whistle. Victory in Miami isn’t just about three points, it’s about emotion, connection, and the shared thrill of witnessing greatness live.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/inter-miami" images="Untitled (3).png|Untitled (2).png" cols=2 %}
 
 Inter Miami has become more than a team; it’s a global brand, a lifestyle, and a weekly reminder that in this city, football is fashion, art, and celebration rolled into one. And as long as Messi keeps dazzling under the Florida lights, the Miami show will go on, brighter, louder, and more unforgettable each.
 

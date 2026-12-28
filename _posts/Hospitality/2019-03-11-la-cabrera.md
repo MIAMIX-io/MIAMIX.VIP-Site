@@ -30,16 +30,13 @@ The new location at 3250 Buena Vista Blvd #124, Midtown Miami, joins the already
 In addition to its presence in Argentina and the United States, La Cabrera has expanded its concept globally, with restaurants in Chile, Colombia, Mexico, Peru, Paraguay, the Philippines, and Spain, bringing its unique grilling style to diners from different cultures. Each location maintains the original essence, but adapts to the local environment and tastes, without losing authenticity.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/hospitality" images="cabr-63-574x1024.jpg|cab1-1024x576.jpg|cabr-57-570x1024.jpg" cols=2 %}
 
 The brand has also reached major international airports, bringing its flavors to travelers around the world. Its airport terminal locations offer customized versions of its signature dishes, allowing the La Cabrera experience to be enjoyed even while in transit.
 
 With each new opening, La Cabrera reaffirms its commitment to quality, passion for meat, and hospitality. The experience revolves not only around flavor, but also family values, respect for tradition, and dedication to the details that transform a meal into an unforgettable memory.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/hospitality" images="cabr-30-560x1024.jpg|cabr-44-573x1024.jpg|cabr-67-565x1024.jpg" cols=2 %}
 
 [lacabreramiami.com](https://lacabreramiami.com/)
 
 <!-- SINGLE IMAGE -->
-![Hospitality Logos](/images/hospitality/Hospitality_Logos-3.png)

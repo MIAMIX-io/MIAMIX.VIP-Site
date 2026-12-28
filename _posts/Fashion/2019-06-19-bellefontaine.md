@@ -30,6 +30,6 @@ Sandee also emphasized the importance of facial massage and the time dedicated t
 Among the special guests was Cristhian Gassmann, who didn't hide his enthusiasm: "I loved the event. In addition to the beautiful gifts—the men's skincare line and an Italian leather toiletry bag—Sandy gave us valuable tips for improving your skincare routine.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/fashion" images="Stef-ok-2.jpg|mb2-ar-creativo.jpg|Stef-ok1.jpg|tom-ford-ar-creativo.jpg|az223.jpg|mb-ar-creativo.jpg" cols=3 %}
+{% include gallery.html folder="/images/fashion" images="mb2-ar-creativo.jpg" cols=3 %}
 
 As a grand finale, Tom Ford presented the relaunch of his iconic fragrance, Black Orchid, with its signature floral and spicy scent that has taken the luxury world by storm. Guests were able to experience this new release for the first time and try it firsthand, completing the experience with a touch of haute perfumery.

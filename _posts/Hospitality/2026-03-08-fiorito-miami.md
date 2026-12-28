@@ -46,4 +46,3 @@ It's the kind of place where you can show up in your casual best, enjoy incredib
 At MIAMIX, we're all about helping you discover the best spots in Miami, and Fiorito definitely earns a spot on that list. It's the kind of restaurant that reminds you why Miami's food scene is so special: diverse, passionate, and always delicious. So next time you're wondering where to eat, give Fiorito a shot. Whether you're meeting up with friends, taking someone special out, or just treating yourself to a great meal, you won't be disappointed. The fire grilled meats alone are worth the trip, but stick around for the full experience and you'll be glad you did.
 
 <!-- SINGLE IMAGE -->
-![Fiorito Miami logo](/images/hospitality/FioritoMiami_logo.jpg)

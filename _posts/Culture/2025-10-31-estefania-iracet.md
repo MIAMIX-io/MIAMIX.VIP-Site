@@ -35,6 +35,6 @@ Estefanía's magic lies in her ability to make everything fit together perfectly
 However, beyond her role as a businesswoman and producer, Estefanía has demonstrated a remarkable ability to connect with people. Her charisma, empathy, and unique style have earned her the respect of colleagues and artists, making her a key figure in the music industry. Her life isn't just about work; it's a blend of passion for music, love for her family, and unwavering dedication to her projects.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/culture" images="a1a-1024x836.jpg|a6a-1024x796.jpg|a4a-891x1024.jpg|a7a-1024x667.jpg|a5a-1024x796.jpg|a3a-884x1024.jpg" cols=3 %}
+{% include gallery.html folder="/images/culture" images="a5a-1024x796.jpg" cols=3 %}
 
 [@stefiracet](https://www.instagram.com/stefiracet/?hl=en)

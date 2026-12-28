@@ -42,6 +42,5 @@ Regarding the pandemic, she was clear: “I learned a lot of things. If someone 
 With a bright future ahead, María José is already preparing her next tour, which will take her to the West Coast of the United States and several Latin American countries in September. With the same passion that drove her since she was a child, she continues to demonstrate that, with or without a band, the stage always was and always will be her natural place.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/culture" images="LAJOSA1D3-819x1024.jpg|LAJOSA5-1024x684.jpg|LAJOSA1-1024x684.jpg" cols=2 %}
 
 Thanks to the [Latiniconos agency](https://www.latiniconos.com/), we had access to this exclusive interview with María José. We also thank the [Artketing Studios](https://artketingstudios.com/) filming space for providing the perfect setting for this production.

@@ -32,7 +32,7 @@ This event was made possible thanks to the unconditional support of Bertha M. Mo
 To learn more about this valuable work, you can visit [www.supremetwins.org](http://www.supremetwins.org/) or follow the foundation on Instagram at [@supreme_twins_foundation](https://www.instagram.com/supreme_twins_foundation). Because when music becomes a bridge, what emerges is pure transformation.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/culture" images="tw005.jpg|tw004.jpg|tw007.jpg|tw002.jpg|tw003.jpg|tw006.jpg" cols=3 %}
+{% include gallery.html folder="/images/culture" images="tw004.jpg" cols=3 %}
 
 <!-- SINGLE IMAGE -->
 ![Supreme Twins Foundation](/images/culture/Supreme Twins Foundation.webp)

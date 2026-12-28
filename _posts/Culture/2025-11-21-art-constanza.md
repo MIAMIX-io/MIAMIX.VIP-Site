@@ -18,13 +18,11 @@ In the vibrant framework of the Ibero American Film Festival Miami, the local ar
 
 ## From text to truth
 
-![Event presentation](/images/culture/d0a99966-5b62-486d-bbea-b1c79a3bd819.JPG)
 
 The evening was organized by We Art Foundation, which brought together artists, filmmakers, students and art lovers for a meeting that combined literature, film and collective reflection. The event also included a special screening of Después del Final, followed by an exclusive Q&A with its director Pablo César and part of the cast, creating an intimate atmosphere where the audience could dialogue directly about creative processes and artistic sensibilities.
 
 ---
 
-{% include gallery.html folder="/images/culture" images="ba2d0f86-f16b-4fe9-a90c-bc6339d96917.JPG|b2dee0e1-ca20-46ad-93c1-b1810d67edde.JPG|a0669181-97e3-49ca-920d-c30c1ebdc33e.JPG|eab2bbad-bd7c-4dec-a1c1-903e93210643.JPG|d49e6934-1b7a-4963-aad4-b344b97eb71f.JPG" cols=5 %}
 
 ---
 
@@ -38,7 +36,6 @@ With years of experience on stage and in international workshops, Espejo develop
 
 ---
 
-{% include gallery.html folder="/images/culture" images="3ed1cfea-d56f-4b7a-a9f8-dc2eca0ce767.JPG|386d4f45-9aff-4a1f-af68-21024da3e88c.JPG|254bee9e-6f2e-4090-98d2-22e116d6c6ef.JPG|6bf7ebed-962d-41b9-9d4e-d75104459937.JPG|db36ca1c-cdf6-48d5-b069-34fe2ea3864e.JPG" cols=5 %}
 
 ---
 

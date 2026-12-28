@@ -34,12 +34,10 @@ The event was hosted by the charismatic masters of ceremonies, Eileen Cardet and
 Throughout the evening, attendees enjoyed a series of moving presentations and speeches, as well as a charity auction, all aimed at raising funds to continue the foundation's work.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/culture" images="Oscar de Leon Performing.jpg|2. Eileen Cardet y Jorge Hernández durante la presentación.jpeg" cols=2 %}
 
 The gala was not only a success in terms of fundraising, but also reaffirmed the Miami community's commitment to the inclusion, education, and well-being of children and adolescents with disabilities, providing them with the necessary tools to ensure their futures are bright and full of possibilities.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/culture" images="IMG_7099.jpg|Brenda Navarrete.jpg|IMG_7100.jpg|Pedrito Camacho y Elizabeth López.jpg|3. Gloria Ordaz.jpg|19 Alberto Sardiñas.jpg|14. Luciana Tabeni e Ignacio Huergo.jpg|15 Florencia Tabeni y Gabriel Carballada .jpg|18 Julia Alzate.jpg|9. Alegna Cambra.jpg|11.  Nicholas López Morillo y Lucy Morillo.jpeg|13. Celina y Filiberto Ganas con Canas.jpeg|16. Carlos Mejia.jpg|7 Yaima Ortiz.jpeg|1. PRINCIPAL Ilieva y Miguel Valdes con Adamari López.jpg|8. Luis Hoyos, Lena Burke y Juan Chipoco.jpeg|12 - Carlos Anaya.jpg|10.  Lisbet Fernández Viña y Joseph Rodríguez.jpg" cols=3 %}
 
 <!-- SINGLE IMAGE -->
 ![Supreme Twins Foundation](/images/culture/Supreme Twins Foundation.webp)

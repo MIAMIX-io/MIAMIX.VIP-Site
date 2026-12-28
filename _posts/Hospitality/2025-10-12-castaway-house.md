@@ -25,7 +25,7 @@ The Casa Náufrago story began in 2018 with the planting of its first vines, and
 Beyond the technique, Mónica tells us about the passion behind each bottle: *“My relationship with wine is very close. We live this project day by day, from caring for the vine to the moment we share a glass. Each wine is a story born from the earth and transformed into an experience for those who enjoy it.”*
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/hospitality" images="m12-1.jpg|m13-1024x576.jpg|m14-1024x576.jpg|m15.jpg|m16.jpg|m17.jpg" cols=3 %}
+{% include gallery.html folder="/images/hospitality" images="m14-1024x576.jpg" cols=3 %}
 
 Casa Náufrago doesn't limit itself to producing wine: it offers a comprehensive experience that combines the beauty of the landscape, the warmth of the hospitality, and the region's gastronomic richness. Its tastings seek to highlight the harmony between local cuisine and the winery's labels, creating a sensorial journey that honors both tradition and innovation.
 
@@ -34,6 +34,5 @@ Thus, what began as a family dream is now projected as a wine tourism and cultur
 At MIAMIX, we love to experience what we talk about. We'll soon be visiting the Casa Náufrago winery to continue talking with Mónica and learn about this passion and dedication that transforms into wines with a distinct identity.
 
 <!-- SINGLE IMAGE -->
-![Casa Náufrago](/images/hospitality/cn4.png)
 
 [Visit Casa Náufrago](https://www.casanaufrago.com/)

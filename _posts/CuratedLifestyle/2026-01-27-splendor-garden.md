@@ -29,13 +29,11 @@ The afternoon reached an emotional peak with the presentation of the Fairchild I
 
 Notable attendees included Marile Lopez, Tatiana Guiribitey, Lissete Hermida, Adriana Vargas, along with members of the Miami Women Who Rock organization, among other prominent figures from Miami’s fashion, social, and charitable circles.
 
-{% include gallery.html folder="/images/curated" images="IMG_4980.jpeg|IMG_4968.jpeg|IMG_4973.jpeg|IMG_4965.jpeg" cols=2 %}
 
 Throughout the event, guests enjoyed moments of connection, conversation, and celebration, reinforcing Splendor in the Garden’s role as a vital gathering point for like-minded individuals passionate about style with purpose.
 
 Beyond the glamour, the event underscored the powerful role fashion can play in driving positive change, supporting meaningful causes, and strengthening community bonds through shared values and collaboration.
 
-{% include gallery.html folder="/images/curated" images="IMG_4976.jpg" cols=1 %}
 
 Once again, Splendor in the Garden proved to be an essential fixture on Miami’s social calendar - where elegance, community, and charitable impact flourish together in a setting as inspiring as the mission it supports.
 

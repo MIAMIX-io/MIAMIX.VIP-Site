@@ -30,7 +30,7 @@ It is no coincidence that international celebrities have made this place one of 
 Among the most emblematic dishes is the grilled octopus, tender and perfectly seasoned, served on a bed of black bean purée and accompanied by a morita chile sauce that adds depth without overpowering the natural flavors of the sea. The aguachiles, prepared to order with fresh shrimp marinated in citrus juices and green chiles, are an explosion of freshness that awakens all the senses. And for those seeking something more substantial, the chile pasilla crusted ribeye and the slow cooked cochinita pibil are options that have won over even the most demanding palates.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/hospitality" images="Cantina La Veinte_post05.png|Cantina La Veinte_post04.png|TATORE_post03.jpeg" cols=2 %}
+{% include gallery.html folder="/images/hospitality" images="TATORE_post03.jpeg" cols=2 %}
 
 The experience at Cantina La Veinte would not be complete without exploring its exceptional beverage menu. The restaurant's mixologists have created a selection of artisanal cocktails that pay homage to the finest Mexican spirits, with premium mezcals and tequilas combined with fresh ingredients and innovative techniques. Each drink is a celebration in itself, designed to perfectly complement the intense and complex flavors of the food, creating harmonies that elevate the entire gastronomic experience.
 

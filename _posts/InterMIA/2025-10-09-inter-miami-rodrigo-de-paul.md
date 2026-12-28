@@ -25,7 +25,7 @@ In the midfield, De Paul received a standing ovation as he donned the pink numbe
 Tini Stoessel's presence did not go unnoticed. The singer, a Latin pop icon, was close to the fans, signed autographs, and accompanied De Paul on a tour of the facilities. Her image alongside Rodrigo also strengthens Inter Miami's brand in the Hispanic and youth market. This isn't just a sports transfer: it's a cultural alliance.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/inter-miami" images="IMG_7188-819x1024.jpg|IMG_7189.jpg|IMG_7190-819x1024.jpg|IMG_7215.jpg|IMG_7226.jpg|IMG_7227.jpg|IMG_7228.jpg|IMG_7247.jpg|IMG_7249-819x1024.jpg" cols=3 %}
+{% include gallery.html folder="/images/intermia" images="IMG_7188-819x1024.jpg" cols=3 %}
 
 After the impact of his debut, it was time to show his worth on the pitch. De Paul made his Leagues Cup debut against Atlas and completed the 90 minutes with a solid performance: 93% pass accuracy, eight recoveries, and three chances created. Since then, he has appeared in both MLS and Leagues Cup matches, adding one goal and four assists in his first matches, confirming that his adaptation to North American football was immediate.
 
@@ -34,4 +34,3 @@ The midfielder is already making key appearances in the 2025 season: in MLS, he'
 Rodrigo De Paul is no longer just Inter Miami's "new signing," but a key player for the team. His arrival represents much more than a transfer move: he's a symbol of MLS's growth, the club's ambition, and Miami's cultural connection to world football. With the number 7 on his back and the support of his fans, the "Little Engine" has already set Miami in motion for a season that promises to be unforgettable.
 
 [Read More](/rodrigo-de-paul-puts-on-the-pink)
-

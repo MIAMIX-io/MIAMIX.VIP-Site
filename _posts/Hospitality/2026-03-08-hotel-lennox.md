@@ -37,7 +37,6 @@ Thanks to its privileged location, guests can easily explore everything Buenos A
 Lennox Hotel Buenos Aires invites its guests to discover a new way to experience travel, where innovative design, Argentine style, and modern comfort come together to create something beyond imagination. It’s more than a place to stay, it’s an immersion into urban luxury and world-class hospitality in the heart of Buenos Aires.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/hospitality" images="IMG_0051.JPG|IMG_4337.JPG|IMG_4347.JPG|IMG_4348.JPG|IMG_4349.JPG|IMG_4350.JPG|IMG_4353.JPG|IMG_4356.JPG" cols=3 %}
 
 Reservations:
 

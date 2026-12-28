@@ -32,7 +32,7 @@ The Argentine Consulate once again became a meeting point for celebrating nation
 At MIAMIX, we celebrate Valeria Schapira's presence in Miami, the work of Silvina Fuentes, and the support of the Argentine Consulate. These types of initiatives enrich the city's cultural calendar and offer the opportunity to discover books that inspire, excite, and encourage us to continue growing.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/culture" images="IMG_8409-682x1024.jpg|vva9-682x1024.jpg|IMG_8416-682x1024.jpg|vva14-1024x709.jpg|vva12.jpg|vva13-1024x709.jpg" cols=3 %}
+{% include gallery.html folder="/images/culture" images="vva14-1024x709.jpg|vva13-1024x709.jpg" cols=3 %}
 
 [**valeriaschapira.com.ar**](https://valeriaschapira.com.ar/)
 

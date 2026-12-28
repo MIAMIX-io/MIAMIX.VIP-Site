@@ -43,4 +43,3 @@ The service philosophy centers on anticipating and exceeding guest expectations 
 Faena Miami Beach is located at 3201 Collins Avenue, Miami Beach, Florida 33140. Guests can visit the official website at faena.com to explore the full range of accommodations, dining options, and experiences available at this remarkable property. For reservations and inquiries, the hotel can be reached by phone at +1 (305) 534 8800 or by email at reservations@faena.com. Follow Faena on Instagram @faena to discover the latest happenings, special events, and stunning visual glimpses of this extraordinary oceanfront destination where art, culture, and luxury converge to create unforgettable experiences.
 
 <!-- SINGLE IMAGE -->
-![Faena Miami logo](/images/hospitality/Faena_Miami_logo.webp)

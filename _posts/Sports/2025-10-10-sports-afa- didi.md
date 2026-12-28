@@ -23,7 +23,6 @@ This collaboration marks a significant step in AFA’s international expansion a
 The announcement was attended by AFA President Claudio “Chiqui” Tapia and National Team Head Coach Lionel Scaloni, who took part in a press conference alongside DiDi executives. Their presence reaffirmed both institutional and sporting support for a partnership that connects two worlds that inspire and mobilize millions: mobility and football.
 
 <!-- SINGLE IMAGE -->
-![AFA and DiDi event](/images/sports/IMG_9092.png)
 
 During the event, Leandro Petersen, AFA’s Chief Commercial & Marketing Officer, celebrated DiDi’s addition to the Association’s institutional network, emphasizing that the agreement represents “a partnership between global leaders who share values of connection, community, and passion.”
 
@@ -32,13 +31,12 @@ DiDi representatives, in turn, highlighted that being part of the National Team�
 Through this partnership, DiDi will offer exclusive benefits for drivers and passengers during National Team matches, aiming to create unique experiences and bring fans closer to the “Scaloneta” from anywhere in the country or the world.
 
 <!-- SINGLE IMAGE -->
-![AFA and DiDi partnership photo](/images/sports/AFADIDI00450.jpeg)
 
 The agreement is envisioned as a long-term collaboration, featuring special activations, joint campaigns, and experiences that celebrate the values of Argentine football—strengthening the bond between AFA and its global community of supporters.
 
 Special thanks to our colleague Silvina Fuentes for her kind invitation to the event, and to Cecilia Álvarez for coordinating access to the official photographic content.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/sports" images="IMG_9077.PNG|ARG-62.jpeg|ARG-4.jpeg|AFADIDI00002.JPEG|AFADIDI00005.JPEG|AFADIDI00147 (1).JPEG|IMG_9092.JPG|AFADIDI00047.JPEG|After All Productions -5380.jpg|After All Productions -5515.jpg|IMG_9085.PNG|AFADIDI00450.jpg|AFADIDI00147.JPEG|After All Productions -5485.jpg|1FDCF2ED-ED78-41B0-AA30-162C3C3072C9.jpeg|AFADIDI00005.jpg" cols=3 %}
+{% include gallery.html folder="/images/sports" images="IMG_9092.JPG" cols=3 %}
 
 PH: AFTER ALL [@afterallproductions](https://www.instagram.com/afterallproductions/?hl=en)

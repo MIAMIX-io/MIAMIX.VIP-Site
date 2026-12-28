@@ -19,7 +19,7 @@ From the moment guests arrived, the atmosphere reflected a careful balance of be
 
 At the heart of the afternoon was the mission of Angels for Humanity, an organization dedicated to uplifting underserved children through initiatives focused on education, healthcare, and essential resources. Tea for a Cause serves as an extension of that work, offering a platform where community and philanthropy intersect in a meaningful way.
 
-Guests enjoyed delectable bites and champagne as the experience unfolded with a refined sense of ease and intention. A highlight of the afternoon was the fashion presentation by 【entity-Giannina Azar¦canonical_name=Giannina Azar】, whose designs brought an added layer of artistry and sophistication to the event, seamlessly complementing the theme and elevating the overall experience.
+Guests enjoyed delectable bites and champagne as the experience unfolded with a refined sense of ease and intention. A highlight of the afternoon was the fashion presentation by Giannina Azar, whose designs brought an added layer of artistry and sophistication to the event, seamlessly complementing the theme and elevating the overall experience.
 
 Each element was thoughtfully integrated, allowing the event to flow naturally while maintaining a clear sense of purpose. Guests were not only present for the experience, but engaged in the impact behind it.
 
@@ -32,3 +32,5 @@ In a city known for its vibrant social calendar, Tea for a Cause continues to st
 As the event concluded, what remained was a sense of alignment between elegance and impact, an experience that reflected the values of Angels for Humanity and the community it continues to inspire.
 
 Photography by [@geidisfundoraphotography](https://www.instagram.com/geidisfundoraphotography/)
+
+{% include gallery.html folder="/images/curated" images="Tea01.png|Tea02.png|Tea03.png|20260426-0T0A0093.jpg|20260428_033737_020_0.jpg" cols=3 %}

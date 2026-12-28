@@ -23,12 +23,11 @@ The opening goal came early, in the 17th minute, with a brilliant free kick. Whi
 Nashville, who were riding a 15-match unbeaten streak, responded early in the second half. Andy Najar sent in a perfect cross from the right, and Hany Mukhtar burst through the center backs to equalize with a header. The silence in the stadium was momentary, as the script still had Messi's final act in store.
 
 <!-- SINGLE IMAGE -->
-![Messi](/images/inter-miami/IMG_6985.jpg)
+![Messi](/images/intermia/IMG_6985.jpg)
 
 With that goal, Messi reached a record five consecutive matches scoring at least two goals in MLS. He also tied Josef Martínez and Sam Surridge for the league's all-time scoring record. At 38, he proves he's still the tournament's most influential player. And in Miami, every game he plays is a spectacle.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/inter-miami" images="inter1-25.jpg|inter-2-25.jpg|INTER-3-25.jpg|INTER-4-25.jpg|INTER-5-25.jpg|INTER-8.jpg|INTER-9-25.jpg|INTER-10-25.jpg" cols=3 %}
 
 Javier Mascherano, in a press conference, praised the team's performance and made it clear that he has complete confidence in the veterans. "As long as the greats are doing well, I'll die for the greats," said the coach, also highlighting the efforts of Luis Suárez and Sergio Busquets in a demanding match against a rival who was on the rise.
 

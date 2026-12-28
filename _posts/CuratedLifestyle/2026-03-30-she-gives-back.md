@@ -31,7 +31,7 @@ Throughout the day, attendees were encouraged not only to shop, but to engage. C
 
 As a featured special guest, the experience offered a unique and intimate glimpse into the intention behind S.H.E. Gives Back and the meaningful connections it fosters.
 
-{% include gallery.html folder="/images/curated" images="IMG_0583.JPG|IMG_5786.jpg|IMG_5785.jpg|df56cb12-7028-4f8b-aefa-d8e505887400.jpg|IMG_5784.jpg|2a06541c-817c-4d7d-93ac-065690973f2a.jpg" cols=3 %}
+{% include gallery.html folder="/images/curated" images="IMG_5786.jpg" cols=3 %}
 
 S.H.E. Gives Back also highlights the growing shift within the fashion industry toward conscious consumerism. Today’s consumers are increasingly seeking brands and experiences that reflect their values, and initiatives like this answer that call. They serve as a reminder that fashion can be a force for good when approached thoughtfully.
 

@@ -23,7 +23,6 @@ The big surprise was a new mural in Wynwood, a stunning work of art created by J
 Just days before the start of the 2025 season, hundreds of fans gathered to share their memories with the team. Among the players in attendance were Fafa Picault [@fafapicault](https://www.instagram.com/fafapicault/?hl=en), one of the recent signings, and Benjamin Cremaschi [@benjacremaschi](https://www.instagram.com/benjacremaschi/?hl=en), a local talent who couldn't hide his excitement upon seeing his face on the mural.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/inter-miami" images="INTER3-753x1024.jpg|INTER2-753x1024.jpg|INTER1-753x1024.jpg|INTER4-1024x682.jpg|AX3-1024x673.jpeg|INTER5-1024x682.jpg" cols=3 %}
 
 “It's incredible to be here. I was born and raised in Miami… Seeing my face on a mural in such an iconic part of the city is a dream. The jersey is spectacular; the pink represents Miami so well,” Cremaschi said.
 

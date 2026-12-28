@@ -21,17 +21,14 @@ There are experiences that transform the way we look at the sea. That's how our 
 Rhapsody of the Seas captivates at first sight. With spacious decks inviting you to contemplate the horizon, pools, jacuzzis, terraces, and panoramic lounges, every corner of the ship combines classic elegance with modern comfort. Its luminous atriums, adorned with artwork and glass structures, create an atmosphere where relaxation and sophistication go hand in hand.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/travel" images="IMG_4717.jpg|IMG_5265.jpeg|IMG_5275.jpeg" cols=2 %}
 
 The experience reached its most interesting point when we entered the ship's main kitchens, a true beating heart. There, among aromas and metallic sounds, we observed hundreds of chefs working in perfect synchrony. Every dish, every freshly baked bread, every sauce prepared from scratch, is part of a culinary machine that never stops, not even on the high seas.
 
 <!-- SINGLE IMAGE -->
-![Rhapsody of the Seas Kitchen](/images/travel/IMG_5026.jpeg)
 
 Guided by one of Royal Caribbean's head chefs, we discovered the secrets that make this daily gastronomic spectacle possible, cooking while the ship moves and planning every detail with Swiss watch precision.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/travel" images="IMG_9911.jpg|IMG_4743.png" cols=2 %}
 
 Built in 1997 under the Bahamas flag, Rhapsody of the Seas belongs to Royal Caribbean's distinguished Vision Class. At 279 meters in length, with 11 decks and capacity for 2,400 passengers, it combines timeless design with modern technology. Its ample public spaces, the windows that flood each deck with natural light, and its warm décor make it a sea classic that maintains its charm intact.
 

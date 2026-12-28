@@ -21,7 +21,6 @@ Caribbean Airlines, the national airline of Trinidad and Tobago, has established
 The airline's U.S. route network is strategically designed to serve both the large Caribbean diaspora living in America and tourists seeking tropical getaways. Caribbean Airlines currently operates flights to several key U.S. gateways, including New York's John F. Kennedy International Airport, Miami International Airport, Fort Lauderdale-Hollywood International Airport, and Orlando International Airport. These destinations were carefully selected based on demand from Caribbean communities and vacation travelers, making it easier for families to stay connected and for American tourists to explore the diverse islands of the Caribbean region.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/travel" images="Caribbean Airlines_post01.jpeg|Caribbean Airlines_post02.webp" cols=2 %}
 
 One of Caribbean Airlines' competitive advantages in the U.S. market is its commitment to providing authentic Caribbean hospitality in the skies. Passengers on flights to the United States can enjoy complimentary meals featuring Caribbean inspired cuisine, generous baggage allowances that accommodate travelers carrying gifts and goods between countries, and entertainment systems loaded with Caribbean music and content. This cultural touch distinguishes Caribbean Airlines from larger international carriers and creates a unique flying experience that begins the moment passengers board the aircraft.
 

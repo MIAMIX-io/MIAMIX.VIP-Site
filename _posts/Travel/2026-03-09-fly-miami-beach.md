@@ -14,7 +14,6 @@ _thumbnail: /images/travel/IMG_6335_0.jpeg
 ---
 
 <!-- SINGLE IMAGE -->
-![Fly Miami Beach](/images/travel/FlyMiami_cover.jpg)
 
 Fly Miami Beach feels like the kind of experience you only truly understand once you are strapped in, headset on, watching the city shrink beneath you as an airplane or helicopter lifts off and turns South Florida into a living postcard.
 

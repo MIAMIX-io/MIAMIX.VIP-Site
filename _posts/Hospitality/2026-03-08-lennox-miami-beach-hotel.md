@@ -42,7 +42,6 @@ The hotel reflects Miami Beach's evolution as a destination. Once known primaril
 For travelers seeking a boutique hotel experience in Miami Beach, Lennox provides a compelling option. It combines design sensibility with practical comfort, location with tranquility, and service with autonomy. The result is a hotel that enhances the experience of being in Miami Beach rather than competing with it.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/hospitality" images="Lennox_MBpost05.jpeg|Lennox_MBpost06.jpeg|Lennox_MBpost07.jpeg|Lennox_MBpost08.jpeg" cols=2 %}
 
 The atmosphere at Lennox Miami Beach encourages guests to engage with the city on their own terms. Whether visiting for business, leisure, or a combination of both, the hotel provides a foundation that supports exploration while offering a comfortable place to return to at the end of the day.
 
@@ -51,4 +50,3 @@ Ultimately, Lennox Miami Beach succeeds by focusing on what matters: thoughtful 
 For reservations and inquiries, visit the hotel's website at [www.lennoxhotels.com](https://www.lennoxhotels.com) or follow them on Instagram @lennoxmiamibeach. Guests can also reach the hotel directly via email at [reservations@lennoxmiamibeach.com](mailto:reservations@lennoxmiamibeach.com) or by phone at +1 (305) 532 2191 to arrange their stay.
 
 <!-- SINGLE IMAGE -->
-![Lennox Miami Beach logo](/images/hospitality/logo-web-oscuro.png)

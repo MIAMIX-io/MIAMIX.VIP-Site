@@ -25,20 +25,18 @@ The complex will be dedicated not only to high-performance training but also to 
 Two days later, on June 15, the AFA hosted another significant event at Chase Stadium in Fort Lauderdale. In collaboration with Más+, the health drink promoted by Lionel Messi, a family event was held in celebration of Father's Day, bringing together sports figures, brand representatives, and federation officials in a relaxed and festive atmosphere.
 
 <!-- SINGLE IMAGE -->
-![AFA office in Miami](/images/sports/MIA_AFA4_OFFICE_DAV6-1024x576.jpg)
 
 As a special part of the celebration, the Miamix team was invited by the organization, actively participating in the activities and sharing the experience with leading figures in Argentine soccer.
 
 These actions take place in an unbeatable context for soccer in Miami, a city that will be key to the 2026 World Cup with seven scheduled matches, including a quarterfinal and the third-place playoff. It will also host the 2025 Club World Cup, further positioning the city as a hub for international soccer.
 
 <!-- SINGLE IMAGE -->
-![AFA in Miami](/images/sports/afa-f2-683x1024.jpg)
 
 Through concrete investments, high-impact collaborations, and a national identity that transcends borders, the AFA reaffirms its role as one of the most dynamic federations on the planet.
 
 In its dual role as world champion and ambassador of Argentine soccer, its presence in Miami is much more than symbolic: it is a firm commitment to the future of the sport globally.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/sports" images="afa-f1-683x1024.jpg|afa-f3-683x1024.jpg|MIA_AFA_OFFICE_DAV6-1024x576.jpeg|MIA_AFA4_OFFICE_DAV6-1024x576.jpg" cols=2 %}
+{% include gallery.html folder="/images/sports" images="afa-f1-683x1024.jpg" cols=2 %}
 
 PH: Nanker Benavides [@nanker.art](https://www.instagram.com/nanker.art/)

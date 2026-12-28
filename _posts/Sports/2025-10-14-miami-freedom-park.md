@@ -20,7 +20,6 @@ At the heart of Miami Freedom Park will be a 25,000-seat soccer-specific stadium
 Beyond the pitch, Miami Freedom Park will span 131 acres with restaurants, shops, offices and a hotel. The design aims to turn the area into an all-day destination for residents and visitors, not just on match days. A highlight is the creation of the Jorge Mas Canosa Park, a 58-acre public green space that will bring new life and recreation opportunities to the community.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/sports" images="IMG_4052.jpg|IMG_4053.jpeg|IMG_4046.jpeg|IMG_4049.jpeg|IMG_4048.jpeg|IMG_4044.jpeg|IMG_4043.jpeg" cols=3 %}
 
 The project also includes youth soccer fields, open plazas and entertainment spaces for cultural events, festivals and outdoor activities. This reflects Inter Miami’s commitment to community development and to fostering the next generation of players and fans across South Florida.
 

@@ -25,14 +25,12 @@ When Gonzalo met Suzzet, their partnership became the heart of the brand. Togeth
 Music is part of Lola’s identity. The restaurant regularly hosts world-class Latin artists like Diana Fuentes, Amaury Gutiérrez, and Francisco Céspedes, turning dinners into immersive experiences. These performances transform the space, laughter, applause, and melodies fill the room, creating memories that linger long after the last song.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/hospitality" images="IMG_4592.JPG|IMG_4590.JPG|IMG_4589.JPG" cols=2 %}
 
 At Lola, every dish is a reflection of its dual soul: Buenos Aires passion meets Miami freshness. The kitchen combines traditional Argentine recipes with modern culinary techniques, resulting in a menu that’s both creative and deeply comforting. Each plate is a small story told through flavor, vibrant, honest, and inspired.
 
 The signature cocktails deserve their own spotlight. Handcrafted with premium spirits and fresh local ingredients, they capture the balance between elegance and playfulness. Think tropical aromas, bold combinations, and that perfect toast that starts an unforgettable night.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/hospitality" images="IMG_9542.jpg|IMG_9541.jpg|IMG_9549.jpg|IMG_9548.jpg|IMG_9543.jpg|IMG_9554.jpg" cols=3 %}
 
 Dining at Lola is not just about food, it’s about connection. It’s where friends gather, couples celebrate, and visitors feel like part of a secret club. Every evening is designed to surprise: the lighting, the music, the energy. It’s intimate, romantic, and alive with Latin rhythm.
 
@@ -45,13 +43,11 @@ Address: 5555 Collins Ave, Miami Beach, FL 33140, USA - Phone: (305) 397-8848
 Email: [lolarestaurantgrill@gmail.com](mailto:lolarestaurantgrill@gmail.com)  Website: [www.lolarestaurantgrills.com](https://lolarestaurantgrills.com/) Instagram: [@lolarestaurantgrill](https://www.instagram.com/lolarestaurantgrill)
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/hospitality" images="12E5DB25-3E1D-4C3C-A757-B9825A5444DB.JPEG|IMG_9551.jpg|IMG_9537.jpg|File_005.png" cols=2 %}
+{% include gallery.html folder="/images/hospitality" images="File_005.png" cols=2 %}
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/hospitality" images="IMG_9560.jpg|IMG_9561.jpg|IMG_9558.jpg|IMG_9562.jpg" cols=2 %}
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/hospitality" images="IMG_9546.jpg|IMG_9547.jpg|IMG_9550.jpg|IMG_9535.jpg" cols=2 %}
 
 <!-- SINGLE IMAGE -->
 ![Hospitality_Logos-1 (1).png](/images/hospitality/Hospitality_Logos-1 (1).png)

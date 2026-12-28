@@ -39,7 +39,7 @@ Professionally, Sabrina continues to pursue theater and comedy as her greatest p
 Each show showcases her dedication, talent, and that unique signature that distinguishes her on every stage she appears on, whether in Miami, New York, or Buenos Aires.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/culture" images="PHOTO-2019-02-27-15-09-24.jpg|sabri-8-682x1024.jpg|PHOTO-2018-08-26-11-00-10.jpg|PHOTO-2018-12-10-22-17-15.jpg|sabri-7-682x1024.jpg|26603B86-5221-46DC-94B2-CE5BBC3C163F-1-682x1024.jpeg" cols=3 %}
+{% include gallery.html folder="/images/culture" images="PHOTO-2019-02-27-15-09-24.jpg" cols=3 %}
 
 Sabrina Olmedo is a well-rounded artist who has forged her own path while honoring her roots. Her story is a celebration of talent, effort, and authenticity. From the United States, she continues to win hearts with her art and her charm, proving that when you work with passion, dreams not only come true, but are also enjoyed and shared.
 

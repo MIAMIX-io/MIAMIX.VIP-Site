@@ -24,7 +24,6 @@ A heartfelt moment came when the President of Parfums de Marly @parfumsdemarly o
 As CEO of Petal Cartel petalcartel.com, Jacqueline has built a strong name in the world of luxury floral design. Her vision goes far beyond petals, each arrangement is a symbolic, elegant, and emotionally resonant experience. This is why she has been internationally recognized as The Queen of Flowers, a title she carries with grace, authenticity, and determination.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/fashion" images="7C0C5596-E87C-4CED-92B3-62E755A580A1.jpeg|8163E8C0-C832-455C-BB76-10ECC2B8E201.JPEG|D1A3E5F9-53B5-4683-9562-6147E80CB21A.jpeg|IMG_3520.JPG|CF5613B4-DD11-432D-8631-C95E575556B7.jpeg|A7BA6A5B-CECC-4091-AE4B-8F56EAB9852D.jpeg|IMG_3572.JPG|48E02BEE-218D-4FE1-B2E9-6C12717926E9.jpeg|36FC6CEA-4D1C-41BB-8AC9-8DEC90947F9F.jpeg|444A6CD5-F67A-4D6D-8193-A140123C6217.jpeg" cols=3 %}
 
 Her success story serves as an inspiration for those seeking to merge art and business with purpose. Through every project, Jacqueline proves that beauty is more than aesthetics, it is a universal language that connects emotions and creates unforgettable memories. Her designs have adorned prestigious events and high-profile collaborations, establishing her as a true icon in the floral industry.
 

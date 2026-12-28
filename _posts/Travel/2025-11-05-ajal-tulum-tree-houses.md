@@ -34,7 +34,6 @@ Each of the four tree houses — Tzalam, Zapote, Chaká, and Chechén — is des
 The observation tower is pure magic. From its terrace, about 50 feet above ground, you’re embraced by a sea of treetops. Spot toucans, howler monkeys, coatis, and an impressive variety of birds while the jungle breeze brushes your skin. It’s perfect for meditation, sunrise yoga, or simply contemplating the surrounding natural spectacle.
 
 <!-- SINGLE IMAGE -->
-![Ajal Tulum Tree Houses](/images/travel/IMG_5422.JPG)
 
 Ajal is a standout example of sustainable tourism. The property runs completely off‑grid, using solar panels mounted atop the observation tower to generate clean energy.
 
@@ -45,7 +44,7 @@ The strategic location lets you explore the best of the Riviera Maya. Just 3 mil
 Ajal Tulum Tree Houses is more than a place to stay; it’s an invitation to reconnect with nature, with yourself, and with the essence of the real Tulum. As we said goodbye to Carlos, we reflected on the importance of supporting projects that prove luxury and sustainability can coexist in harmony. Experience this unique retreat and discover your own oasis in the Mayan jungle.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/travel" images="IMG_5429.PNG|IMG_5424.PNG|IMG_5425.PNG|IMG_9994.JPG|IMG_9994(1).JPG|IMG_5421.JPG|IMG_0004.JPG|IMG_5426.PNG|IMG_5428.PNG|IMG_0011.WEBP|IMG_0010.JPG|IMG_0005.WEBP|6509d842.jpeg|IMG_5420.JPG|IMG_5427.PNG|IMG_5422.JPG|926e3d8b.jpeg|5919e039(1).jpeg|IMG_9991.JPG|b5af05c4(1).jpeg|IMG_9992.JPG|IMG_5418.JPG|IMG_9997.JPG|755a3597.jpeg|IMG_9995.JPG" cols=3 %}
+{% include gallery.html folder="/images/travel" images="IMG_9997.JPG" cols=3 %}
 
 For more information and to plan your stay:
 

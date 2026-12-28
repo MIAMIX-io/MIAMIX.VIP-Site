@@ -30,7 +30,6 @@ Beyond its primary service to Grand Cayman, Cayman Airways also connects travele
 The airline prides itself on delivering authentic Caribbean hospitality from the moment passengers step aboard. The flight crews, many of whom are Caymanians themselves, provide warm and personalized service that reflects the friendly culture of the islands. From complimentary refreshments to comfortable seating and modern aircraft, Cayman Airways ensures that every flight is a pleasant introduction to the laid-back luxury that awaits in the Cayman Islands.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/travel" images="Cayman Airways _post03.jpeg|Cayman Airways _post04.jpeg" cols=2 %}
 
 For travelers seeking an authentic and convenient way to reach the Cayman Islands and explore the wider Caribbean region, Cayman Airways represents the perfect combination of reliability, comfort, and local expertise. With its strong Florida connections, direct routing options, and commitment to excellence, the airline continues to be an essential gateway to one of the most beautiful and welcoming destinations in the Caribbean, ensuring that every journey begins and ends on a high note.
 

@@ -31,4 +31,3 @@ If Miami is your next destination, consider letting your itinerary breathe a lit
 For inquiries and reservations, contact OMW On My Way Rental Car at +1 (786) 398-8843, or visit [https://www.omwrentalcar.com/](https://www.omwrentalcar.com/) for more information.
 
 <!-- SINGLE IMAGE -->
-![Logo-OMW](/images/travel/Logo-OMW.jpeg)

@@ -20,7 +20,6 @@ Lionel Messi once again showed why many consider him the greatest of all time. T
 The connection between Messi and his teammates was evident. His ability to read the game and anticipate the opponent opened spaces the team exploited effectively. His presence has transformed not only Inter Miami, but also the profile of football in the United States.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/sports" images="Untitled.png|Untitled (5).png|Untitled (3).png|Untitled (4).png|Untitled (1).png|Untitled (2).png|Untitled.png|IMG_9207.jpeg|IMG_9208.jpeg|IMG_9198.jpeg|IMG_9197.jpeg|IMG_9195.jpeg|IMG_9196.jpeg|IMG_9194.jpeg|IMG_9193.jpeg|IMG_9192.jpeg|IMG_4218.jpeg|IMG_9190-2.jpeg|IMG_9190.jpeg|IMG_4241.png|IMG_4220.jpeg|IMG_4216.jpeg|IMG_4217.jpeg" cols=3 %}
 
 The night also marked Jordi Alba’s farewell in pink. The Spanish fullback, a key piece since his arrival, couldn’t have scripted a better finale. His goal was the perfect closing chapter to a spell defined by commitment, technical excellence and unrelenting effort. The celebration with supporters, and especially the moment when his children ran onto the pitch to hug him, captured the human side behind an elite athlete.
 
