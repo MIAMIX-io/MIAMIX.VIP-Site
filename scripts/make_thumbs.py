@@ -6,7 +6,8 @@ For each post in _posts/ the source image is, in order:
   2. _thumbnail from the front matter
   3. the first Markdown image in the post body
 
-The thumbnail is written to assets/thumbs/<post-file-name>.webp (800px max) and
+The thumbnail is written to assets/thumbs/<post-file-name>.webp (800px max,
+WebP quality 70, encoder effort 6) and
 the list of posts that have one is written to _data/thumbs.json so templates
 can check `site.data.thumbs contains stem`. Up-to-date thumbnails are skipped,
 so this is safe to run on every Notion sync.
@@ -25,7 +26,7 @@ POSTS = ROOT / "_posts"
 OUT = ROOT / "assets" / "thumbs"
 DATA = ROOT / "_data" / "thumbs.json"
 MAX_SIDE = 800
-QUALITY = 78
+QUALITY = 70  # cards display at 300px; 70 keeps retina detail and cuts ~16% vs 78
 
 Image.MAX_IMAGE_PIXELS = None  # some originals are very large
 
@@ -84,7 +85,9 @@ def main() -> int:
             continue
         with Image.open(src) as im:
             im = ImageOps.exif_transpose(im)
-            if im.mode not in ("RGB", "RGBA"):
+            if im.mode == "RGBA" and im.getchannel("A").getextrema() == (255, 255):
+                im = im.convert("RGB")
+            elif im.mode not in ("RGB", "RGBA"):
                 im = im.convert("RGB")
             im.thumbnail((MAX_SIDE, MAX_SIDE), Image.LANCZOS)
             im.save(dest, "WEBP", quality=QUALITY, method=6)
