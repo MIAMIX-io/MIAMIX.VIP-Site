@@ -12,7 +12,7 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
-body { font-family: 'Jost', 'Montserrat', sans-serif; font-weight: 300; background-color: var(--bg-black); color: var(--text-main); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+body { font-family: 'transat', 'Jost', 'Montserrat', sans-serif; font-weight: 300; background-color: var(--bg-black); color: var(--text-main); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
 a { text-decoration: none; color: inherit; }
 img { max-width: 100%; }
 :focus-visible { outline: 2px solid var(--primary-pink); outline-offset: 3px; }
@@ -42,7 +42,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .header-socials a { display: inline-flex; align-items: center; }
 .header-socials img { height: 20px; width: auto; max-width: none; display: block; }
 .header-socials a:hover img { opacity: .75; }
-.menu-btn { display: none; background: none; border: 0; color: #fff; font-family: Jost, sans-serif; font-size: 14px; letter-spacing: 2px; cursor: pointer; align-items: center; gap: 8px; flex: 0 0 auto; margin-left: auto; }
+.menu-btn { display: none; background: none; border: 0; color: #fff; font-family: transat, Jost, sans-serif; font-size: 14px; letter-spacing: 2px; cursor: pointer; align-items: center; gap: 8px; flex: 0 0 auto; margin-left: auto; }
 .nav-trigger {
   background: none; border: 0; color: #fff; cursor: pointer;
   font: inherit; letter-spacing: inherit; text-transform: inherit; padding: 0;
@@ -125,7 +125,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
     .main-nav .nav-item { display: block; width: 100%; margin: 0; text-align: right; text-shadow: 0 1px 10px rgba(0,0,0,.8); }
     .main-nav .nav-item > a, .main-nav .nav-trigger {
       display: block; width: 100%; padding: 10px 0; margin: 0; text-align: right;
-      font: 300 .85rem/1.25 'Jost', sans-serif; letter-spacing: .2em; text-transform: uppercase; color: #fff;
+      font: 300 .85rem/1.25 'transat', 'Jost', sans-serif; letter-spacing: .2em; text-transform: uppercase; color: #fff;
     }
     .main-nav .nav-item > a:hover, .main-nav .nav-trigger:hover { color: #E12BC0; }
 

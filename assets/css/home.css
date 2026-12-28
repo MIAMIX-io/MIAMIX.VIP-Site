@@ -1,7 +1,7 @@
 /* MIAMIX homepage: hero, streaming-style rows, posters, services.
    Direction: razor-thin type (Jost 200/300), high contrast, minimal. */
 
-.hero, .rows, .services-wrapper { font-family: 'Jost', 'Montserrat', sans-serif; -webkit-font-smoothing: antialiased; }
+.hero, .rows, .services-wrapper { font-family: 'transat', 'Jost', 'Montserrat', sans-serif; -webkit-font-smoothing: antialiased; }
 
 /* --- HERO - one definition --- */
 .hero {

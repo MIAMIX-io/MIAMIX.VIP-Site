@@ -1,7 +1,7 @@
 /* channel.css : all channel landing pages - matches site
    Jost 200/300, black, pink #E12BC0 only for accents */
 
-body { background: #000; color: #fff; font-family: 'Jost', 'Montserrat', sans-serif; font-weight: 300; }
+body { background: #000; color: #fff; font-family: 'transat', 'Jost', 'Montserrat', sans-serif; font-weight: 300; }
 
 /* HERO - larger, readable */
 .ch-hero {

@@ -98,7 +98,7 @@ a.ad-eyebrow:hover { color: #fff; }
 .ad-scene.is-3d .ad-ring li.is-active { border-color: var(--primary-pink); box-shadow: 0 14px 40px color-mix(in srgb, var(--primary-pink) 40%, transparent); }
 .ad-scene.is-3d .ad-ring li:not(.is-active) { cursor: pointer; }
 .ad-scene.is-3d .ad-ring li.is-active { cursor: zoom-in; }
-.ad-scene.is-3d .ad-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 5; display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; padding-bottom: 4px; border-radius: 50%; border: 1px solid rgba(255,255,255,.45); background: rgba(0,0,0,.6); color: #fff; font: 200 24px/1 'Jost', sans-serif; cursor: pointer; transition: background .25s, border-color .25s; }
+.ad-scene.is-3d .ad-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 5; display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; padding-bottom: 4px; border-radius: 50%; border: 1px solid rgba(255,255,255,.45); background: rgba(0,0,0,.6); color: #fff; font: 200 24px/1 'transat', 'Jost', sans-serif; cursor: pointer; transition: background .25s, border-color .25s; }
 .ad-scene.is-3d .ad-arrow:hover, .ad-scene.is-3d .ad-arrow:focus-visible { background: var(--primary-pink); border-color: var(--primary-pink); }
 .ad-arrow--left { left: max(14px, calc(50% - 600px)); }
 .ad-arrow--right { right: max(14px, calc(50% - 600px)); }
@@ -110,7 +110,7 @@ a.ad-eyebrow:hover { color: #fff; }
 .ad-dots button { width: 22px; height: 22px; padding: 0; background: none; border: 0; cursor: pointer; position: relative; }
 .ad-dots button::after { content: ""; position: absolute; top: 50%; left: 50%; width: 8px; height: 8px; transform: translate(-50%, -50%); background: #555; transition: width .3s, background .3s; }
 .ad-dots button.active::after { width: 24px; background: var(--primary-pink); }
-.ad-pause { padding: 9px 18px; background: transparent; color: #e6e6e6; border: 1px solid #555; cursor: pointer; font: 400 .7rem 'Jost', sans-serif; letter-spacing: .25em; text-transform: uppercase; transition: border-color .3s, color .3s; }
+.ad-pause { padding: 9px 18px; background: transparent; color: #e6e6e6; border: 1px solid #555; cursor: pointer; font: 400 .7rem 'transat', 'Jost', sans-serif; letter-spacing: .25em; text-transform: uppercase; transition: border-color .3s, color .3s; }
 .ad-pause:hover { border-color: var(--primary-pink); color: var(--primary-pink); }
 
 /* ---------- lightbox ---------- */
@@ -123,7 +123,7 @@ a.ad-eyebrow:hover { color: #fff; }
 .ad-lightbox__figure figcaption span { font-size: .75rem; letter-spacing: .25em; color: var(--primary-pink); }
 .ad-lightbox__close { position: absolute; top: 16px; right: 20px; width: 48px; height: 48px; background: transparent; color: #fff; border: 1px solid #555; font-size: 28px; line-height: 1; cursor: pointer; }
 .ad-lightbox__close:hover { border-color: var(--primary-pink); color: var(--primary-pink); }
-.ad-lightbox__nav { position: absolute; top: 50%; transform: translateY(-50%); width: 52px; height: 52px; background: rgba(0,0,0,.55); color: #fff; border: 1px solid rgba(255,255,255,.45); border-radius: 50%; font: 200 30px/1 'Jost', sans-serif; cursor: pointer; }
+.ad-lightbox__nav { position: absolute; top: 50%; transform: translateY(-50%); width: 52px; height: 52px; background: rgba(0,0,0,.55); color: #fff; border: 1px solid rgba(255,255,255,.45); border-radius: 50%; font: 200 30px/1 'transat', 'Jost', sans-serif; cursor: pointer; }
 .ad-lightbox__nav:hover { background: var(--primary-pink); border-color: var(--primary-pink); }
 .ad-lightbox__nav--prev { left: 20px; }
 .ad-lightbox__nav--next { right: 20px; }
