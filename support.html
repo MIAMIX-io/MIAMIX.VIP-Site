@@ -82,6 +82,7 @@ layout: null
         }
         .accordion-item[open] summary::after { transform: rotate(180deg); }
         .accordion-content { padding: 0 20px 20px; color: var(--text-muted); line-height: 1.7; font-size: .9rem; font-weight: 300; }
+        .accordion-content a { color: var(--primary-pink); }
 
         /* --- CONTACT CTA — matches contact page card, no sign-up --- */
         .contact-cta {
@@ -90,14 +91,14 @@ layout: null
             border-radius: 8px; text-align: center;
         }
         .contact-cta p { margin-bottom: 6px; font-size: .95rem; font-weight: 300; }
-        .contact-cta small { display: block; color: var(--text-muted); margin-bottom: 18px; font-size: .85rem; }
-        .contact-cta a {
-            display: inline-block; padding: 12px 28px;
+        .contact-cta small { display: block; color: var(--text-muted); margin-bottom: 8px; font-size: .85rem; }
+        .contact-cta .cta-btn {
+            display: inline-block; margin-top: 14px; padding: 12px 28px;
             background: var(--primary-pink); color: #fff; border: 1px solid var(--primary-pink);
             border-radius: 2px; font-weight: 500; font-size: .75rem; letter-spacing: .2em; text-transform: uppercase;
             box-shadow: 0 0 20px rgba(225, 43, 192, .4); transition: all .25s ease;
         }
-        .contact-cta a:hover { background: transparent; color: var(--primary-pink); box-shadow: 0 0 30px rgba(225, 43, 192, .7); }
+        .contact-cta .cta-btn:hover { background: transparent; color: var(--primary-pink); box-shadow: 0 0 30px rgba(225, 43, 192, .7); }
 
         @media (max-width: 900px) {
             .support-hero { padding-top: 120px; }
@@ -151,7 +152,7 @@ layout: null
                     <details class="accordion-item">
                         <summary>Can I customize my content feed?</summary>
                         <div class="accordion-content">
-                            Absolutely. Under your profile settings, you can select your favorite channels (such as Culture &amp; Art or Health &amp; Wellness) to tailor your home feed exactly to your interests.
+                            Absolutely. Under your profile settings, you can select your favorite channels (such as Culture & Art or Health & Wellness) to tailor your home feed exactly to your interests.
                         </div>
                     </details>
 
@@ -161,12 +162,20 @@ layout: null
                             First, ensure you are running the latest version of the app from the App Store or Google Play. If the issue persists, try forcing the app to close and clearing your cache. If you still need help, please contact our support team below.
                         </div>
                     </details>
+
+                    <details class="accordion-item">
+                        <summary>Where is the privacy policy?</summary>
+                        <div class="accordion-content">
+                            The privacy policy is on this page, and it is the same one listed on the App Store. <a href="https://docs.google.com/document/d/1F5zMGPUzQpQiDK9OniMPrS1Gl-2uJMx9AdyQm66f6lE/edit?usp=sharing">Read the MIAMIX privacy policy</a>. Questions go to <a href="mailto:info@miamix.io">info@miamix.io</a>.
+                        </div>
+                    </details>
                 </div>
 
                 <div class="contact-cta">
                     <p>Can't find what you're looking for?</p>
                     <small>Or email us at <a href="mailto:info@miamix.io" style="color: var(--primary-pink);">info@miamix.io</a></small>
-                    <a href="/contact">Submit a Ticket</a>
+                    <small><a href="https://docs.google.com/document/d/1F5zMGPUzQpQiDK9OniMPrS1Gl-2uJMx9AdyQm66f6lE/edit?usp=sharing" style="color: var(--primary-pink);">Privacy policy</a></small>
+                    <a class="cta-btn" href="/contact">Submit a Ticket</a>
                 </div>
             </div>
         </section>
