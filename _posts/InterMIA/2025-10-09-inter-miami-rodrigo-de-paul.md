@@ -5,7 +5,7 @@ description: "Rodrigo De Paul officially joined Inter Miami CF in a high-profile
 date: 2025-10-09
 cover_image: /images/intermia/IMG_7188-819x1024.jpg
 external_url: "https://www.miamix.io/inter-miami-cf/rodrigo-de-paul-puts-on-the-pink"
-channel: [Inter Miami]
+channel: [Inter Miami, Sports]
 business_name: "Inter Miami CF"
 author: "Silvina Fuentes & Cristhian Gassmann"
 featured: false

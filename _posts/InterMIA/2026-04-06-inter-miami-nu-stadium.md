@@ -5,7 +5,7 @@ description: "On April 4, Inter Miami CF opened its new stadium, marking a histo
 date: 2026-04-06
 cover_image: /images/intermia/media_94707295_94313658_compressed (1).jpg
 external_url: "https://www.miamix.io/inter-miami-cf/inter-miami-final-wjsgb"
-channel: [Inter Miami]
+channel: [Inter Miami, Sports]
 business_name: "Inter Miami CF"
 author: "Cristhian Gassmann"
 featured: false

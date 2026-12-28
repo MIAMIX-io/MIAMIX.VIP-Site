@@ -5,7 +5,7 @@ description: "Inter Miami CF celebrated the launch of its new “Euphoria” uni
 date: 2019-05-28
 cover_image: /images/intermia/IMG_2765-819x1024.jpg
 external_url: "https://www.miamix.io/inter-miami-cf/passion-ignites"
-channel: [Inter Miami]
+channel: [Inter Miami, Sports]
 business_name: "Inter Miami CF"
 author: "Silvina Fuentes & Cristhian Gassmann"
 featured: false

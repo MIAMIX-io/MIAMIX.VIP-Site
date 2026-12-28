@@ -5,7 +5,7 @@ description: "In 2018, David Beckham and brothers Jorge and José Mas joined for
 date: 2025-10-24
 cover_image: /images/intermia/media_94718617_94325004_compressed.jpg
 external_url: "https://www.miamix.io/inter-miami-cf/inter-global-passion"
-channel: [Inter Miami]
+channel: [Inter Miami, Sports]
 business_name: "Inter Miami CF"
 author: "Cristhian Gassmann"
 featured: false

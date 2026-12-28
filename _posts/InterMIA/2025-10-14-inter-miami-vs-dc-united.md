@@ -5,7 +5,7 @@ description: "Lionel Messi guided Inter Miami to an exciting 3–2 victory over 
 date: 2025-10-14
 cover_image: /images/intermia/AD103225.jpg
 external_url: "https://www.miamix.io/inter-miami-cf/inter-dc"
-channel: [Inter Miami]
+channel: [Inter Miami, Sports]
 business_name: "Inter Miami CF"
 author: "Cristhian Gassmann"
 featured: false
@@ -36,4 +36,3 @@ As the scoreboard lit up 3-2, the crowd refused to leave. Music blared, pink smo
 Inter Miami has become more than a team; it’s a global brand, a lifestyle, and a weekly reminder that in this city, football is fashion, art, and celebration rolled into one. And as long as Messi keeps dazzling under the Florida lights, the Miami show will go on, brighter, louder, and more unforgettable each.
 
 <!-- SINGLE IMAGE -->
-![Inter Miami vs D.C. United](/images/inter-miami/Untitled (1).png)

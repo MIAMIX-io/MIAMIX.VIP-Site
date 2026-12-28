@@ -21,6 +21,8 @@ The first match, played on October 10 at Hard Rock Stadium, pitted Argentina aga
 
 Four days later, at Chase Stadium in Fort Lauderdale, Argentina crushed Puerto Rico 6-0 with Messi back and in his best playmaker form. Two assists from the captain sealed a perfect afternoon, but what happened off the pitch was equally striking. The players arrived at the stadium with carefully assembled looks: oversize jackets, limited edition sneakers, minimalist sunglasses. They didn't look like footballers going to a match, but influencers attending an exclusive event.
 
+{% include gallery.html folder="/images/sports" images="IMG_9317.jpg|IMG_9499.jpg" cols=2 %}
+
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
 
 The home jersey, redesigned by Adidas with metallic details and golden touches in honor of the third world star, became the visual symbol of this tour. More than sports apparel, it's a statement of principles: Argentina didn't just win the World Cup, they did it with style and want that to be clear at every appearance. Every photo posted on social media reinforced the message: we are champions and we know how to dress like it.

@@ -9,7 +9,7 @@ channel: [Sports]
 business_name: "Inter Miami CF"
 author: "Cristhian Gassmann"
 featured: false
-# published: false   # uncomment while drafting to keep it off the site
+published: false   # same story lives on Inter Miami; Sports pulls that one
 _thumbnail: /images/sports/IMG_9190.jpg
 ---
 

@@ -5,7 +5,7 @@ description: "HE DID IT AGAIN. Lionel Messi scored twice to lead Inter Miami to 
 date: 2025-10-09
 cover_image: /images/intermia/IMG_6985.jpg
 external_url: "https://www.miamix.io/inter-miami-cf/blog-post-title-three-dwttt-g3ak7"
-channel: [Inter Miami]
+channel: [Inter Miami, Sports]
 business_name: "Inter Miami CF"
 author: "Cristhian Gassmann"
 featured: false
