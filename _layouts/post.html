@@ -47,7 +47,7 @@ layout: null
     <div class="post-hero-content">
       <span class="post-hero-eyebrow">{{ label }}</span>
       <h1 class="post-hero-title">{{ page.page_title | default: page.title }}</h1>
-      <p class="post-hero-meta">{{ page.date | date: "%B %d, %Y" }}{% if page.author %} · {{ page.author }}{% endif %}</p>
+      <p class="post-hero-meta">{{ page.date | date: "%B %d, %Y" }}{% if page.author %} · <span class="post-hero-author">{{ page.author }}</span>{% endif %}</p>
     </div>
   </section>
   {%- else -%}
@@ -55,7 +55,7 @@ layout: null
     <div class="post-hero-content">
       <span class="post-hero-eyebrow">{{ label }}</span>
       <h1 class="post-hero-title">{{ page.page_title | default: page.title }}</h1>
-      <p class="post-hero-meta">{{ page.date | date: "%B %d, %Y" }}{% if page.author %} · {{ page.author }}{% endif %}</p>
+      <p class="post-hero-meta">{{ page.date | date: "%B %d, %Y" }}{% if page.author %} · <span class="post-hero-author">{{ page.author }}</span>{% endif %}</p>
     </div>
   </section>
   {%- endif -%}

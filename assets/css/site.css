@@ -13,6 +13,47 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body { font-family: 'transat', 'Jost', 'Montserrat', sans-serif; font-weight: 300; background-color: var(--bg-black); color: var(--text-main); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+
+/* Pink eyebrows use Gotti Standard. Author is Zeitung italic.
+   Dates and the rest of the metadata stay Zeitung, not italic.
+   The kit's lightest Zeitung is Regular (400). */
+.hero-badge,
+.hero-eyebrow,
+.row-eyebrow,
+.services-eyebrow,
+.partners-eyebrow,
+.post-hero-eyebrow,
+.ad-eyebrow,
+.ch-eyebrow,
+.intro-eyebrow,
+.card-eyebrow,
+.poster-eyebrow,
+.romina-eyebrow,
+.curated-card__wm-kicker,
+.eyebrow {
+  font-family: "gotti-variable", "transat", "Jost", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-synthesis: none;
+}
+.post-hero-meta,
+.curated-card__wm-date,
+.romina-cats,
+.story-date {
+  font-family: "zeitung", "transat", "Jost", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-synthesis: none;
+}
+.post-hero-author,
+.curated-card__wm-author,
+.romina-byline,
+.byline {
+  font-family: "zeitung", "transat", "Jost", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  font-synthesis: none;
+}
 a { text-decoration: none; color: inherit; }
 img { max-width: 100%; }
 :focus-visible { outline: 2px solid var(--primary-pink); outline-offset: 3px; }
