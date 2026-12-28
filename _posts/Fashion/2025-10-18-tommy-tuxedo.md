@@ -3,17 +3,19 @@ title: "Tommy's Tuxedos"
 page_title: "Elegance That Transcends Generations"
 description: "Elegance That Transcends Generations, Since 1976, **TOMMY’S TUXEDOS** has defined men’s formalwear through timeless elegance and personalized service. Led by CEO Luis Casella and his wife Elizabeth, whose styling expertise shines on international red carpets, the Miami institution continues to blend tradition with modern sophistication."
 date: 2025-10-18
-cover_image: "/images/fashion/IMG_4456.jpeg"
+cover_image: /images/fashion/tux-cover.jpg
 external_url: "https://www.miamix.io/fashion-lifestyle/tommys-tuxedos"
 channel: [Fashion]
 business_name: "TOMMY’S TUXEDOS"
 author: "Cristhian Gassmann"
 featured: false
 published: true
-_thumbnail: "/images/fashion/IMG_4456.jpeg"
+_thumbnail: /images/fashion/tux-cover.jpg
 ---
 
 To speak of masculine elegance is to speak of TOMMY’S TUXEDOS, an iconic house that since 1976 has dressed generations of gentlemen for the most special moments of their lives. With more than 45 years of experience, its name has become synonymous with distinction, personalized service, and meticulous attention to detail.
+
+{% include gallery.html folder="/images/fashion" images="tux-01.jpg|tux-02.jpg|tux-03.jpg|tux-04.jpg|tux-05.jpg|tux-06.jpg" %}
 
 <!-- SINGLE IMAGE -->
 
