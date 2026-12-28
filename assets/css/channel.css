@@ -78,21 +78,15 @@ body { background: #000; color: #fff; font-family: 'transat', 'Jost', 'Montserra
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  /* SOFT + GRADIENT OUT - no hard edge, fades from pink to transparent */
-  box-shadow:
-    0 4px 12px rgba(0,0,0,.45),
-    0 10px 28px rgba(225,43,192,.22),
-    0 28px 56px rgba(225,43,192,.12);
+  /* Quiet shadow. Pink stays on the border and the hover, not a heavy glow. */
+  box-shadow: 0 12px 28px rgba(0,0,0,.5);
   transition: transform .25s, box-shadow .25s, border-color .25s;
 }
 
 .card:hover {
   border-color: #E12BC0;
   transform: translateY(-4px);
-  box-shadow:
-    0 6px 16px rgba(0,0,0,.5),
-    0 14px 36px rgba(225,43,192,.32),
-    0 36px 72px rgba(225,43,192,.16);
+  box-shadow: 0 16px 34px rgba(0,0,0,.55);
 }
 .card a { display: flex; flex-direction: column; height: 100%; text-decoration: none; color: inherit; }
 .card-media { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #111; }
@@ -117,8 +111,7 @@ body { background: #000; color: #fff; font-family: 'transat', 'Jost', 'Montserra
 }
 @media (max-width: 600px) {
   .card-grid { grid-template-columns: 1fr; gap: 32px; }
-  .card { box-shadow: 8px 8px 0 0 #E12BC0; }
-  .card:hover { box-shadow: 10px 10px 0 0 #E12BC0; }
+  .card, .card:hover { box-shadow: 0 10px 22px rgba(0,0,0,.45); }
 }
 
 /* === CHANNEL HERO: DRAMATIC FULL-SCREEN - MUST BE LAST IN channel.css FOR HERO === */
@@ -186,15 +179,6 @@ body { background: #000; color: #fff; font-family: 'transat', 'Jost', 'Montserra
   text-shadow: 0 0 40px rgba(225,43,192,.6), 0 2px 20px rgba(0,0,0,.8);
 }
 
-/* Sports story cards: keep a hair of pink, drop the heavy glow. */
-body.channel-sports .card,
-body.channel-sports .card:hover {
-  box-shadow: 0 12px 28px rgba(0,0,0,.5);
-}
-@media (max-width: 600px) {
-  body.channel-sports .card,
-  body.channel-sports .card:hover { box-shadow: 0 10px 22px rgba(0,0,0,.45); }
-}
 body.fashion .channel-content .card-grid,
 .fashion-grid {
   grid-template-columns: repeat(2, 1fr);
