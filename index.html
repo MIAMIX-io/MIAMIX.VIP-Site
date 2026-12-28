@@ -58,7 +58,7 @@ layout: null
             {%- if latest.size >= home.latest.count -%}{%- break -%}{%- endif -%}
         {%- endfor -%}
         {%- if latest.size > 0 -%}
-            {% include row.html id="latest" eyebrow=home.latest.eyebrow title=home.latest.title tagline=home.latest.tagline accent=home.latest.accent posts=latest %}
+            {% include row.html id="latest" variant="lead" eyebrow=home.latest.eyebrow title=home.latest.title tagline=home.latest.tagline accent=home.latest.accent posts=latest %}
         {%- endif -%}
 
 <section id="partners" class="partners" aria-label="Featured partners">

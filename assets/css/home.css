@@ -364,3 +364,34 @@
   margin-left: 0;
   text-align: left;
 }
+
+/* Latest Stories: a larger lead shelf. About two cards sit fully in view,
+   a third fades in from the side, and the rest dissolve at both edges. */
+.row--lead .row-track {
+  gap: 28px;
+  padding: 32px 0 44px;
+  scroll-padding-inline: 12vw;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+}
+.row--lead .poster {
+  width: calc((100% - 56px) / 2.55);
+}
+.row--lead .poster-title {
+  font-size: clamp(1.2rem, 1.5vw, 1.6rem);
+  font-weight: 300;
+}
+.row--lead .poster-eyebrow {
+  font-size: .78rem;
+  margin-bottom: 10px;
+}
+@media (max-width: 800px) {
+  .row--lead .row-track {
+    gap: 16px;
+    padding: 22px 0 28px;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 7%, #000 78%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 7%, #000 78%, transparent 100%);
+  }
+  .row--lead .poster { width: calc((100% - 16px) / 1.28); }
+  .row--lead .poster-title { font-size: 1.05rem; }
+}
