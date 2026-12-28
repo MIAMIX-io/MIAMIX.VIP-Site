@@ -3,17 +3,19 @@ title: "María José"
 page_title: "The Voice That Never Stops"
 description: "In an exclusive interview with MIAMIX, María José, known as “La Josa,” opened up about her journey from Kabah at 16 to established solo artist and proud mother. The Mexican singer, dancer, and actress said packed venues push her to give her all, and credited her mother’s determination for helping her handle fame while protecting her family’s privacy. She also recalled opening for Rihanna with adrenaline and humor: give it your all and get out fast."
 date: 2025-10-31
-cover_image: /images/culture/LAJOSA3D3-819x1024.jpg
+cover_image: /images/culture/mj-cover.jpg
 external_url: "https://www.miamix.io/culture-arts/maria-jose"
 channel: [Culture]
 business_name: ""
 author: "Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/culture/LAJOSA3D3-819x1024.jpg
+_thumbnail: /images/culture/mj-cover.jpg
 ---
 
 In an exclusive interview with Miamix.us, María José, known as "La Josa," opened her heart to us in an intimate conversation. With her trademark authenticity, the Mexican singer, dancer, and actress shared her story, from her beginnings as part of the iconic group Kabah to her present as an established solo artist and proud mother.
+
+{% include gallery.html folder="/images/culture" images="mj-01.jpg|mj-02.jpg|mj-03.jpg|mj-04.jpg|mj-05.jpg|mj-06.jpg" %}
 
 <!-- VIDEO: YouTube or Vimeo link, or file="/assets/video/clip.mp4" -->
 {% include video.html url="https://www.youtube.com/embed/d_wBOQYsRoU?feature=oembed" caption="Maria José" %}
@@ -22,9 +24,6 @@ Recalling her first steps in music at 16, María José confessed that she always
 
 One of the most exciting moments of her career was opening for Rihanna, a milestone she recalled with a mixture of adrenaline and uncertainty. “I was excited, of course, but I also understood that the audience hadn't come to see me. You have to give it your all and get out fast,” she said with a smile.
 
-<!-- SINGLE IMAGE -->
-![María José](/images/culture/LAJOSA3D3-819x1024.jpg)
-
 In 2005, after the separation of Kabah, she knew her destiny remained in music. “2006 was a year of transition, like a snake shedding its skin. I had to find my essence, learn to be María José as a solo artist and as an adult woman.”
 
 That transformation made her a more conscious, stronger artist with an unshakeable identity.
@@ -32,9 +31,6 @@ That transformation made her a more conscious, stronger artist with an unshakeab
 During the conversation, we also talked about Argentina, a country she holds dear. She excitedly told us how she recently returned to Bariloche, where she had spent her honeymoon, this time accompanied by her daughter. “It makes me very happy to see how Argentinians are so proud of their country and so respectful of people from outside.”
 
 Regarding the pandemic, she was clear: “I learned a lot of things. If someone didn't learn anything from that time, they should go back. Human beings are like water; they have to flow.” A profound reflection that reveals an artist connected not only to her career, but to her evolution as a person.
-
-<!-- SINGLE IMAGE -->
-![María José](/images/culture/LAJOSA3-1024x684.jpg)
 
 <!-- PULL QUOTE -->
 > “I learned a lot of things. If someone didn't learn anything from that time, they should go back. Human beings are like water; they have to flow.”
