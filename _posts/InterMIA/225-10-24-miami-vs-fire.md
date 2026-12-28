@@ -3,20 +3,20 @@ title: "Inter Miami VS Chicago Fire"
 page_title: "The Show Goes On"
 description: "Inter Miami brought its signature energy to Chase Stadium as Lionel Messi and Luis Suárez shared the spotlight against Chicago Fire. Despite the visitors taking the win, the night delivered Miami’s familiar mix of football, entertainment, star power, and passionate fans."
 date: 2025-10-24
-cover_image: /images/intermia/IMG_8720.PNG
+cover_image: /images/intermia/chi-01.jpg
 external_url: "https://www.miamix.io/inter-miami-cf/inter-chicago"
 channel: [Inter Miami, Sports]
 business_name: "Inter Miami CF"
 author: "Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/intermia/IMG_8720.PNG
+_thumbnail: /images/intermia/chi-01.jpg
 ---
 
 At Chase Stadium, under the Miami lights that never lose their shine, Inter Miami once again turned a Tuesday night into a global stage. The crowd came ready for a show, and even though the scoreboard ended in Chicago Fire’s favor, the energy, drama, and passion made it feel like another unforgettable chapter in the club’s ongoing spectacle.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/intermia" images="IMG_8720.PNG|AD103225.jpg" cols=2 %}
+{% include gallery.html folder="/images/intermia" images="chi-01.jpg|chi-02.jpg|chi-03.jpg|chi-04.jpg|chi-05.jpg|chi-06.jpg|IMG_8720.PNG|AD103225.jpg" %}
 
 Before kickoff, the atmosphere was pure Miami: palm trees swaying outside, music thumping through the concourse, and a sea of pink filling every seat. Fans arrived dressed to impress, phones in hand, ready to capture the magic. When Lionel Messi and Luis Suárez stepped onto the field, the stadium came alive, two living legends sharing the spotlight in a city that thrives on star power.
 
