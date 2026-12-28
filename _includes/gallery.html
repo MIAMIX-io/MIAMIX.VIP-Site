@@ -1,9 +1,37 @@
-{%- assign cols = include.cols | default: 3 -%}
-{%- assign type = include.type | default: 'grid' -%}
-{%- assign ratio = include.ratio | default: 'auto' -%}
+{%- comment -%}
+  Story gallery. Type is automatic unless the article sets type=:
+  1 photo  -> full-bleed spread
+  2–4      -> grid
+  5 or more -> infinite carousel
+  Written for Jekyll 3 (no array push).
+{%- endcomment -%}
 {%- assign imgs = include.images | split: '|' -%}
+{%- assign count = 0 -%}
+{%- for img in imgs -%}
+  {%- assign name = img | strip -%}
+  {%- if name != '' -%}
+    {%- assign count = count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if include.type and include.type != '' -%}
+  {%- assign type = include.type -%}
+{%- elsif count <= 1 -%}
+  {%- assign type = 'spread' -%}
+{%- elsif count < 5 -%}
+  {%- assign type = 'grid' -%}
+{%- else -%}
+  {%- assign type = 'carousel' -%}
+{%- endif -%}
+{%- if include.cols -%}
+  {%- assign cols = include.cols -%}
+{%- elsif count == 2 or count == 4 -%}
+  {%- assign cols = 2 -%}
+{%- else -%}
+  {%- assign cols = 3 -%}
+{%- endif -%}
+{%- assign ratio = include.ratio | default: 'auto' -%}
 {%- assign folder = include.folder | default: '/images/curated' -%}
-<div class="gallery gallery--{{ type }}" data-cols="{{ cols }}" data-type="{{ type }}" data-ratio="{{ ratio }}">
+<div class="gallery gallery--{{ type }}" data-cols="{{ cols }}" data-type="{{ type }}" data-count="{{ count }}" data-ratio="{{ ratio }}">
   {%- if type == 'carousel' -%}
     <button class="carousel-btn carousel-btn--prev" type="button" aria-label="Previous image">&#8249;</button>
     <div class="carousel-track">
@@ -12,7 +40,11 @@
     {%- assign name = img | strip -%}
     {%- if name != '' -%}
       {%- assign src = folder | append: '/' | append: name | replace: ' ', '%20' -%}
+      {%- if type == 'carousel' -%}
+      <figure class="carousel-slide"><img src="{{ src | relative_url }}" alt="" loading="lazy" decoding="async"></figure>
+      {%- else -%}
       <img src="{{ src | relative_url }}" alt="" loading="lazy" decoding="async">
+      {%- endif -%}
     {%- endif -%}
   {%- endfor -%}
   {%- if type == 'carousel' -%}

@@ -79,46 +79,102 @@ layout: null
       else img.addEventListener('load', tag);
     });
 
-    // 2. Carousel - loops
+    // 2. Infinite carousel. Slides are tripled so next/prev wraps with no jump.
     document.querySelectorAll('.gallery--carousel').forEach(function(gallery) {
       var track = gallery.querySelector('.carousel-track');
       var prev = gallery.querySelector('.carousel-btn--prev');
       var next = gallery.querySelector('.carousel-btn--next');
       var dotsWrap = gallery.querySelector('.carousel-dots');
       if (!track || !dotsWrap) return;
-      var imgs = track.querySelectorAll('img');
-      if (!imgs.length) return;
-      var current = 0;
-      function goTo(i) {
-        current = ((i % imgs.length) + imgs.length) % imgs.length;
-        imgs[current].scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
-        dots.forEach(function(d, idx) { d.classList.toggle('is-active', idx === current); });
+      var originals = Array.prototype.slice.call(track.children);
+      var n = originals.length;
+      if (!n) return;
+      if (n === 1) {
+        gallery.classList.remove('gallery--carousel');
+        gallery.classList.add('gallery--spread');
+        return;
       }
-      imgs.forEach(function(_, i) {
+      function cloneSet(mark) {
+        return originals.map(function(node) {
+          var copy = node.cloneNode(true);
+          copy.setAttribute('data-clone', mark);
+          copy.setAttribute('aria-hidden', 'true');
+          return copy;
+        });
+      }
+      cloneSet('before').reverse().forEach(function(node) { track.insertBefore(node, track.firstChild); });
+      cloneSet('after').forEach(function(node) { track.appendChild(node); });
+      var all = track.children;
+      var jumping = false;
+      function centerOf(i) {
+        var slide = all[i];
+        return slide.offsetLeft - (track.clientWidth - slide.offsetWidth) / 2;
+      }
+      function nearest() {
+        var mid = track.scrollLeft + track.clientWidth / 2;
+        var best = 0, bestDist = Infinity;
+        for (var i = 0; i < all.length; i++) {
+          var c = all[i].offsetLeft + all[i].offsetWidth / 2;
+          var d = Math.abs(c - mid);
+          if (d < bestDist) { bestDist = d; best = i; }
+        }
+        return best;
+      }
+      function realIndex(i) {
+        return ((i - n) % n + n) % n;
+      }
+      originals.forEach(function(_, i) {
         var dot = document.createElement('button');
         dot.type = 'button';
         dot.className = 'carousel-dot' + (i === 0 ? ' is-active' : '');
-        dot.setAttribute('aria-label', 'Go to image ' + (i + 1));
-        dot.addEventListener('click', function() { goTo(i); });
+        dot.setAttribute('aria-label', 'Image ' + (i + 1) + ' of ' + n);
+        dot.addEventListener('click', function() { smoothTo(n + i); });
         dotsWrap.appendChild(dot);
       });
       var dots = dotsWrap.querySelectorAll('.carousel-dot');
-      if (prev) prev.addEventListener('click', function() { goTo(current - 1); });
-      if (next) next.addEventListener('click', function() { goTo(current + 1); });
+      function paint(i) {
+        var r = realIndex(i);
+        dots.forEach(function(d, idx) { d.classList.toggle('is-active', idx === r); });
+      }
+      function jumpTo(i) {
+        jumping = true;
+        clearTimeout(timer);
+        track.scrollLeft = centerOf(i);
+        paint(i);
+        setTimeout(function() { jumping = false; }, 60);
+      }
+      function smoothTo(i) {
+        track.scrollTo({ left: centerOf(i), behavior: 'smooth' });
+      }
+      function normalize() {
+        if (jumping) return;
+        var i = nearest();
+        if (i < n) jumpTo(i + n);
+        else if (i >= n * 2) jumpTo(i - n);
+        else paint(i);
+      }
+      if (prev) prev.addEventListener('click', function() { smoothTo(nearest() - 1); });
+      if (next) next.addEventListener('click', function() { smoothTo(nearest() + 1); });
+      var timer;
       track.addEventListener('scroll', function() {
-        var center = track.scrollLeft + track.clientWidth / 2;
-        var best = 0, bestDist = Infinity;
-        imgs.forEach(function(img, i) {
-          var c = img.offsetLeft + img.offsetWidth / 2;
-          var d = Math.abs(c - center);
-          if (d < bestDist) { bestDist = d; best = i; }
-        });
-        if (best !== current) {
-          current = best;
-          dots.forEach(function(d, i) { d.classList.toggle('is-active', i === best); });
-        }
+        if (jumping) return;
+        paint(nearest());
+        clearTimeout(timer);
+        timer = setTimeout(normalize, 140);
       }, { passive: true });
+      gallery.tabIndex = 0;
+      gallery.addEventListener('keydown', function(e) {
+        if (e.key === 'ArrowRight') { e.preventDefault(); smoothTo(nearest() + 1); }
+        if (e.key === 'ArrowLeft') { e.preventDefault(); smoothTo(nearest() - 1); }
+      });
+      requestAnimationFrame(function() { jumpTo(n); });
     });
+
+    // First photo in the story, when it is alone, opens as a full-bleed spread.
+    var lead = document.querySelector('.post-content img');
+    if (lead && !lead.closest('.gallery') && !/logo/i.test(lead.getAttribute('src') || '')) {
+      lead.classList.add('is-spread');
+    }
 
     // 3. Auto-link @handles, skip emails
     document.querySelectorAll('.post-content').forEach(function(root) {

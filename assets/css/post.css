@@ -112,29 +112,101 @@
 .post-content .gallery--grid[data-cols="4"] img { grid-column: span 3; aspect-ratio: 1 / 1; }
 .post-content .gallery--grid[data-cols="1"] img { grid-column: span 12; aspect-ratio: 16 / 9; }
 
-/* 2. CAROUSEL: swipe, arrows, dots */
-.post-content .gallery--carousel { position: relative; display: block; margin: 48px auto; padding: 0 52px; }
-.post-content .carousel-track {
-  display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory;
-  scrollbar-width: none; -webkit-overflow-scrolling: touch; padding: 4px 2px;
+.post-content > p:first-of-type {
+  font-size: 1.22em;
+  line-height: 1.65;
+  color: #fff;
 }
-.post-content .carousel-track::-webkit-scrollbar { display: none; }
-.post-content .gallery--carousel img {
-  flex: 0 0 78%; width: 78%; height: auto; aspect-ratio: 16 / 10; object-fit: cover;
-  scroll-snap-align: center; border-radius: 6px; margin: 0;
+
+/* Full-bleed opener: one photo, edge to edge */
+.post-content .gallery--spread,
+.post-content img.is-spread {
+  display: block;
+  width: 100vw;
+  max-width: 100vw;
+  height: min(86vh, 920px);
+  object-fit: cover;
+  border-radius: 0;
+  margin: 56px 0;
+  margin-left: calc(50% - 50vw);
 }
-.post-content .gallery--carousel img.is-portrait { flex-basis: 42%; width: 42%; aspect-ratio: 3 / 4; }
-.post-content .gallery--carousel img.is-landscape { flex-basis: 78%; width: 78%; aspect-ratio: 16 / 10; }
+.post-content .gallery--spread {
+  height: auto;
+  object-fit: unset;
+}
+.post-content .gallery--spread img {
+  width: 100%;
+  height: min(86vh, 920px);
+  object-fit: cover;
+  border-radius: 0;
+  display: block;
+  margin: 0;
+}
+
+/* Large galleries: one big slide, peek of the next, infinite loop */
+.post-content .gallery--carousel {
+  position: relative;
+  display: block;
+  width: 100vw;
+  max-width: 100vw;
+  margin: 56px 0;
+  margin-left: calc(50% - 50vw);
+  padding: 0;
+}
+.post-content .gallery--carousel .carousel-track {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  padding: 0;
+}
+.post-content .gallery--carousel .carousel-track::-webkit-scrollbar { display: none; }
+.post-content .gallery--carousel .carousel-slide {
+  flex: 0 0 min(78vw, 1180px);
+  width: min(78vw, 1180px);
+  height: min(78vh, 820px);
+  margin: 0;
+  scroll-snap-align: center;
+}
+.post-content .gallery--carousel .carousel-slide img,
+.post-content .gallery--carousel img.is-portrait,
+.post-content .gallery--carousel img.is-landscape {
+  width: 100%;
+  height: 100%;
+  flex: none;
+  aspect-ratio: auto;
+  object-fit: cover;
+  border-radius: 2px;
+  display: block;
+  margin: 0;
+}
 .post-content .carousel-btn {
   position: absolute; top: 50%; transform: translateY(-50%); z-index: 3;
-  width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.3);
-  background: rgba(0,0,0,0.65); color: #fff; font-size: 26px; line-height: 1; cursor: pointer;
+  width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.35);
+  background: rgba(0,0,0,0.55); color: #fff; font-size: 28px; line-height: 1; cursor: pointer;
 }
-.post-content .carousel-btn--prev { left: 0; }
-.post-content .carousel-btn--next { right: 0; }
-.post-content .carousel-dots { display: flex; justify-content: center; gap: 8px; margin-top: 14px; }
+.post-content .carousel-btn--prev { left: 18px; }
+.post-content .carousel-btn--next { right: 18px; }
+.post-content .carousel-dots { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .post-content .carousel-dot { width: 8px; height: 8px; border-radius: 50%; border: 0; background: #444; cursor: pointer; padding: 0; }
 .post-content .carousel-dot.is-active { background: #E12BC0; }
+
+@media (max-width: 900px) {
+  .post-content .gallery--carousel .carousel-slide {
+    flex-basis: 88vw;
+    width: 88vw;
+    height: 62vh;
+  }
+  .post-content .gallery--spread,
+  .post-content .gallery--spread img,
+  .post-content img.is-spread { height: 62vh; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .post-content .gallery--carousel .carousel-track { scroll-behavior: auto; }
+}
 
 /* 3. MASONRY: mixed portrait + landscape, no cropping */
 .post-content .gallery--masonry { display: block; columns: 3 280px; column-gap: 16px; margin: 48px auto; }
@@ -146,40 +218,28 @@
 .post-content .gallery--stacked img.is-portrait { max-width: 720px; margin-left: auto; margin-right: auto; }
 .post-content .gallery--stacked img.is-landscape { max-width: 1120px; }
 
-/* Single images in text stay large */
+/* Single images in text stay large, unless marked as the opening spread */
 .post-content > p > img:only-child { display: block; width: 100%; max-width: 1120px; height: auto; border-radius: 6px; margin: 48px auto; }
-
-@media (max-width: 900px) {
-  .post-content .gallery--carousel { padding: 0; }
-  .post-content .gallery--carousel img { flex-basis: 86%; width: 86%; }
-  .post-content .gallery--carousel img.is-portrait { flex-basis: 62%; width: 62%; }
-  .post-content .carousel-btn { display: none; }
+.post-content > p > img.is-spread {
+  width: 100vw;
+  max-width: 100vw;
+  height: min(86vh, 920px);
+  object-fit: cover;
+  border-radius: 0;
+  margin-top: 56px;
+  margin-bottom: 56px;
+  margin-left: calc(50% - 50vw);
+  margin-right: 0;
+}
+@media (max-width: 700px) {
   .post-content .gallery--grid[data-cols="2"] img,
   .post-content .gallery--grid[data-cols="3"] img,
-  .post-content .gallery--grid[data-cols="4"] img { grid-column: span 12; aspect-ratio: auto; height: auto; }
-}
-/* Portrait carousel: tall slides, 3 visible on desktop, 1 on mobile */
-.post-content .gallery--carousel[data-ratio="portrait"] {
-  padding: 0 52px;
-}
-.post-content .gallery--carousel[data-ratio="portrait"] .carousel-track {
-  gap: 16px; align-items: stretch;
-}
-.post-content .gallery--carousel[data-ratio="portrait"] img {
-  flex: 0 0 32%; width: 32%; height: 72vh; max-height: 720px;
-  aspect-ratio: 3 / 4; object-fit: cover;
-}
-.post-content .gallery--carousel[data-ratio="portrait"] img.is-landscape {
-  flex-basis: 32%; width: 32%; aspect-ratio: 3 / 4;
-}
-
-@media (max-width: 900px) {
-  .post-content .gallery--carousel[data-ratio="portrait"] { padding: 0; }
-  .post-content .gallery--carousel[data-ratio="portrait"] img {
-    flex-basis: 82%; width: 82%; height: 62vh; max-height: 560px;
+  .post-content .gallery--grid[data-cols="4"] img {
+    grid-column: span 6;
+    aspect-ratio: 3 / 4;
+    height: auto;
   }
 }
-/* Hero: blurred backdrop + slow drift to hide low-res */
 .post-hero { position: relative; overflow: hidden; isolation: isolate; }
 .post-hero::before {
   content: ""; position: absolute; inset: -24px; z-index: 0;
