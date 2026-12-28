@@ -3,17 +3,19 @@ title: "Dami Tejerina"
 page_title: "Argentine Rhythm"
 description: "We met Argentine DJ Dami Tejerina in South Beach during his busy tour for a sunny chat about his career and his passion for making people dance. He recalled starting out in Buenos Aires with borrowed equipment, late nights, and a search for his own sound, a sound that now takes him around the world with a distinctly Argentine touch. “Every city has its own energy,” he said, “and that’s what motivates me to keep creating. The connection with people is everything.”"
 date: 2025-10-31
-cover_image: /images/culture/dami-tejerina-dj.jpeg
+cover_image: /images/culture/dami-cover.jpg
 external_url: "https://www.miamix.io/culture-arts/dami-tejerina"
 channel: [Culture]
 business_name: ""
 author: "Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/culture/dami-tejerina-dj.jpeg
+_thumbnail: /images/culture/dami-cover.jpg
 ---
 
 We had the pleasure of meeting Dami Tejerina in South Beach on a sunny afternoon filled with good vibes. The Argentine DJ arrived in Miami in the middle of a busy tour, and we took the opportunity to chat about his career, his beginnings, and everything he has to offer. With a constant smile and a sense of humility, Dami shared details about his life behind the turntables and his passion for making people dance.
+
+{% include gallery.html folder="/images/culture" images="dami-01.jpg|dami-02.jpg|dami-03.jpg|dami-04.jpg|dami-05.jpg" %}
 
 <!-- VIDEO: YouTube or Vimeo link, or file="/assets/video/clip.mp4" -->
 {% include video.html url="https://www.youtube.com/embed/wZKdqvUPcfQ?feature=oembed" caption="Dami Tejerina en MIAMIX" %}
