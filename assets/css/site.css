@@ -54,6 +54,19 @@ body { font-family: 'transat', 'Jost', 'Montserrat', sans-serif; font-weight: 30
   font-style: italic;
   font-synthesis: none;
 }
+
+/* Quotes: Zeitung italic, set to the lightest weight.
+   The kit currently only serves Regular and Bold, so this
+   resolves to Regular italic until a thinner italic is added. */
+blockquote,
+q,
+.quote,
+.ad-quote {
+  font-family: "zeitung", "transat", "Jost", sans-serif;
+  font-style: italic;
+  font-weight: 100;
+  font-synthesis: none;
+}
 a { text-decoration: none; color: inherit; }
 img { max-width: 100%; }
 :focus-visible { outline: 2px solid var(--primary-pink); outline-offset: 3px; }

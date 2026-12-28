@@ -63,7 +63,7 @@ a.ad-eyebrow:hover { color: #fff; }
 .ad-role { margin-top: 14px; font-size: .75rem; font-weight: 400; letter-spacing: .22em; text-transform: uppercase; color: #e6e6e6; }
 .ad-hero-intro { margin-top: 14px; font-size: .98rem; font-weight: 300; line-height: 1.6; color: #fff; padding-left: 16px; border-left: 1px solid var(--primary-pink); }
 .ad-host-card .ad-text { margin-top: 12px; font-size: .95rem; line-height: 1.65; }
-.ad-quote { margin: 14px 0 0; padding-left: 20px; border-left: 1px solid var(--primary-pink); font-size: 1.05rem; font-weight: 200; line-height: 1.55; }
+.ad-quote { margin: 14px 0 0; padding-left: 20px; border-left: 1px solid var(--primary-pink); font-family: "zeitung", "transat", "Jost", sans-serif; font-size: 1.05rem; font-style: italic; font-weight: 100; font-synthesis: none; line-height: 1.55; }
 .ad-host-card__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-top: 16px; }
 .ad-timeline { display: flex; flex-wrap: wrap; gap: 8px; }
 .ad-timeline li { padding: 7px 12px; border: 1px solid #555; font-size: .68rem; font-weight: 400; letter-spacing: .18em; text-transform: uppercase; color: #e6e6e6; }
