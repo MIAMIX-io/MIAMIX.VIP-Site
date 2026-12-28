@@ -3,14 +3,14 @@ title: "AFA & DiDi"
 page_title: "Strategic Partnership"
 description: "At an event with sports figures, media and corporate leaders, AFA announced its new partnership with DiDi. The collaboration makes DiDi an Official Sponsor of the Argentine National Team, and connects two worlds that inspire and mobilize millions: mobility and football."
 date: 2025-10-10
-cover_image: /images/sports/MIA_AFA4_OFFICE_DAV6.jpg
+cover_image: /images/sports/didi-01.jpg
 external_url: "https://www.miamix.io/sports-miamix-member/blog-post-title-one-5p89y-2t43z-wnyzz-6e6nt"
 channel: [Sports]
 business_name: ""
 author: "Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/sports/MIA_AFA4_OFFICE_DAV6.jpg
+_thumbnail: /images/sports/didi-01.jpg
 ---
 
 At an event that brought together sports figures, media representatives, and corporate leaders, the Argentine Football Association (AFA) announced its new partnership with DiDi, the renowned global mobility platform.
@@ -37,6 +37,6 @@ The agreement is envisioned as a long-term collaboration, featuring special acti
 Special thanks to our colleague Silvina Fuentes for her kind invitation to the event, and to Cecilia Álvarez for coordinating access to the official photographic content.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/sports" images="IMG_9092.JPG" cols=3 %}
+{% include gallery.html folder="/images/sports" images="didi-01.jpg|didi-02.jpg|didi-03.jpg|didi-04.jpg|didi-05.jpg|didi-06.jpg|didi-07.jpg|didi-08.jpg" %}
 
 PH: AFTER ALL [@afterallproductions](https://www.instagram.com/afterallproductions/?hl=en)

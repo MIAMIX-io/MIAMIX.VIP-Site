@@ -3,14 +3,14 @@ title: "Argentina In Miami"
 page_title: "Sport & Style"
 description: "Miami welcomed Argentina as if a movie star were arriving on the red carpet. Two friendlies against Venezuela and Puerto Rico became more than preparation matches. They were confirmation that this world champion team understands image is as important as results, from the redesigned Adidas home jersey with metallic details and golden touches for the third star to the oversize jackets and limited sneakers on arrival."
 date: 2025-10-19
-cover_image: /images/sports/IMG_9317.jpg
+cover_image: /images/sports/ar-01.jpg
 external_url: "https://www.miamix.io/sports-miamix-member/seleccion-arg-miami"
 channel: [Sports]
 business_name: "Argentina National Team"
 author: "Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/sports/IMG_9317.jpg
+_thumbnail: /images/sports/ar-01.jpg
 ---
 
 Miami welcomed the Argentina National Team as if a movie star were arriving on the red carpet. Two friendlies against Venezuela and Puerto Rico became more than just preparation matches: they were confirmation that this world champion team understands that their image is as important as their results. With each arrival at the stadium, at each press conference, the players displayed a sophisticated visual code that speaks of both present and future.
@@ -21,7 +21,7 @@ The first match, played on October 10 at Hard Rock Stadium, pitted Argentina aga
 
 Four days later, at Chase Stadium in Fort Lauderdale, Argentina crushed Puerto Rico 6-0 with Messi back and in his best playmaker form. Two assists from the captain sealed a perfect afternoon, but what happened off the pitch was equally striking. The players arrived at the stadium with carefully assembled looks: oversize jackets, limited edition sneakers, minimalist sunglasses. They didn't look like footballers going to a match, but influencers attending an exclusive event.
 
-{% include gallery.html folder="/images/sports" images="IMG_9317.jpg|IMG_9499.jpg" cols=2 %}
+{% include gallery.html folder="/images/sports" images="ar-01.jpg|ar-02.jpg|ar-03.jpg|ar-04.jpg|ar-05.jpg|ar-06.jpg|ar-07.jpg|ar-08.jpg|ar-09.jpg|ar-10.jpg" %}
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
 
@@ -36,8 +36,5 @@ Miami, a city where luxury, multiculturalism, and global trends converge, proved
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
 
 The phenomenon is not accidental. In a world where sport and fashion feed off each other, Argentina understood that communicating well is part of winning. Every detail counts: from the players' haircuts to the type of watch they wear when getting off the plane. Image is cared for with the same dedication as physical preparation, and it shows. It's not vanity, it's professionalism adapted to current times.
-
-<!-- SINGLE IMAGE -->
-![Argentina in Miami](/images/sports/IMG_9499.jpg)
 
 In the end, the Miami tour left more than two victories on the scoreboard. It left a clear picture: Argentina is world champion and behaves as such in every aspect. Because in 2025, being great in football also means knowing how to present yourself to the world. And in that, the Albiceleste no longer has rivals.
