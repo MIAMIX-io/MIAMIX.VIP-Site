@@ -19,5 +19,3 @@ As a spectator and supporter of Inter Miami, experiencing this stage of the team
 {% include video.html url="https://www.youtube.com/embed/INvVs5wrNEE?feature=oembed" caption="Inter Miami FC" %}
 
 The match against Jamaica's Cavaliers was one of those games where the atmosphere was festive, the stadium buzzing, and everything seemed to be going in Inter's favor. The team won clearly, and the atmosphere was optimistic. The fans, many of them carrying flags, personalized jerseys, and even shed tears of emotion, experienced a magical day that reinforced their connection with the team.
-
-[Read More](https://miamix.us/inter-de-miami/)

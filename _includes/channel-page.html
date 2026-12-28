@@ -26,7 +26,7 @@
     <link rel="stylesheet" href="/assets/css/site.css">
     <link rel="stylesheet" href="/assets/css/channel.css">
 </head>
-<body>
+<body class="channel-{{ include.channel | downcase | replace: ' ', '-' }}">
 
     {% include header.html %}
 

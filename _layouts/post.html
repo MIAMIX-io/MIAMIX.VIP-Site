@@ -33,7 +33,11 @@ layout: null
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/post.css">
 </head>
-<body class="post-page">
+{%- assign cover_tone = '' -%}
+{%- if ch == 'Inter Miami' or ch == 'InterMIA' or ch == 'Sports' -%}
+  {%- assign cover_tone = ' cover-quiet' -%}
+{%- endif -%}
+<body class="post-page{{ cover_tone }}">
   {% include header.html %}
 
   {%- assign hero_img = page.cover_image | default: page.cover -%}
@@ -66,6 +70,107 @@ layout: null
 
   <script>
   document.addEventListener('DOMContentLoaded', function() {
+    // Break a big gallery into the text that follows it, so a story is not
+    // one wide carousel and then a wall of paragraphs.
+    function imgEl(src) {
+      var img = document.createElement('img');
+      img.src = src;
+      img.alt = '';
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      return img;
+    }
+    function spreadNode(src) {
+      var d = document.createElement('div');
+      d.className = 'gallery gallery--spread';
+      d.appendChild(imgEl(src));
+      return d;
+    }
+    function gridNode(srcs) {
+      var d = document.createElement('div');
+      d.className = 'gallery gallery--grid';
+      d.setAttribute('data-cols', (srcs.length === 2 || srcs.length === 4) ? '2' : '3');
+      srcs.forEach(function(src) { d.appendChild(imgEl(src)); });
+      return d;
+    }
+    function carouselNode(srcs) {
+      var d = document.createElement('div');
+      d.className = 'gallery gallery--carousel';
+      d.setAttribute('data-type', 'carousel');
+      var prev = document.createElement('button');
+      prev.type = 'button';
+      prev.className = 'carousel-btn carousel-btn--prev';
+      prev.setAttribute('aria-label', 'Previous image');
+      prev.innerHTML = '&#8249;';
+      var next = document.createElement('button');
+      next.type = 'button';
+      next.className = 'carousel-btn carousel-btn--next';
+      next.setAttribute('aria-label', 'Next image');
+      next.innerHTML = '&#8250;';
+      var track = document.createElement('div');
+      track.className = 'carousel-track';
+      srcs.forEach(function(src) {
+        var fig = document.createElement('figure');
+        fig.className = 'carousel-slide';
+        fig.appendChild(imgEl(src));
+        track.appendChild(fig);
+      });
+      var dots = document.createElement('div');
+      dots.className = 'carousel-dots';
+      d.appendChild(prev);
+      d.appendChild(track);
+      d.appendChild(next);
+      d.appendChild(dots);
+      return d;
+    }
+    document.querySelectorAll('.post-content').forEach(function(root) {
+      Array.prototype.slice.call(root.querySelectorAll(':scope > .gallery')).forEach(function(gallery) {
+        var srcs = Array.prototype.map.call(
+          gallery.querySelectorAll('.carousel-slide img, :scope > img'),
+          function(img) { return img.getAttribute('src'); }
+        ).filter(Boolean);
+        var paras = [];
+        var n = gallery.nextElementSibling;
+        while (n) {
+          if (n.tagName === 'P' && (n.textContent || '').trim().length > 40 && !n.querySelector('img')) paras.push(n);
+          n = n.nextElementSibling;
+        }
+        if (srcs.length < 5 || paras.length < 3) return;
+        var pieces = [];
+        var cursor = 0;
+        var slot = 0;
+        while (cursor < srcs.length) {
+          var remain = srcs.length - cursor;
+          var last = slot >= paras.length - 1;
+          var node;
+          if (cursor === 0) {
+            node = spreadNode(srcs[0]);
+            cursor += 1;
+          } else if (remain >= 5 && (last || paras.length - slot <= 2)) {
+            node = carouselNode(srcs.slice(cursor));
+            cursor = srcs.length;
+          } else {
+            var take = Math.min(2, remain);
+            if (remain === 3) take = 3;
+            node = take === 1 ? spreadNode(srcs[cursor]) : gridNode(srcs.slice(cursor, cursor + take));
+            cursor += take;
+          }
+          pieces.push({ at: Math.min(slot, paras.length - 1), node: node });
+          slot += 2;
+        }
+        var groups = {};
+        pieces.forEach(function(p) { (groups[p.at] = groups[p.at] || []).push(p.node); });
+        Object.keys(groups).map(Number).sort(function(a, b) { return b - a; }).forEach(function(at) {
+          var anchor = paras[at];
+          groups[at].forEach(function(node) {
+            anchor.insertAdjacentElement('afterend', node);
+            anchor = node;
+          });
+        });
+        gallery.remove();
+      });
+    });
+
     // 1. Orientation
     document.querySelectorAll('.post-content img').forEach(function(img) {
       function tag() {
