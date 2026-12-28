@@ -11,7 +11,7 @@
   overflow: hidden;
   background-image: var(--hero-image);
   background-size: cover;
-  background-position: center 30%;
+  background-position: var(--hero-pos, center 30%);
   background-repeat: no-repeat;
 }
 .post-hero-overlay {
@@ -90,7 +90,7 @@
 }
 
 @media (max-width: 900px) {
-  .post-hero { height: 82svh; min-height: 520px; background-position: center 25%; }
+  .post-hero { height: 82svh; min-height: 520px; background-position: var(--hero-pos, center 30%); }
   .post-hero-content { padding: 0 20px 48px; }
   .post-content { font-size: 17px; line-height: 1.8; padding: 0 20px; }
   .post-content .gallery img.is-portrait,
@@ -243,12 +243,12 @@
 .post-hero { position: relative; overflow: hidden; isolation: isolate; }
 .post-hero::before {
   content: ""; position: absolute; inset: -24px; z-index: 0;
-  background-image: var(--hero-image); background-size: cover; background-position: center 30%;
+  background-image: var(--hero-image); background-size: cover; background-position: var(--hero-pos, center 30%);
   filter: blur(22px) brightness(0.55) saturate(1.1); transform: scale(1.15);
 }
 .post-hero::after {
   content: ""; position: absolute; inset: 0; z-index: 1;
-  background-image: var(--hero-image); background-size: cover; background-position: center 30%;
+  background-image: var(--hero-image); background-size: cover; background-position: var(--hero-pos, center 30%);
   animation: hero-drift 26s ease-in-out infinite alternate;
 }
 .post-hero-overlay { z-index: 2; }
@@ -268,7 +268,10 @@
   filter: blur(8px) brightness(0.32) saturate(0.62);
   opacity: 0.4;
 }
-/* Logos stay logo-sized inside posts */
+.post-content .gallery img,
+.post-content img.is-spread {
+  transition: object-position 0.35s ease;
+}
 .post-content > p > img[src*="logo" i]:only-child,
 .post-content img.logo {
   display: inline-block;
