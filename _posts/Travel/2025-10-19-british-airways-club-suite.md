@@ -3,20 +3,22 @@ title: "British Airways Club Suite"
 page_title: "Privacy & Comfort"
 description: "Traveling from Buenos Aires to London always carries excitement. Doing it in British Airways Club Suite on the modern A350-1000 transforms it into luxury and well being, from boarding at Ezeiza with understated British service to a quiet cabin, high ceilings, ambient lighting and pressurization at 6,000 feet."
 date: 2025-10-19
-cover_image: /images/travel/IMG_4402.jpeg
+cover_image: /images/travel/ba-cover.jpg
 external_url: "https://www.miamix.io/travel-leisure/britishairwaysclubsuite"
 channel: [Travel]
 business_name: "British Airways"
 author: "Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/travel/IMG_4402.jpeg
+_thumbnail: /images/travel/ba-cover.jpg
 ---
 
 <!-- VIDEO: YouTube or Vimeo link, or file="/assets/video/clip.mp4" -->
 {% include video.html url="https://www.youtube.com/embed/qbC49KnLTG8?feature=oembed" caption="Suite Club de British Airways" %}
 
 Traveling from Buenos Aires to London always carries an air of excitement and anticipation. But doing so in Business Class with British Airways, aboard the modern Airbus A350-1000, transforms the journey into an experience of luxury and well-being. With a total duration of approximately 17 hours and 15 minutes, including a layover in Rio de Janeiro, the trip combines technology, elegance, and sustainability in perfect harmony.
+
+{% include gallery.html folder="/images/travel" images="ba-01.jpg|ba-02.jpg|ba-03.jpg|ba-04.jpg|ba-05.jpg|ba-06.jpg|ba-07.jpg" %}
 
 <!-- SINGLE IMAGE -->
 

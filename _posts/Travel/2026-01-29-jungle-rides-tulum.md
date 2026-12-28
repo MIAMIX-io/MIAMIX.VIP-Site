@@ -3,22 +3,21 @@ title: "Jungle Rides Tulum"
 page_title: "Moving With the Jungle"
 description: "Tulum is meant to be experienced through the senses. We have visited many times searching for ways to connect with nature, to feel the jungle, the sea, and the freedom that only this corner of the Mexican Caribbean can offer. In Tulum it is not just about arriving, but about how you move."
 date: 2026-01-29
-cover_image: /images/travel/0d180519-6107-4fd7-9369-3b7f00ddaf47.JPG
+cover_image: /images/travel/jr-cover.jpg
 external_url: "https://www.miamix.io/travel-leisure/jungle-rides-tulum"
 channel: [Travel]
 business_name: "Jungle Rides Tulum"
 author: "Robert Eldridge"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/travel/0d180519-6107-4fd7-9369-3b7f00ddaf47.JPG
+_thumbnail: /images/travel/jr-cover.jpg
 ---
 
 <!-- SINGLE IMAGE -->
 
 Tulum is a destination meant to be experienced through the senses. We’ve visited it many times, always searching for ways to connect with nature, to feel the jungle, the sea, and the freedom that only this corner of the Mexican Caribbean can offer. Each trip reminds us that in Tulum it’s not just about arriving, but about how you move, because along that journey lie the true pleasures of the destination.
 
-<!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/travel" images="0d180519-6107-4fd7-9369-3b7f00ddaf47.JPG" cols=2 %}
+{% include gallery.html folder="/images/travel" images="jr-01.jpg|jr-02.jpg|jr-03.jpg|jr-04.jpg|jr-05.jpg|jr-06.jpg|jr-07.jpg|jr-08.jpg" %}
 
 Getting around Tulum is, without a doubt, the best-kept secret to discovering its wonders. Hidden beaches, dirt roads winding through the jungle, secret cenotes, and local spots are not explored the same way by taxi or conventional transportation. That’s where Jungle Rides Tulum makes all the difference, offering an authentic, practical, and adventurous way to experience paradise.
 
