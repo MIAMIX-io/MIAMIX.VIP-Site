@@ -14,7 +14,12 @@
   {% for post in posts %}
     {% unless seen contains post.title %}
     {% assign seen = seen | append: post.title | append: "|" %}
-    {% assign thumb = site.data.thumbs[post.slug] | default: post.cover_image | default: post.thumbnail | default: post.image %}
+    {% assign stem = post.path | split: '/' | last | remove: '.md' %}
+    {% if site.data.thumbs contains stem %}
+      {% assign thumb = '/assets/thumbs/' | append: stem | append: '.webp' | replace: ' ', '%20' %}
+    {% else %}
+      {% assign thumb = post.cover_image | default: post.thumbnail | default: post.image %}
+    {% endif %}
     {% assign label = site.data.channels.labels[post.channel] | default: post.channel %}
 
     {%- comment -%} CARD DESCRIPTION: description > subtitle > excerpt, never just a "By ..." line {%- endcomment -%}

@@ -6,7 +6,7 @@
 {%- assign first_stem = first_post.path | split: '/' | last | remove: '.md' -%}
 <section class="row{% if include.variant %} row--{{ include.variant }}{% endif %}" id="{{ include.id }}" data-row aria-labelledby="{{ include.id }}-title" style="--accent: {{ include.accent | default: '#d9008d' }};">
     {%- if site.data.thumbs contains first_stem %}
-    <div class="row-bg" style="background-image: url('/assets/thumbs/{{ first_stem }}.webp');" aria-hidden="true"></div>
+    <div class="row-bg" style="background-image: url('/assets/thumbs/{{ first_stem | replace: ' ', '%20' }}.webp');" aria-hidden="true"></div>
     {%- endif %}
 
     <div class="row-head">

@@ -29,9 +29,8 @@ QUALITY = 78
 
 Image.MAX_IMAGE_PIXELS = None  # some originals are very large
 
-KEY_RE = re.compile(r"^(cover_image|_thumbnail):\s*(?:>-?\s*)?(\S*)\s*$")
+KEY_RE = re.compile(r"^(cover_image|_thumbnail|image):\s*(.*)$")
 BODY_IMG_RE = re.compile(r"!\[[^\]]*\]\((/[^)\s]+)\)")
-
 
 def source_image(md_file: Path):
     """Return the site-relative path of the best source image, or None."""
@@ -43,14 +42,18 @@ def source_image(md_file: Path):
         while i < len(lines) and lines[i].strip() != "---":
             m = KEY_RE.match(lines[i])
             if m:
-                value = m.group(2)
-                if not value and i + 1 < len(lines):
-                    value = lines[i + 1].strip()
-                if value.startswith("/"):
-                    found[m.group(1)] = value
+                raw = m.group(2).strip()
+                if raw in (">", ">-", "|", "|-", ""):
+                    j = i + 1
+                    while j < len(lines) and not lines[j].strip():
+                        j += 1
+                    raw = lines[j].strip() if j < len(lines) else ""
+                path = raw.strip("'\"")
+                if path.startswith("/"):
+                    found[m.group(1)] = path
             i += 1
         body_start = i + 1
-    for key in ("cover_image", "_thumbnail"):
+    for key in ("cover_image", "_thumbnail", "image"):
         if key in found:
             return found[key]
     m = BODY_IMG_RE.search("\n".join(lines[body_start:]))
@@ -63,6 +66,8 @@ def main() -> int:
     made = skipped = missing = 0
     stems = []
     for md in sorted(POSTS.rglob("*.md")):
+        if md.name.startswith("_"):
+            continue
         rel = source_image(md)
         if not rel:
             print(f"no image: {md.name}")
