@@ -85,8 +85,28 @@
     overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch;
     cursor: grab; overscroll-behavior-x: contain;
     scroll-snap-type: none; scroll-padding-inline: 48px;
-    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 5%, #000 95%, transparent 100%);
-    mask-image: linear-gradient(90deg, transparent 0%, #000 5%, #000 95%, transparent 100%);
+    -webkit-mask-image: linear-gradient(90deg,
+      rgba(0,0,0,.28) 0%,
+      rgba(0,0,0,.46) 2%,
+      rgba(0,0,0,.68) 4%,
+      rgba(0,0,0,.86) 6.5%,
+      #000 9%,
+      #000 91%,
+      rgba(0,0,0,.86) 93.5%,
+      rgba(0,0,0,.68) 96%,
+      rgba(0,0,0,.46) 98%,
+      rgba(0,0,0,.28) 100%);
+    mask-image: linear-gradient(90deg,
+      rgba(0,0,0,.28) 0%,
+      rgba(0,0,0,.46) 2%,
+      rgba(0,0,0,.68) 4%,
+      rgba(0,0,0,.86) 6.5%,
+      #000 9%,
+      #000 91%,
+      rgba(0,0,0,.86) 93.5%,
+      rgba(0,0,0,.68) 96%,
+      rgba(0,0,0,.46) 98%,
+      rgba(0,0,0,.28) 100%);
 }
 .row-track::-webkit-scrollbar { display: none; }
 .row-track.is-dragging { cursor: grabbing; user-select: none; scroll-snap-type: none; }
@@ -372,8 +392,28 @@
   gap: 22px;
   padding: 28px 0 36px;
   scroll-padding-inline: 8vw;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
-  mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg,
+    rgba(0,0,0,.2) 0%,
+    rgba(0,0,0,.38) 3.5%,
+    rgba(0,0,0,.6) 7%,
+    rgba(0,0,0,.82) 11%,
+    #000 15%,
+    #000 85%,
+    rgba(0,0,0,.82) 89%,
+    rgba(0,0,0,.6) 93%,
+    rgba(0,0,0,.38) 96.5%,
+    rgba(0,0,0,.2) 100%);
+  mask-image: linear-gradient(90deg,
+    rgba(0,0,0,.2) 0%,
+    rgba(0,0,0,.38) 3.5%,
+    rgba(0,0,0,.6) 7%,
+    rgba(0,0,0,.82) 11%,
+    #000 15%,
+    #000 85%,
+    rgba(0,0,0,.82) 89%,
+    rgba(0,0,0,.6) 93%,
+    rgba(0,0,0,.38) 96.5%,
+    rgba(0,0,0,.2) 100%);
 }
 .row--lead .poster {
   width: calc((100% - 44px) / 3.05);
@@ -390,8 +430,28 @@
   .row--lead .row-track {
     gap: 14px;
     padding: 20px 0 26px;
-    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 6%, #000 82%, transparent 100%);
-    mask-image: linear-gradient(90deg, transparent 0%, #000 6%, #000 82%, transparent 100%);
+    -webkit-mask-image: linear-gradient(90deg,
+      rgba(0,0,0,.22) 0%,
+      rgba(0,0,0,.42) 3%,
+      rgba(0,0,0,.68) 7%,
+      rgba(0,0,0,.88) 11%,
+      #000 15%,
+      #000 85%,
+      rgba(0,0,0,.88) 89%,
+      rgba(0,0,0,.68) 93%,
+      rgba(0,0,0,.42) 97%,
+      rgba(0,0,0,.22) 100%);
+    mask-image: linear-gradient(90deg,
+      rgba(0,0,0,.22) 0%,
+      rgba(0,0,0,.42) 3%,
+      rgba(0,0,0,.68) 7%,
+      rgba(0,0,0,.88) 11%,
+      #000 15%,
+      #000 85%,
+      rgba(0,0,0,.88) 89%,
+      rgba(0,0,0,.68) 93%,
+      rgba(0,0,0,.42) 97%,
+      rgba(0,0,0,.22) 100%);
   }
   .row--lead .poster { width: calc((100% - 14px) / 1.45); }
   .row--lead .poster-title { font-size: 1.02rem; }
