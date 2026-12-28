@@ -3,17 +3,19 @@ title: "Rodrigo De Paul"
 page_title: "Puts on the Pink"
 description: "Rodrigo De Paul officially joined Inter Miami CF in a high-profile move from Atlético Madrid, bringing the Argentine midfielder to the pink side alongside Lionel Messi. Introduced before a packed crowd, De Paul signed a contract through 2028, marking a new chapter in his career and the club’s ambitions."
 date: 2025-10-09
-cover_image: /images/intermia/IMG_7188-819x1024.jpg
+cover_image: /images/intermia/rdp-cover.jpg
 external_url: "https://www.miamix.io/inter-miami-cf/rodrigo-de-paul-puts-on-the-pink"
 channel: [Inter Miami, Sports]
 business_name: "Inter Miami CF"
 author: "Silvina Fuentes & Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/intermia/IMG_7188-819x1024.jpg
+_thumbnail: /images/intermia/rdp-cover.jpg
 ---
 
 The summer heat in Florida was even stronger, but it wasn't because of the weather: it was because of Rodrigo De Paul's official arrival at Inter Miami CF. In front of a stadium packed with fans and cameras, the "Little Engine" of the Argentine National Team was introduced as the new star of the pink team, accompanied by his family and the always radiant Tini Stoessel, who didn't stop smiling throughout the event.
+
+{% include gallery.html folder="/images/intermia" images="rdp-01.jpg|rdp-02.jpg|rdp-03.jpg|rdp-04.jpg|rdp-05.jpg|rdp-06.jpg|rdp-07.jpg|rdp-08.jpg|rdp-09.jpg|rdp-10.jpg" %}
 
 The deal that brought the midfielder from Atlético Madrid was worth around $35 million, making it one of the most expensive signings in MLS history. A contract until 2028 with an option for a further year, which includes variables based on performance and team titles, marked the beginning of a new phase in the Argentine's career.
 
@@ -24,13 +26,8 @@ In the midfield, De Paul received a standing ovation as he donned the pink numbe
 
 Tini Stoessel's presence did not go unnoticed. The singer, a Latin pop icon, was close to the fans, signed autographs, and accompanied De Paul on a tour of the facilities. Her image alongside Rodrigo also strengthens Inter Miami's brand in the Hispanic and youth market. This isn't just a sports transfer: it's a cultural alliance.
 
-<!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/intermia" images="IMG_7188-819x1024.jpg" cols=3 %}
-
 After the impact of his debut, it was time to show his worth on the pitch. De Paul made his Leagues Cup debut against Atlas and completed the 90 minutes with a solid performance: 93% pass accuracy, eight recoveries, and three chances created. Since then, he has appeared in both MLS and Leagues Cup matches, adding one goal and four assists in his first matches, confirming that his adaptation to North American football was immediate.
 
 The midfielder is already making key appearances in the 2025 season: in MLS, he's starting and coming off the bench, with three assists in just a few games, while in the Leagues Cup, he's contributed one goal and two assists in three appearances. His ability to recover, create, and link up with Messi has given Inter Miami a renewed engine in midfield.
 
 Rodrigo De Paul is no longer just Inter Miami's "new signing," but a key player for the team. His arrival represents much more than a transfer move: he's a symbol of MLS's growth, the club's ambition, and Miami's cultural connection to world football. With the number 7 on his back and the support of his fans, the "Little Engine" has already set Miami in motion for a season that promises to be unforgettable.
-
-[Read More](/rodrigo-de-paul-puts-on-the-pink)
