@@ -1,0 +1,51 @@
+/* Curated Lifestyle story cards. Loaded after creator.css. */
+.curated-page .curated-card__media {
+  aspect-ratio: 3 / 4;
+  max-height: 68vh;
+  border-color: rgba(225,43,192,.28);
+}
+.curated-page .curated-card__body {
+  width: calc(100% - 28px);
+  max-width: none;
+  margin: -28px 14px 0 auto;
+  padding: 14px 16px 13px;
+  background: rgba(10,9,8,.42);
+  border: 0;
+  border-top: 1px solid rgba(225,43,192,.85);
+  border-radius: 0;
+  box-shadow: none;
+  backdrop-filter: blur(18px) saturate(1.15);
+  -webkit-backdrop-filter: blur(18px) saturate(1.15);
+}
+.curated-page .curated-card--flip .curated-card__body { margin-left: 14px; margin-right: auto; }
+.curated-page .curated-card__title {
+  font-family: "gotti-variable", "transat", "Jost", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-synthesis: none;
+  font-size: clamp(.92rem, 1.15vw, 1.08rem);
+  line-height: 1.35;
+  letter-spacing: .14em;
+}
+.curated-page .curated-card__title a { text-shadow: none; }
+.curated-page .curated-card__excerpt { text-shadow: none; }
+.curated-page .curated-card__read {
+  margin-top: 10px;
+  padding-bottom: 0;
+  border-bottom: 0;
+  font-family: "gotti-variable", "transat", "Jost", sans-serif;
+  font-size: .62rem;
+  letter-spacing: .22em;
+  color: rgba(255,255,255,.7);
+}
+.curated-page .curated-card__read:hover { color: #E12BC0; border-color: transparent; }
+@media (max-width: 900px) {
+  .curated-page .curated-card__media { max-height: 62vh; }
+  .curated-page .curated-card__body {
+    width: calc(100% - 24px);
+    margin: -20px 12px 0 auto;
+    padding: 12px 14px 12px;
+    border-radius: 0;
+  }
+  .curated-page .curated-card--flip .curated-card__body { margin-left: 12px; margin-right: auto; }
+}
