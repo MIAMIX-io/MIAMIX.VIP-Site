@@ -10,7 +10,7 @@ business_name: "Inter Miami CF"
 author: "Silvina Fuentes & Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/intermia/rdp-cover.jpg
+_thumbnail: /images/intermia/rdp-03.jpg
 ---
 
 The summer heat in Florida was even stronger, but it wasn't because of the weather: it was because of Rodrigo De Paul's official arrival at Inter Miami CF. In front of a stadium packed with fans and cameras, the "Little Engine" of the Argentine National Team was introduced as the new star of the pink team, accompanied by his family and the always radiant Tini Stoessel, who didn't stop smiling throughout the event.
