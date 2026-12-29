@@ -6,6 +6,7 @@ layout: null
 <head>
 <meta charset="UTF-8">
   <link rel="stylesheet" href="https://use.typekit.net/oga2ozf.css">
+<link rel="icon" type="image/png" href="/images/MIAMIX-favicon-2.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>MIAMIX Events | Professional Event Staffing in Miami</title>
 <meta name="description" content="Professional waitstaff, bartenders and hospitality staffing for private parties, corporate events, weddings and special occasions in Miami and South Florida.">
@@ -48,7 +49,7 @@ html, body { max-width: 100%; overflow-x: hidden; overflow-x: clip; }
 html { scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; }
 body { background: #000; color: #fff; font-family: 'transat', 'Jost', sans-serif; -webkit-font-smoothing: antialiased; }
 img, svg { max-width: 100%; }
-h1, h2, h3, a, p { overflow-wrap: anywhere; }
+h1, h2, h3, a, p { overflow-wrap: break-word; }
 
 /* Brand colors as plain CSS so highlights never depend on the Tailwind config loading */
 .text-brand-magenta { color: var(--magenta); }
@@ -157,11 +158,42 @@ h1, h2, h3, a, p { overflow-wrap: anywhere; }
 }
 #mobile-menu-btn { text-shadow: 0 2px 14px rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,.6); }
 
-/* HERO: full screen, drifting overcast gradient */
-.hero-full { min-height: 100vh; min-height: 100lvh; }
+/* HERO: full screen, copy sitting low so the photo stays open */
+.hero-full { min-height: 100vh; min-height: 100svh; }
 .hero {
   position: relative; isolation: isolate; overflow: hidden;
-  background: var(--hero-img) center / cover no-repeat, #000;
+  display: flex; align-items: flex-end;
+  background: var(--hero-img) center 30% / cover no-repeat, #000;
+}
+.hero-copy { width: 100%; max-width: 1280px; margin: 0 auto; padding: 128px 24px clamp(48px, 9vh, 104px); }
+.hero-copy .kicker { font-size: 13px; margin-bottom: 18px; }
+.hero h1 {
+  margin: 0 0 18px; max-width: 16ch;
+  font-size: clamp(2.6rem, 6.4vw, 6.4rem); font-weight: 200; line-height: .95;
+  letter-spacing: .04em; text-transform: uppercase;
+}
+.hero h1 span { color: var(--magenta); }
+.hero-lead { max-width: 38rem; margin: 0 0 28px; font-size: clamp(1.05rem, 1.5vw, 1.3rem); font-weight: 300; line-height: 1.6; color: #fff; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.hero-ghost {
+  display: inline-block; padding: 16px 28px;
+  border: 1px solid rgba(255,255,255,.55); color: #fff;
+  letter-spacing: .18em; text-transform: uppercase; font-size: 15px;
+  transition: border-color .25s, color .25s;
+}
+.hero-ghost:hover { border-color: var(--magenta); color: var(--magenta); }
+.kicker {
+  font-family: "gotti-variable", "transat", "Jost", sans-serif;
+  font-weight: 400; font-style: normal; font-synthesis: none;
+  letter-spacing: .22em; text-transform: uppercase; color: var(--magenta);
+}
+@media (max-width: 767px) {
+  .hero { background-position: 70% center; }
+  .hero-copy { padding: 112px 20px 56px; }
+  .hero h1 { font-size: clamp(2.35rem, 11vw, 3.3rem); letter-spacing: .03em; }
+  .hero-copy .kicker { letter-spacing: .16em; font-size: 12px; }
+  .hero-actions { width: 100%; }
+  .hero-actions .brand-button, .hero-ghost { flex: 1 1 auto; text-align: center; }
 }
 .hero::before {
   content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
@@ -203,34 +235,34 @@ h1, h2, h3, a, p { overflow-wrap: anywhere; }
 /* ABOUT */
 .about-bg {
   background:
-    linear-gradient(90deg, rgba(0,0,0,.8) 0%, rgba(0,0,0,.45) 50%, rgba(0,0,0,0) 85%),
-    var(--about-img) center / cover no-repeat,
+    linear-gradient(90deg, rgba(0,0,0,.88) 0%, rgba(0,0,0,.55) 42%, rgba(0,0,0,.12) 78%, rgba(0,0,0,.35) 100%),
+    var(--about-img) center right / cover no-repeat,
     #000;
 }
 .about-bg h2, .about-bg p { text-shadow: 0 2px 10px rgba(0,0,0,.5); }
+@media (min-width: 1024px) {
+  #about.band { min-height: 620px; display: flex; align-items: center; }
+}
 
-/* Phones AND tablets: text on top, photo anchored below (the side-by-side layout only starts at 1024px) */
+/* Phones and tablets: copy first, a shorter photo under it */
 @media (max-width: 1023px) {
   .about-bg {
     background:
-      linear-gradient(180deg, #000 0%, #000 calc(100% - 400px), rgba(0,0,0,0) calc(100% - 260px)),
-      var(--about-img) right bottom 30px / auto 660px no-repeat,
+      linear-gradient(180deg, #000 0%, #000 calc(100% - 240px), rgba(0,0,0,0) calc(100% - 150px)),
+      var(--about-img) center bottom / cover no-repeat,
       #000;
   }
-  #about { padding-bottom: 400px; padding-top: 4rem; }
-  #about h2 { margin-bottom: 2rem; line-height: 1.35; }
-  #about p:last-child { line-height: 1.85; }
-  #about > div { max-width: 40rem; }
+  #about { padding-bottom: 260px; padding-top: 3.25rem; }
+  #about h2 { margin-bottom: 1.25rem; line-height: 1.2; }
 }
-/* Tablets: a taller photo area so the subject is not cut off */
 @media (min-width: 768px) and (max-width: 1023px) {
   .about-bg {
     background:
-      linear-gradient(180deg, #000 0%, #000 calc(100% - 560px), rgba(0,0,0,0) calc(100% - 380px)),
-      var(--about-img) center bottom / auto 760px no-repeat,
+      linear-gradient(180deg, #000 0%, #000 calc(100% - 340px), rgba(0,0,0,0) calc(100% - 210px)),
+      var(--about-img) center bottom / cover no-repeat,
       #000;
   }
-  #about { padding-bottom: 560px; padding-top: 5rem; }
+  #about { padding-bottom: 360px; padding-top: 4.5rem; }
 }
 
 /* Form */
@@ -249,15 +281,17 @@ input[type="date"].form-input::-webkit-date-and-time-value { text-align: left; m
 input[type="date"].form-input::-webkit-datetime-edit { padding: 0; }
 input[type="date"].form-input::-webkit-calendar-picker-indicator { filter: invert(1); cursor: pointer; }
 
-/* Guests / Waitstaff / Bartenders share one row, even on phones */
-.form-input.compact { padding: 0 10px; font-size: 13px; text-overflow: ellipsis; -moz-appearance: textfield; }
-.form-input.compact::placeholder { font-size: 12px; }
-.form-input.compact::-webkit-outer-spin-button,
-.form-input.compact::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-@media (min-width: 640px) {
-  .form-input.compact { padding: 0 16px; font-size: 16px; }
-  .form-input.compact::placeholder { font-size: 16px; }
-}
+.band { padding: clamp(56px, 8vw, 96px) 0; border-bottom: 1px solid #333; }
+.band-inner { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+@media (max-width: 767px) { .band-inner { padding: 0 20px; } }
+
+.count-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.count-row label { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.count-row span { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #aaa; }
+.contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
+.work-band { background: #111; border-bottom: 1px solid #333; padding: clamp(40px, 6vw, 72px) 0; }
+.work-band .band-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+.work-band p:last-child { margin: 0; font-size: 1.15rem; letter-spacing: .12em; text-transform: uppercase; }
 
 /* "Event date" label (iOS shows empty date inputs blank) */
 .date-wrap { position: relative; }
@@ -281,17 +315,20 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator { filter: inver
 .carousel { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory;
   -webkit-overflow-scrolling: touch; scrollbar-width: none; overscroll-behavior-x: contain; }
 .carousel::-webkit-scrollbar { display: none; }
-.carousel-slide { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; box-sizing: border-box;
-  padding-right: 16px; border-right: 1px solid var(--border); }
+.carousel-slide { flex: 0 0 86%; min-width: 0; scroll-snap-align: start; box-sizing: border-box; }
 @media (min-width: 768px)  { .carousel-slide { flex-basis: calc((100% - 16px) / 2); } }
-@media (min-width: 1024px) { .carousel-slide { flex-basis: calc((100% - 32px) / 3); } }
+@media (min-width: 1100px) {
+  .carousel { overflow: hidden; }
+  .carousel-slide { flex-basis: calc((100% - 48px) / 4); }
+  #services .service-nav { display: none; }
+}
 
 /* Gallery: full-bleed, gradient on the text side so photos stay bright */
 #gallery { background: #000; overflow: hidden; }
-.gallery-wrapper { position: relative; width: 100%; height: min(85vh, 850px); min-height: 550px; overflow: hidden; }
-.gallery-heading { position: absolute; z-index: 5; top: 7%; left: 5%; right: 5%; max-width: 600px; pointer-events: none; }
-.gallery-heading p { color: var(--magenta); letter-spacing: .25em; font-size: 14px; margin-bottom: 12px; text-shadow: 0 2px 10px rgba(0,0,0,.6); }
-.gallery-heading h2 { color: #fff; font-size: clamp(2rem, 5vw, 4.5rem); line-height: 1.1; text-shadow: 0 2px 14px rgba(0,0,0,.6); }
+.gallery-wrapper { position: relative; width: 100%; height: min(78vh, 760px); min-height: 460px; overflow: hidden; }
+.gallery-heading { position: absolute; z-index: 5; top: 8%; left: max(24px, env(safe-area-inset-left)); right: 8%; max-width: 640px; pointer-events: none; }
+.gallery-heading p { font-family: "gotti-variable", "transat", "Jost", sans-serif; font-weight: 400; color: var(--magenta); letter-spacing: .22em; font-size: 13px; margin-bottom: 12px; text-shadow: 0 2px 10px rgba(0,0,0,.6); }
+.gallery-heading h2 { color: #fff; font-weight: 200; letter-spacing: .04em; text-transform: uppercase; font-size: clamp(2rem, 5vw, 4.2rem); line-height: 1.05; text-shadow: 0 2px 14px rgba(0,0,0,.6); }
 .gallery { display: flex; width: 100%; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory;
   scroll-behavior: smooth; scrollbar-width: none; }
 .gallery::-webkit-scrollbar { display: none; }
@@ -300,20 +337,20 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator { filter: inver
   background: linear-gradient(90deg, rgba(0,0,0,.7) 0%, rgba(0,0,0,.3) 40%, rgba(0,0,0,0) 75%); }
 .gallery-slide img { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform 1s ease; }
 .gallery-slide:hover img { transform: scale(1.025); }
-.gallery-nav-btn { position: absolute; z-index: 10; bottom: 35px; }
-.gallery-nav-btn.prev { left: 24px; }
-.gallery-nav-btn.next { right: 24px; }
+.gallery-nav-btn { position: absolute; z-index: 10; bottom: max(24px, env(safe-area-inset-bottom)); }
+.gallery-nav-btn.prev { left: max(16px, env(safe-area-inset-left)); }
+.gallery-nav-btn.next { right: max(16px, env(safe-area-inset-right)); }
 @media (max-width: 767px) {
-  .gallery-wrapper { height: 75vh; min-height: 500px; }
-  .gallery-heading { top: 7%; left: 6%; right: 6%; }
-  .gallery-heading h2 { font-size: 2.5rem; }
-  .gallery-slide::after { background: linear-gradient(180deg, rgba(0,0,0,.65) 0%, rgba(0,0,0,.2) 45%, rgba(0,0,0,0) 80%); }
-  .gallery-nav-btn { bottom: 25px; }
+  .gallery-wrapper { height: 68svh; min-height: 420px; }
+  .gallery-heading { top: 10%; }
+  .gallery-heading h2 { font-size: clamp(1.8rem, 9vw, 2.6rem); }
+  .gallery-slide::after { background: linear-gradient(180deg, rgba(0,0,0,.7) 0%, rgba(0,0,0,.18) 42%, rgba(0,0,0,0) 72%); }
 }
 
 /* How it works */
-.how-step { border-top: 2px solid var(--border); transition: border-color .5s ease; }
-.step-title { color: #fff; transition: color .5s ease; }
+.how-head { max-width: 40rem; margin-bottom: 36px; }
+.how-step { border-top: 2px solid var(--border); transition: border-color .5s ease; padding-top: 18px; }
+.step-title { color: #fff; transition: color .5s ease; letter-spacing: .06em; }
 .how-step.active { border-top-color: var(--magenta); }
 .how-step.active .step-title { color: var(--magenta); }
 
@@ -348,30 +385,27 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 {% include header.html %}
 
 <!-- HERO -->
-<section id="home" class="hero relative flex items-start hero-full">
-  <div class="relative z-10 w-full max-w-7xl mx-auto px-6 lg:px-12 pt-28 pb-12">
-    <div class="max-w-3xl">
-      <p class="text-brand-magenta uppercase tracking-widest sm:tracking-[0.3em] text-[15px] mb-6 font-medium">MIAMIX Events | Miami, Florida</p>
-      <h1 class="text-4xl sm:text-6xl lg:text-7xl font-light uppercase tracking-wide sm:tracking-widest text-white mb-6 leading-tight">
-        Exceptional<br>Service.<br>
-        <span class="text-brand-magenta">Unforgettable<br>Events.</span>
-      </h1>
-      <p class="text-lg lg:text-xl font-light text-white max-w-xl mb-10 leading-relaxed">
-        Professional waitstaff and bartenders for private parties, corporate events, weddings, and special occasions in Miami and South Florida.
-      </p>
-      <a href="#request" class="inline-block brand-button px-9 py-4 text-[15px] tracking-widest uppercase">Request Staff</a>
+<section id="home" class="hero hero-full">
+  <div class="hero-copy">
+    <p class="kicker">MIAMIX Events · Miami</p>
+    <h1>Exceptional<br>Service.<br><span>Unforgettable<br>Events.</span></h1>
+    <p class="hero-lead">Professional waitstaff and bartenders for private parties, corporate events, weddings, and special occasions in Miami and South Florida.</p>
+    <div class="hero-actions">
+      <a href="#request" class="brand-button px-9 py-4 text-[15px] tracking-widest uppercase">Request Staff</a>
+      <a href="/events/apply.html" class="hero-ghost">Work With Us</a>
     </div>
   </div>
 </section>
 
 <!-- SERVICES -->
-<section id="services" class="py-16 px-6 md:px-10 border-b border-brand-border max-w-7xl mx-auto">
+<section id="services" class="band">
+  <div class="band-inner">
   <div class="flex flex-col md:flex-row md:justify-between md:items-end mb-10 gap-6">
     <div>
-      <p class="text-brand-magenta font-medium tracking-widest uppercase text-sm mb-2">What we do</p>
-      <h2 class="text-3xl md:text-4xl font-normal uppercase tracking-widest">Our Services</h2>
+      <p class="kicker text-sm mb-3">What we do</p>
+      <h2 class="text-3xl md:text-4xl font-light uppercase tracking-wide">Our Services</h2>
     </div>
-    <div class="flex gap-2">
+    <div class="service-nav flex gap-2">
       <button id="prevBtn" type="button" class="arrow-btn" aria-label="Previous services">&larr;</button>
       <button id="nextBtn" type="button" class="arrow-btn" aria-label="Next services">&rarr;</button>
     </div>
@@ -402,43 +436,47 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       <ul class="text-brand-secondary text-sm space-y-2"><li>— Intimate dinners to large receptions</li><li>— Attire matched to your event</li><li>— A single point of contact</li></ul>
     </article>
   </div>
+  </div>
 </section>
 
 <!-- ABOUT -->
-<div class="about-bg border-b border-brand-border">
-  <section id="about" class="py-20 md:py-28 px-6 md:px-10 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-14 lg:gap-16 items-start">
-    <div>
-      <p class="text-brand-magenta font-medium tracking-widest uppercase text-sm mb-3">About Us</p>
-      <h2 class="text-3xl md:text-4xl font-normal uppercase tracking-widest mb-6 leading-snug">Professional Staffing.<br>Exceptional Hospitality.</h2>
+<div class="about-bg">
+  <section id="about" class="band">
+    <div class="band-inner">
+      <div class="about-copy">
+      <p class="kicker text-sm mb-3">About Us</p>
+      <h2 class="text-3xl md:text-4xl font-light uppercase tracking-wide mb-6 leading-tight">Professional Staffing.<br>Exceptional Hospitality.</h2>
       <p class="text-brand-secondary leading-relaxed text-base lg:text-lg">
         MIAMIX Events connects Miami’s events with reliable, bilingual hospitality professionals who make every occasion exceptional. More than staffing, we’re your hospitality partner, delivering polished, friendly, and attentive service with seamless coordination in English and Spanish.
       </p>
+      </div>
     </div>
   </section>
 </div>
 
 <!-- HOW IT WORKS -->
-<section id="how-it-works-section" class="py-16 px-6 md:px-10 border-b border-brand-border max-w-7xl mx-auto">
-  <div class="text-center mb-12">
-    <p class="text-brand-magenta font-medium tracking-widest uppercase text-sm mb-3">Simple. Seamless. Professional.</p>
-    <h2 class="text-3xl md:text-4xl font-normal uppercase tracking-widest">How It Works</h2>
+<section id="how-it-works-section" class="band">
+  <div class="band-inner">
+  <div class="how-head">
+    <p class="kicker text-sm mb-3">Simple. Seamless. Professional.</p>
+    <h2 class="text-3xl md:text-4xl font-light uppercase tracking-wide">How It Works</h2>
   </div>
   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
     <div class="how-step pt-5"><span class="text-white text-sm tracking-widest mb-3 block">STEP 01</span><h3 class="step-title font-normal uppercase tracking-widest mb-3 text-lg">Tell us about your event</h3><p class="text-brand-secondary text-sm leading-relaxed">Share your event date, location, guest count, and staffing needs.</p></div>
     <div class="how-step pt-5"><span class="text-white text-sm tracking-widest mb-3 block">STEP 02</span><h3 class="step-title font-normal uppercase tracking-widest mb-3 text-lg">Receive a proposal</h3><p class="text-brand-secondary text-sm leading-relaxed">We recommend the appropriate staff and service arrangement.</p></div>
     <div class="how-step pt-5"><span class="text-white text-sm tracking-widest mb-3 block">STEP 03</span><h3 class="step-title font-normal uppercase tracking-widest mb-3 text-lg">We provide the pros</h3><p class="text-brand-secondary text-sm leading-relaxed">Our team arrives ready to deliver professional hospitality.</p></div>
-    <div class="how-step pt-5"><span class="text-white text-sm tracking-widest mb-3 block">STEP 04</span><h3 class="step-title font-normal uppercase tracking-widest mb-3 text-lg">Enjoy your event</h3><p class="text-brand-secondary text-sm leading-relaxed">Focus on your guests while we help make your event run smoothly.</p></div>
+    <div class="how-step"><span class="text-white text-sm tracking-widest mb-3 block">STEP 04</span><h3 class="step-title font-light uppercase mb-3 text-lg">Enjoy your event</h3><p class="text-brand-secondary text-sm leading-relaxed">Focus on your guests while we help make your event run smoothly.</p></div>
+  </div>
   </div>
 </section>
 
-<!-- WORK WITH US -->
-<section id="work-with-us" class="py-16 px-6 md:px-10 border-b border-brand-border max-w-7xl mx-auto">
-  <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
+<section id="work-with-us" class="work-band">
+  <div class="band-inner">
     <div>
-      <p class="text-brand-magenta font-medium tracking-widest uppercase text-sm mb-1">Join The Team</p>
-      <p class="text-lg uppercase tracking-widest">Hospitality professional? Work with us.</p>
+      <p class="kicker text-sm mb-2">Join The Team</p>
+      <p>Hospitality professional? Work with us.</p>
     </div>
-    <a href="/events/apply.html" class="inline-block brand-button px-9 py-4 text-sm tracking-widest uppercase text-center">Work With Us</a>
+    <a href="/events/apply.html" class="brand-button px-9 py-4 text-sm tracking-widest uppercase text-center">Work With Us</a>
   </div>
 </section>
 
@@ -463,12 +501,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 </section>
 
 <!-- CONTACT / REQUEST -->
-<section id="contact" class="py-16 px-6 md:px-10 max-w-7xl mx-auto">
+<section id="contact" class="band">
+  <div class="band-inner">
   <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-16">
     <div class="lg:col-span-5 lg:border-r lg:border-brand-border lg:pr-12">
-      <p class="text-brand-magenta font-medium tracking-widest uppercase text-sm mb-3">Get in touch</p>
+      <p class="kicker text-sm mb-3">Get in touch</p>
       <h2 class="text-3xl md:text-4xl font-normal uppercase tracking-widest mb-8 leading-snug">Let's talk about<br><span class="text-brand-magenta">your event.</span></h2>
-      <div class="flex items-center gap-8">
+      <div class="contact-links">
         <a href="mailto:info@miamix.io" class="text-white hover:text-brand-magenta transition-colors" aria-label="Email MIAMIX Events">
           <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
         </a>
@@ -485,7 +524,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     </div>
 
     <div id="request" class="lg:col-span-7 min-w-0">
-      <p class="text-brand-magenta font-medium tracking-widest uppercase text-sm mb-2">Request Form</p>
+      <p class="kicker text-sm mb-2">Request Form</p>
       <h2 class="text-2xl md:text-3xl font-normal uppercase tracking-widest mb-8">Tell us more</h2>
       <form id="request-form" class="space-y-4">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -497,10 +536,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
           <div class="date-wrap"><span class="date-ph" aria-hidden="true">EVENT DATE</span><input type="date" id="event_date" class="form-input" aria-label="Event date" required></div>
         </div>
         <input type="text" id="r-location" class="form-input" placeholder="EVENT TYPE &amp; LOCATION" required>
-        <div class="grid grid-cols-3 gap-2 sm:gap-4">
-          <input type="number" id="r-guests" class="form-input compact" placeholder="GUESTS" min="1" inputmode="numeric">
-          <input type="number" id="r-waitstaff" class="form-input compact" placeholder="WAITSTAFF #" min="0" inputmode="numeric">
-          <input type="number" id="r-bartenders" class="form-input compact" placeholder="BARTENDERS #" min="0" inputmode="numeric">
+        <div class="count-row">
+          <label><span>Guests</span><input type="number" id="r-guests" class="form-input" placeholder="0" min="1" inputmode="numeric"></label>
+          <label><span>Waitstaff</span><input type="number" id="r-waitstaff" class="form-input" placeholder="0" min="0" inputmode="numeric"></label>
+          <label><span>Bartenders</span><input type="number" id="r-bartenders" class="form-input" placeholder="0" min="0" inputmode="numeric"></label>
         </div>
         <textarea id="r-details" class="form-input" rows="4" placeholder="ADDITIONAL DETAILS (OPTIONAL)"></textarea>
         <input type="text" id="r-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
@@ -515,6 +554,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     <a href="/events/apply.html" class="hover:text-brand-magenta transition-colors">Work With Us</a>
     <p>Professional Event Staffing.</p>
   </footer>
+  </div>
 </section>
 
 <script src="/assets/js/nav.js" defer></script>
@@ -641,7 +681,9 @@ const carousel = document.getElementById('carousel');
 const step = scroller(carousel);
 let timer = null, paused = false;
 const stop = () => { clearInterval(timer); timer = null; };
-const start = () => { stop(); if (paused || reduced) return; timer = setInterval(() => step(1), 4500); };
+const wideServices = window.matchMedia('(min-width: 1100px)');
+const start = () => { stop(); if (paused || reduced || wideServices.matches) return; timer = setInterval(() => step(1), 4500); };
+wideServices.addEventListener('change', () => { if (wideServices.matches) stop(); else start(); });
 document.getElementById('nextBtn').addEventListener('click', () => { step(1); start(); });
 document.getElementById('prevBtn').addEventListener('click', () => { step(-1); start(); });
 carousel.addEventListener('mouseenter', () => { paused = true; stop(); });
