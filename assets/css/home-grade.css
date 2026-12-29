@@ -1,0 +1,22 @@
+/* Homepage story shelves only. One quiet grade so mixed covers read as one issue.
+   Loaded after home.css. Article pages do not include this file. Partner logos are excluded. */
+.rows .poster-img img {
+    filter: contrast(1.04) saturate(0.84) brightness(0.96);
+    transition: filter .45s ease;
+}
+.rows .poster-img::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+        linear-gradient(180deg, rgba(10,9,8,.10) 0%, rgba(10,9,8,0) 24%, rgba(10,9,8,0) 68%, rgba(10,9,8,.22) 100%),
+        linear-gradient(155deg, rgba(225,43,192,.16), rgba(225,43,192,0) 46%);
+    mix-blend-mode: soft-light;
+}
+.rows .poster:hover .poster-img img,
+.rows .poster:focus-visible .poster-img img {
+    filter: contrast(1.03) saturate(0.92) brightness(1);
+}
+.row--featured .poster-img img { filter: none !important; }
+.row--featured .poster-img::after { content: none !important; }
