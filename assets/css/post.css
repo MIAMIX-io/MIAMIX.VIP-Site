@@ -114,13 +114,6 @@
 .post-content .gallery--grid[data-cols="4"] img { grid-column: span 3; aspect-ratio: 1 / 1; }
 .post-content .gallery--grid[data-cols="1"] img { grid-column: span 12; aspect-ratio: 16 / 9; }
 
-.post-content > p:first-of-type {
-  font-size: 1.22em;
-  line-height: 1.65;
-  color: #fff;
-}
-
-/* Full-bleed opener: one photo, edge to edge */
 .post-content .gallery--spread,
 .post-content img.is-spread {
   display: block;
@@ -221,7 +214,21 @@
 .post-content .gallery--stacked img.is-landscape { max-width: 1120px; }
 
 /* Single images in text stay large, unless marked as the opening spread */
-.post-content > p > img:only-child { display: block; width: 100%; max-width: 1120px; height: auto; border-radius: 6px; margin: 48px auto; }
+.post-content .video-embed { margin: 48px auto; max-width: 1120px; }
+.post-content .video-embed iframe,
+.post-content .video-embed video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: #111;
+}
+.post-content .video-embed figcaption {
+  margin-top: 12px;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  color: #cfcfcf;
+}
 .post-content > p > img.is-spread {
   width: 100vw;
   max-width: 100vw;
