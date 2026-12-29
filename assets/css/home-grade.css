@@ -20,3 +20,15 @@
 }
 .row--featured .poster-img img { filter: none !important; }
 .row--featured .poster-img::after { content: none !important; }
+
+/* Latest Stories: a little shorter so the section title and the post names share the screen. */
+.row--lead { padding-top: 40px; padding-bottom: 16px; }
+.row--lead .row-track { padding-top: 18px; padding-bottom: 14px; }
+.row--lead .poster-img {
+    aspect-ratio: auto;
+    height: min(44vh, 440px);
+}
+.row--lead .poster-meta { padding-top: 12px; }
+@media (max-width: 800px) {
+    .row--lead .poster-img { height: min(40vh, 320px); }
+}
