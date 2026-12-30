@@ -121,7 +121,7 @@
     if (hero && hero.style.getPropertyValue('--hero-image')) {
       jobs.push((async function () {
         var raw = hero.style.getPropertyValue('--hero-image');
-        var match = raw && raw.match(/url\(([\'\"]?)(.*?)\1\)/);
+        var match = raw && raw.match(/url\((['"]?)(.*?)\1\)/);
         if (!match) return;
         var im = new Image();
         im.src = match[2];
