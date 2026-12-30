@@ -14,7 +14,7 @@ _thumbnail: /images/hospitality/Lennox+Miami+Beach+Hotel_cover.jpeg
 ---
 
 <!-- SINGLE IMAGE -->
-![Lennox Miami Beach Hotel](/images/hospitality/Lennox Miami Beach Hotel_cover.jpeg)
+![Lennox Miami Beach Hotel](/images/hospitality/Lennox+Miami+Beach+Hotel_cover.jpeg)
 
 Lennox Miami Beach stands as a boutique hotel that captures the spirit of its surroundings while offering a refined retreat from the energy of South Beach. Located in the heart of Miami Beach, the hotel balances accessibility with a sense of calm, providing guests with a base that feels both connected to the neighborhood and removed from its more chaotic elements.
 

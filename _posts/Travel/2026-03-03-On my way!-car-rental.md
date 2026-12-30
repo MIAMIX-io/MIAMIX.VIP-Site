@@ -14,7 +14,7 @@ _thumbnail: /images/travel/omw-cover.jpg
 ---
 
 <!-- SINGLE IMAGE -->
-![OMW Car Rental Miami](/images/travel/On my way!_cover.jpeg)
+![OMW Car Rental Miami](/images/travel/on-my-way-cover.webp)
 
 Miami has a way of making every arrival feel like a small celebration. The air is warmer, the light is brighter, and even the palm trees seem to welcome you with a quiet confidence. When you land here, the city invites you to move, to explore beyond the postcard views, and to let the day unfold at your own pace.
 

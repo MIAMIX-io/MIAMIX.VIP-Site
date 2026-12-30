@@ -35,4 +35,4 @@ To learn more about this valuable work, you can visit [www.supremetwins.org](htt
 {% include gallery.html folder="/images/culture" images="tw004.jpg" cols=3 %}
 
 <!-- SINGLE IMAGE -->
-![Supreme Twins Foundation](/images/culture/Supreme Twins Foundation.webp)
+![Supreme Twins Foundation](/images/culture/supreme-twins-foundation.webp)

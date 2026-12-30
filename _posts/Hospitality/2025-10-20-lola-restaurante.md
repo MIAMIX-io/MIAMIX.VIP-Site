@@ -50,4 +50,4 @@ Email: [lolarestaurantgrill@gmail.com](mailto:lolarestaurantgrill@gmail.com)  We
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
 
 <!-- SINGLE IMAGE -->
-![Hospitality_Logos-1 (1).png](/images/hospitality/Hospitality_Logos-1 (1).png)
+![Lola Restaurant & Grill logo](/images/hospitality/lola-restaurant-grill-logo.webp)

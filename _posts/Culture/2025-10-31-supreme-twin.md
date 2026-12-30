@@ -18,7 +18,7 @@ Miami dressed up to welcome a host of notables who came together to support an e
 This event focused on the foundation's main objective: to provide comprehensive support to children and adolescents with special needs and their families, helping to create a more inclusive future full of opportunities for the most vulnerable.
 
 <!-- SINGLE IMAGE -->
-![Supreme Twins Foundation event](/images/culture/DBatista Photography SUPREME MIAMI TWINS FUNDATION EPIC EVENTS-88.jpg)
+![Supreme Twins Foundation event](/images/culture/DBatista+Photography+SUPREME+MIAMI+TWINS+FUNDATION+EPIC+EVENTS-88.jpg)
 
 The Supreme Twins Foundation works tirelessly to provide these families with essential resources in three key areas. First, they offer access to essential therapeutic services, improving the quality of life for these children and adolescents. Second, they focus on ensuring these young people have access to education and career opportunities that will allow them to fully integrate into society. Finally, they provide emotional support and resources to parents, helping them guide their children through this important process of growth and development.
 
@@ -40,4 +40,4 @@ The gala was not only a success in terms of fundraising, but also reaffirmed the
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
 
 <!-- SINGLE IMAGE -->
-![Supreme Twins Foundation](/images/culture/Supreme Twins Foundation.webp)
+![Supreme Twins Foundation](/images/culture/supreme-twins-foundation.webp)

@@ -14,7 +14,7 @@ _thumbnail: /images/travel/IMG_6300_0.webp
 ---
 
 <!-- SINGLE IMAGE -->
-![Defed Rental Car cover](/images/travel/Defed Rental Car_cover.jpeg)
+![Defed Rental Car cover](/images/travel/IMG_6300_0.webp)
 
 In the heart of Miami's vibrant landscape, Defed Miami Rental emerges as the ultimate destination for discerning travelers seeking an unparalleled automotive experience. This premier luxury car rental service redefines sophistication, offering an exquisite collection of high-end vehicles that perfectly complement Miami's cosmopolitan atmosphere. From sleek sports cars to refined sedans, Defed curates a fleet that embodies contemporary luxury and cutting-edge design.
 
@@ -29,4 +29,4 @@ Beyond the exceptional vehicles, Defed Miami Rental cultivates an exclusive memb
 As Miami continues to evolve as a global hub of luxury and innovation, Defed Miami Rental stands at the forefront of this transformation. Their vision combines timeless elegance with modern convenience, creating experiences that resonate with those who appreciate the finer things in life. For travelers and residents alike seeking to elevate their Miami experience, Defed represents not just a car rental service, but a gateway to the city's most prestigious automotive experiences.
 
 <!-- SINGLE IMAGE -->
-![Defed Rental Car logo](/images/travel/Defed Rental Car_logo.jpeg)
+![Defed Rental Car logo](/images/travel/defed-rental-car-logo.jpeg)

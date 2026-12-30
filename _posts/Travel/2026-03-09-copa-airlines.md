@@ -35,4 +35,4 @@ Website: [https://www.copaair.com/](https://www.copaair.com/)
 Instagram: [@copaairlines](https://www.instagram.com/copaairlines/)
 
 <!-- SINGLE IMAGE -->
-![Copa Airlines logo](/images/travel/Copa Airlines_logo.png)
+![Copa Airlines logo](/images/travel/copa-airlines-logo.png)

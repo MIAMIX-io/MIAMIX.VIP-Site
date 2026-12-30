@@ -34,4 +34,4 @@ When it is time to plan your own takeoff, the starting point is Pembroke Pines, 
 Most guests begin by visiting [flymiamibeach.com](http://flymiamibeach.com) to compare routes and choose the experience that fits their mood, and then they lock in their spot by calling 305-316-5154 or messaging on WhatsApp at +1 305-316-5154, which keeps the process simple and personal from the first question to the final landing. For the latest views, new tour updates, and behind the scenes moments, the story continues on Instagram at @flymiamibeach, and for direct inquiries the team can be reached at [fly@flymiamibeach.com](mailto:fly@flymiamibeach.com).
 
 <!-- SINGLE IMAGE -->
-![Fly Miami Beach logo](/images/travel/Fly Miami Beach_logo.png)
+![Fly Miami Beach logo](/images/travel/fly-miami-beach-logo.png)

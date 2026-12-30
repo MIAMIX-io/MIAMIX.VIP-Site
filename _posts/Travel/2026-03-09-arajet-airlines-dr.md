@@ -14,7 +14,7 @@ _thumbnail: /images/travel/arajet-cover.jpg
 ---
 
 <!-- SINGLE IMAGE -->
-![Arajet Airlines DR cover](/images/travel/Arajet Airlines DR_cover.jpeg)
+![Arajet Airlines DR cover](/images/travel/arajet-airlines-dr-cover.jpeg)
 
 Arajet has quickly become one of the most talked about success stories in Caribbean aviation, building momentum in a remarkably short time and putting the Dominican Republic back at the center of regional air travel. With a clear identity and an ambitious route strategy, the airline has attracted attention from travelers who want a smoother way to move between key cities in Latin America and North America.
 
@@ -31,4 +31,4 @@ As the airline continues to scale, Arajet represents something bigger than a new
 To explore routes and secure your next trip, visit Arajet’s official website at [https://www.arajet.com](https://www.arajet.com) and start planning through the airline’s booking platform. For customer support and inquiries, the contact center information and request forms are available via [https://www.arajet.com/en-us/contact-us](https://www.arajet.com/en-us/contact-us), and travelers can also reference the Arajet Helpdesk at [https://support.arajet.com/hc/en-us](https://support.arajet.com/hc/en-us). In the United States, Arajet lists a toll free contact number at +1 (352) 725-3805, and a customer relations contact number at +1 (305) 404 9382. For the latest route news, fare announcements, and behind the scenes moments, follow Arajet on Instagram at [@arajetairlines](https://www.instagram.com/arajetairlines/).
 
 <!-- SINGLE IMAGE -->
-![Arajet Airlines DR logo](/images/travel/Arajet Airlines DR_logo.png)
+![Arajet Airlines DR logo](/images/travel/arajet-airlines-dr-logo.png)

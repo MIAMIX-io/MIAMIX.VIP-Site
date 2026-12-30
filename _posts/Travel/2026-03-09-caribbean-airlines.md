@@ -14,7 +14,7 @@ _thumbnail: /images/travel/IMG_6314_0.png
 ---
 
 <!-- SINGLE IMAGE -->
-![Caribbean Airlines cover](/images/travel/Caribbean Airlines_cover.png)
+![Caribbean Airlines cover](/images/travel/IMG_6314_0.png)
 
 Caribbean Airlines, the national airline of Trinidad and Tobago, has established itself as a vital link between the Caribbean region and the United States. Founded in 2007, the airline has grown to become one of the leading carriers in the Caribbean, offering passengers reliable service and convenient connections to major U.S. cities. With its hub at Piarco International Airport in Port of Spain, Caribbean Airlines operates a modern fleet that includes Boeing 737 aircraft, ensuring comfort and safety for all travelers crossing the Caribbean Sea to reach American destinations.
 
@@ -27,12 +27,12 @@ One of Caribbean Airlines' competitive advantages in the U.S. market is its comm
 The airline has also invested significantly in maintaining high operational standards for its U.S. routes, recognizing the importance of reliability and punctuality for both business and leisure travelers. Caribbean Airlines has worked closely with U.S. aviation authorities to ensure compliance with all safety and security regulations, earning recognition for its operational excellence. The airline's frequent flyer program, Caribbean Miles, offers benefits to regular travelers on U.S. routes, including priority boarding, lounge access, and the ability to earn and redeem miles across an expanding network of partner airlines.
 
 <!-- SINGLE IMAGE -->
-![Caribbean Airlines post 03](/images/travel/Caribbean Airlines_post03.jpeg)
+![Caribbean Airlines post 03](/images/travel/IMG_6315_5.jpeg)
 
 Beyond simply transporting passengers, Caribbean Airlines plays an important economic role in strengthening ties between the Caribbean and the United States. The airline facilitates trade by offering cargo services on many of its U.S. flights, helping Caribbean businesses export goods to American markets and enabling the flow of essential imports back to the islands. Additionally, by providing direct flights, Caribbean Airlines supports tourism industries across multiple Caribbean nations, as American visitors can easily connect through Trinidad and Tobago to reach destinations throughout the region without the inconvenience of multiple stops or airline changes.
 
 <!-- SINGLE IMAGE -->
-![Caribbean Airlines post 04](/images/travel/Caribbean Airlines_post04.jpeg)
+![Caribbean Airlines post 04](/images/travel/IMG_6431_1.jpeg)
 
 Looking to the future, Caribbean Airlines continues to evaluate opportunities for expansion in the U.S. market. The airline has expressed interest in adding new American destinations and increasing flight frequencies on popular routes as demand recovers and grows. With the Caribbean remaining a top vacation choice for American travelers and the strong cultural and family connections between the regions, Caribbean Airlines is well positioned to continue serving as a bridge between the United States and the beautiful islands of the Caribbean, offering travelers an affordable and culturally rich alternative to larger international carriers.
 
