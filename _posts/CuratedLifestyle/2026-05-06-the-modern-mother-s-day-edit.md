@@ -3,13 +3,13 @@ title: "The Modern Mother’s Day Edit"
 page_title: "The Modern Mother’s Day Edit"
 description: "A modern Mother’s Day edit celebrating thoughtful gifting through beauty, wellness, and fragrance—where individuality, everyday comfort, and intention matter more than excess."
 date: 2026-05-06T00:00:00.000Z
-cover_image: /images/curated/Mother's+Day+-+Adriana+9.png
+cover_image: /images/curated/Mothers-Day-Adriana-9.webp
 external_url: www.victoriassecret.com
 channel: [Curated Lifestyle]
 business_name: Victoria Secret
 featured: false
 _thumbnail: >-
-  /images/curated/Mother's+Day+-+Adriana+9.png
+  /images/curated/Mothers-Day-Adriana-9.webp
 ---
 
 ## **Beauty, Wellness, Fragrance, and Thoughtful Gifts**
@@ -32,6 +32,6 @@ There is also a more current side to gifting that feels equally relevant. Today�
 
 In the end, Mother’s Day is not defined by the gift itself, but by the intention behind it. It is a moment to recognize her fully, her beauty, her strength, her individuality, and the quiet ways she shows up every day. When chosen with care, even the simplest gesture becomes something lasting, a reflection of how deeply she is seen and appreciated.
 
-{% include gallery.html folder="/images/curated" images="Mother's+Day+-+Adriana+9.png|Mother's+Day+-+Jasmine+1+.png|Mother's+Day+-+Jasmine++10.png|ceek_nellaspec_product_shot7_390_1.jpeg|112756207100_OM_F_0.jpeg" cols=3 %}
+{% include gallery.html folder="/images/curated" images="Mothers-Day-Adriana-9.webp|Mothers-Day-Jasmine-1.webp|Mothers-Day-Jasmine-10.webp|ceek_nellaspec_product_shot7_390_1.webp|112756207100_OM_F_0.jpeg" cols=3 %}
 
 

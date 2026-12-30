@@ -3,14 +3,14 @@ title: "Angels for Humanity"
 page_title: "Angels for Humanity"
 description: "Angels for Humanity hosted its fifth annual Tea for a Cause at the Biltmore Hotel, featuring a Gardens of Versailles theme, a fashion presentation by Giannina Azar, and a celebration of its mission to support underserved children."
 date: 2026-05-10T00:10:00.000Z
-cover_image: /images/curated/20260426-0T0A0093.jpg
+cover_image: /images/curated/20260426-0T0A0093.webp
 external_url: null
 channel: [CuratedLifestyle]
 business_name: null
 author: "Romina Nabhen"
 featured: false
 _thumbnail: >-
-  /images/curated/20260426-0T0A0093.jpg
+  /images/curated/20260426-0T0A0093.webp
 ---
 
 On Sunday, April 26, 2026, Angels for Humanity hosted its annual Tea for a Cause at the iconic Biltmore Hotel in Coral Gables, welcoming a distinguished community for an afternoon where elegance and purpose came together with intention. Now in its fifth year, the event introduced a Gardens of Versailles theme, thoughtfully woven into the setting to create a refined and immersive experience within the hotel.
@@ -33,4 +33,4 @@ As the event concluded, what remained was a sense of alignment between elegance 
 
 Photography by [@geidisfundoraphotography](https://www.instagram.com/geidisfundoraphotography/)
 
-{% include gallery.html folder="/images/curated" images="Tea01.png|Tea02.png|Tea03.png|20260426-0T0A0093.jpg|20260428_033737_020_0.jpg" cols=3 %}
+{% include gallery.html folder="/images/curated" images="Tea01.webp|Tea02.webp|Tea03.webp|20260426-0T0A0093.webp|20260428_033737_020_0.webp" cols=3 %}

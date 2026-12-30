@@ -18,7 +18,7 @@ Hidden within the mezzanine of Oceanside Plaza Condominium, Lola Restaurant is o
 Behind Lola’s magic is Gonzalo, whose years of experience in upscale nightlife gave him the vision to create more than a restaurant, a destination. Every element, from the ambient lighting to the textures in the décor, is designed to delight the senses. His understanding of elegance and hospitality has shaped Lola into an atmosphere where every visit feels exclusive yet effortlessly welcoming
 
 <!-- SINGLE IMAGE -->
-![File_005.png](/images/hospitality/File_005.png)
+![File_005.png](/images/hospitality/File_005.webp)
 
 When Gonzalo met Suzzet, their partnership became the heart of the brand. Together they brought Lola to life and to another level. After marrying and welcoming their daughter, it was Suzzet who encouraged Gonzalo to make Lola a truly unique space, one that merged fine dining with live artistry. Her intuition was right: Lola quickly became a stage for unforgettable nights.
 
@@ -43,7 +43,7 @@ Address: 5555 Collins Ave, Miami Beach, FL 33140, USA - Phone: (305) 397-8848
 Email: [lolarestaurantgrill@gmail.com](mailto:lolarestaurantgrill@gmail.com)  Website: [www.lolarestaurantgrills.com](https://lolarestaurantgrills.com/) Instagram: [@lolarestaurantgrill](https://www.instagram.com/lolarestaurantgrill)
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/hospitality" images="File_005.png" cols=2 %}
+{% include gallery.html folder="/images/hospitality" images="File_005.webp" cols=2 %}
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
 

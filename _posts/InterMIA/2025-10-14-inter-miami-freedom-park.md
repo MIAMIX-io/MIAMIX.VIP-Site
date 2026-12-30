@@ -3,22 +3,22 @@ title: "Miami Freedom Park"
 page_title: "Transforming Miami's sporting landscape"
 description: "Miami Freedom Park marks a new era for Inter Miami CF, bringing sport, entertainment, and community together near Miami International Airport. At its heart, a 25,000-seat state-of-the-art stadium will become the club’s permanent home, celebrating Miami’s energy and multicultural identity."
 date: 2025-10-14
-cover_image: /images/intermia/MFP_Signage_Inter Miami- Exterior 1 2.jpg
+cover_image: /images/intermia/MFP_Signage_Inter-Miami-Exterior-1-2.webp
 external_url: "https://www.miamix.io/inter-miami-cf/aqn5p5bg7z8sc2az1p106j6wx9nn86"
 channel: [Inter Miami, Sports]
 business_name: "Inter Miami CF"
 author: "Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/intermia/MFP_Signage_Inter Miami- Exterior 1 2.jpg
+_thumbnail: /images/intermia/MFP_Signage_Inter-Miami-Exterior-1-2.webp
 ---
 
 Inter Miami CF is entering a new chapter with the construction of Miami Freedom Park, a pioneering project that will reshape the city’s landscape and redefine the football experience in South Florida. Located next to Miami International Airport, the development blends sport, entertainment and community spaces in an ambitious vision that reflects Miami’s energy and diversity.
 
 At the heart of Miami Freedom Park will be a 25,000-seat soccer-specific stadium, the permanent home of Inter Miami CF. This state-of-the-art venue will offer a first-class experience with advanced technology, premium hospitality areas and vibrant supporter zones that celebrate both the club and Miami’s multicultural identity.
 
-{% include gallery.html folder="/images/intermia" images="MFP_Signage_Inter Miami- Exterior 1 2.jpg" cols=2 %}
-{% include gallery.html folder="/images/sports" images="MFP_Signage_Inter Miami_Int_Bowl_1 2.jpg" cols=2 %}
+{% include gallery.html folder="/images/intermia" images="MFP_Signage_Inter-Miami-Exterior-1-2.webp" cols=2 %}
+{% include gallery.html folder="/images/sports" images="MFP_Signage_Inter-Miami_Int_Bowl_1-2.webp" cols=2 %}
 
 <!-- SINGLE IMAGE -->
 

@@ -45,6 +45,6 @@ From Kansas City, Los Hornos ([@loshornos.kc](https://www.instagram.com/loshorno
 Benjamin Fuentes [Instagram @kansascityfoodiefinds](https://www.instagram.com/kansascityfoodiefinds), [@benfuentesjr](https://www.instagram.com/benfuentesjr) stood out as a key connector in Kansas City’s food culture. As a content creator and the “Beef Guy” for Booth Creek Wagyu [Instagram @boothcreekwagyu](https://www.instagram.com/boothcreekwagyu), Ben is known for supporting local businesses and spotlighting culinary talent in the region. His passion for community and storytelling resonated with the mission of Espíritu Parrillero.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/hospitality" images="IMG_2725.jpeg|IMG_2741.jpeg|IMG_8981.jpeg|IMG_9211.jpeg|IMG_9212.jpeg|IMG_9213.jpeg|IMG_9214.jpeg|IMG_9215.jpeg|IMG_9216.jpeg|IMG_9218.jpeg|IMG_9219.jpeg|IMG_9220.jpeg|IMG_9221.jpeg" cols=3 %}
+{% include gallery.html folder="/images/hospitality" images="IMG_2725.webp|IMG_2741.webp|IMG_8981.webp|IMG_9211.jpeg|IMG_9212.jpeg|IMG_9213.jpeg|IMG_9214.jpeg|IMG_9215.jpeg|IMG_9216.jpeg|IMG_9218.jpeg|IMG_9219.jpeg|IMG_9220.jpeg|IMG_9221.jpeg" cols=3 %}
 
 {% include logos.html brands="espirituparrillero" %}

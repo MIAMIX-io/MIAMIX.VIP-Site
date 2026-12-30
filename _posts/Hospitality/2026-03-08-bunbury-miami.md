@@ -3,14 +3,14 @@ title: "Bunbury Miami"
 page_title: "Bunbury Miami"
 description: "In Miami Beach, Bunbury is the kind of neighborhood spot you return to. Seasonal dishes built on local ingredients, plates that look as good as they taste, craft cocktails with a modern twist, and service that makes every table feel personal."
 date: 2026-03-08
-cover_image: /images/hospitality/Bunbury_post06.jpeg
+cover_image: /images/hospitality/Bunbury_post06.webp
 external_url: "https://www.miamix.io/hospitality-mix/bunbury-miami"
 channel: [Hospitality]
 business_name: "Bunbury Miami"
 author: "Robert Eldridge"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/hospitality/Bunbury_post06.jpeg
+_thumbnail: /images/hospitality/Bunbury_post06.webp
 ---
 
 Nestled in the vibrant neighborhood of Miami, Bunbury has quickly established itself as a must-visit destination for food enthusiasts and casual diners alike. This contemporary restaurant offers a unique blend of innovative cuisine, warm hospitality, and an inviting atmosphere that captures the essence of Miami's dynamic culinary scene. From the moment you step through the doors, you are greeted with an ambiance that perfectly balances sophistication and comfort, making it an ideal spot for any occasion.
@@ -35,7 +35,7 @@ Beyond the exceptional food and drinks, Bunbury Miami is known for its outstandi
 The interior design of Bunbury reflects the restaurant's philosophy of blending elegance with approachability. The space features contemporary decor with warm lighting, comfortable seating, and thoughtful touches that create an intimate yet lively atmosphere. Whether you are enjoying a romantic dinner for two, celebrating a special occasion with friends, or hosting a business lunch, the versatile layout and inviting environment make Bunbury the perfect setting.
 
 <!-- SINGLE IMAGE -->
-![Bunbury Miami](/images/hospitality/Bunbury_post04.jpeg)
+![Bunbury Miami](/images/hospitality/Bunbury_post04.webp)
 
 Bunbury Miami also offers private dining options for those looking to host exclusive events or celebrations. The private dining spaces can be customized to suit your specific needs, and the culinary team is happy to work with you to create a bespoke menu that reflects your vision. From corporate gatherings to milestone birthdays and intimate weddings, the restaurant provides a memorable backdrop and exceptional service that will impress your guests.
 
@@ -47,7 +47,7 @@ The restaurant's location in Miami makes it easily accessible and a convenient c
 In addition to its regular dining services, Bunbury Miami frequently hosts special events, tasting menus, and seasonal celebrations that showcase the culinary team's creativity and passion. These events provide guests with unique opportunities to experience new flavors, meet the chefs, and engage with the vibrant food community that Bunbury has cultivated. Following their social media channels and website is a great way to stay informed about upcoming events and exclusive offerings.
 
 <!-- SINGLE IMAGE -->
-![Bunbury Miami](/images/hospitality/Bunbury_post06.jpeg)
+![Bunbury Miami](/images/hospitality/Bunbury_post06.webp)
 
 For more information or to make a reservation, you can visit Bunbury Miami at their website or reach out directly through their contact channels. The restaurant is located at 2001 Meridian Avenue, Miami Beach, FL 33139. You can contact them by phone at +1 305 673 6350 or send an email to [info@bunburymiami.com](mailto:info@bunburymiami.com). Follow them on Instagram at @bunburymiami to stay updated on the latest menu items, events, and special promotions. Bunbury Miami is open Monday through Thursday from 5:00 PM to 11:00 PM, Friday and Saturday from 5:00 PM to midnight, and Sunday from 5:00 PM to 10:00 PM. Whether you are planning a special night out or simply looking for exceptional cuisine in a welcoming environment, Bunbury Miami awaits to provide an unforgettable dining experience.
 

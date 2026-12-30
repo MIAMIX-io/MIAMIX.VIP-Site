@@ -23,7 +23,7 @@ The curated presentations highlighted fresh silhouettes, vibrant seasonal hues, 
 
 A meaningful highlight of the event was the recognition of Elizabeth Boulenger, Jessica Cristobal, Ashley Cusack, Linda Lynn Levy, Sarah Lewin, and Jocelyn Woolworth, honoring their dedication, leadership, and lasting contributions to the community and philanthropic initiatives throughout South Florida.
 
-{% include gallery.html folder="/images/curated" images="IMG_4901.jpeg" cols=1 %}
+{% include gallery.html folder="/images/curated" images="IMG_4901.webp" cols=1 %}
 
 The afternoon reached an emotional peak with the presentation of the Fairchild Icon Award to Gloria Estefan, whose extraordinary career and cultural influence extend far beyond music. Her commitment to philanthropy and community engagement continues to inspire generations locally and globally.
 

@@ -16,7 +16,7 @@ _thumbnail: /images/intermia/chi-01.jpg
 At Chase Stadium, under the Miami lights that never lose their shine, Inter Miami once again turned a Tuesday night into a global stage. The crowd came ready for a show, and even though the scoreboard ended in Chicago Fire’s favor, the energy, drama, and passion made it feel like another unforgettable chapter in the club’s ongoing spectacle.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/intermia" images="chi-01.jpg|chi-02.jpg|chi-03.jpg|chi-04.jpg|chi-05.jpg|chi-06.jpg|IMG_8720.PNG|AD103225.jpg" %}
+{% include gallery.html folder="/images/intermia" images="chi-01.jpg|chi-02.jpg|chi-03.jpg|chi-04.jpg|chi-05.jpg|chi-06.jpg|IMG_8720.webp|AD103225.webp" %}
 
 Before kickoff, the atmosphere was pure Miami: palm trees swaying outside, music thumping through the concourse, and a sea of pink filling every seat. Fans arrived dressed to impress, phones in hand, ready to capture the magic. When Lionel Messi and Luis Suárez stepped onto the field, the stadium came alive, two living legends sharing the spotlight in a city that thrives on star power.
 
