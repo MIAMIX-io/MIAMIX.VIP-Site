@@ -27,15 +27,15 @@ _thumbnail: /images/curated/luxury-meets-heart/369a2796.webp
 .post-page .post-hero::after {
   position: relative;
   order: -1;
-  width: min(100%, 125svh);
-  aspect-ratio: 3 / 2;
-  background-size: contain;
-  background-position: center;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-size: cover;
+  background-position: 50% 40%;
   background-repeat: no-repeat;
   animation: none;
 }
 .post-page .post-hero-content {
-  margin-top: max(-9vw, -11svh);
+  margin-top: -4vw;
   padding-bottom: clamp(32px, 5vw, 64px);
 }
 .post-page .post-hero-overlay {
@@ -111,7 +111,7 @@ The Out of Foster Foundation is a nonprofit organization dedicated to uplifting 
 
 <div class="gallery luxury-portraits">
   <img src="/images/curated/luxury-meets-heart/369a2823.webp" alt="Five guests posing among the boutique displays" width="1000" height="1500" loading="lazy" decoding="async">
-  <img src="/images/curated/luxury-meets-heart/369a2824.webp" alt="Four attendees gathered by the handbag display" width="1000" height="1500" loading="lazy" decoding="async">
+  <img src="/images/curated/luxury-meets-heart/369a2878.webp" alt="Guests posing beside the Doral Genesis sign" width="1000" height="1500" loading="lazy" decoding="async">
   <img src="/images/curated/luxury-meets-heart/369a2830.webp" alt="Three guests posing at the event" width="1000" height="1500" loading="lazy" decoding="async">
 </div>
 
@@ -123,7 +123,7 @@ Jimmy Choo Coral Gables played a vital role in shaping the event’s success. Th
   <img src="/images/curated/luxury-meets-heart/369a2837.webp" alt="Guests by the boutique windows" width="1000" height="1500" loading="lazy" decoding="async">
   <img src="/images/curated/luxury-meets-heart/369a2843.webp" alt="Four attendees in the showroom" width="1000" height="1500" loading="lazy" decoding="async">
   <img src="/images/curated/luxury-meets-heart/369a2850.webp" alt="Two guests beside the shoe display" width="1000" height="1500" loading="lazy" decoding="async">
-  <img src="/images/curated/luxury-meets-heart/369a2878.webp" alt="Guests posing beside the Doral Genesis sign" width="1000" height="1500" loading="lazy" decoding="async">
+  <img src="/images/curated/luxury-meets-heart/369a2824.webp" alt="Four attendees gathered by the handbag display" width="1000" height="1500" loading="lazy" decoding="async">
 </div>
 
 The event was made possible by Doral Genesis, a luxury automotive brand known for refined design, innovation, and an elevated client journey. Beyond its commitment to excellence, Doral Genesis continues to demonstrate leadership in community engagement, supporting initiatives that bridge luxury with meaningful social impact.
