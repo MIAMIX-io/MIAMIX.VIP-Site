@@ -13,9 +13,29 @@ published: true
 _thumbnail: /images/curated/WHERE-LUXURY-MEETS-HEART-FOTOS_369A2820.webp
 ---
 
-Luxury took on a deeper meaning in Coral Gables during An Afternoon with Purpose, an intimate IO experience that seamlessly blended elevated fashion with social impact. Hosted by Doral Genesis in partnership with the Out of Foster Foundation, the event unfolded inside the iconic Jimmy Choo boutique, transforming a refined retail space into a platform for connection, awareness, and giving back.
+<style>
+.post-content .gallery--carousel[data-ratio="3:2"] .carousel-slide {
+  height: min(52vw, 786.67px);
+}
+.post-content .gallery--carousel[data-ratio="3:2"] .carousel-slide img {
+  height: 100%;
+  object-fit: contain;
+}
+@media (max-width: 900px) {
+  .post-content .gallery--carousel[data-ratio="3:2"] .carousel-slide { height: 58.667vw; }
+  .post-content .gallery--carousel[data-ratio="3:2"] .carousel-btn {
+    top: 100%;
+    transform: translateY(-100%);
+    width: 38px;
+    height: 38px;
+  }
+  .post-content .gallery--carousel[data-ratio="3:2"] .carousel-dots {
+    padding: 15px 60px;
+  }
+}
+</style>
 
-{% include gallery.html folder="/images/curated" images="WHERE+LUXURY+MEETS+HEART+FOTOS_369A2869.jpg|WHERE-LUXURY-MEETS-HEART-FOTOS_369A2685.webp" cols=2 %}
+Luxury took on a deeper meaning in Coral Gables during An Afternoon with Purpose, an intimate IO experience that seamlessly blended elevated fashion with social impact. Hosted by Doral Genesis in partnership with the Out of Foster Foundation, the event unfolded inside the iconic Jimmy Choo boutique, transforming a refined retail space into a platform for connection, awareness, and giving back.
 
 Set at Merrick Park, the Jimmy Choo Coral Gables boutique provided the perfect backdrop for an afternoon defined by elegance and intention. A carefully curated guest list ensured an atmosphere that felt both exclusive and welcoming, where every detail from the setting to the conversations, reflected a shared appreciation for craftsmanship, community, and conscious living.
 
@@ -34,3 +54,5 @@ Jimmy Choo Coral Gables played a vital role in shaping the event’s success. Th
 The event was made possible by Doral Genesis, a luxury automotive brand known for refined design, innovation, and an elevated client journey. Beyond its commitment to excellence, Doral Genesis continues to demonstrate leadership in community engagement, supporting initiatives that bridge luxury with meaningful social impact.
 
 What made An Afternoon with Purpose truly special was its sense of intention. This was not merely a social gathering or a shopping moment, but a thoughtfully curated experience designed to foster awareness and generosity. As guests departed, they carried with them more than memories of a beautiful afternoon they left with a renewed belief that when luxury meets heart, real impact follows.
+
+{% include gallery.html folder="/images/curated" images="WHERE-LUXURY-MEETS-HEART-FOTOS_369A2685.webp|WHERE+LUXURY+MEETS+HEART+FOTOS_369A2803.jpg|WHERE-LUXURY-MEETS-HEART-FOTOS_369A2820.webp|WHERE+LUXURY+MEETS+HEART+FOTOS_369A2869.jpg" type="carousel" ratio="3:2" %}
