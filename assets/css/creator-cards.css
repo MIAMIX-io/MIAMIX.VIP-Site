@@ -16,34 +16,15 @@
   border-top: 1px solid #e136c4;
 }
 .curated-page .curated-card__meta {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  width: 100%;
-  gap: 5px 12px;
-  margin-bottom: 12px;
-  font: 400 12px/1.5 Jost, sans-serif;
-  color: #ccc;
-}
-.curated-page .curated-card__meta span {
-  font-weight: 500;
-  letter-spacing: .16em;
+  margin-bottom: 8px;
+  font: 400 .75rem/1.5 "gotti-variable", "Jost", sans-serif;
+  letter-spacing: .14em;
   text-transform: uppercase;
   color: #f269d9;
 }
-.curated-page .curated-card__author {
-  margin: 6px 0 4px;
-  color: #ccc;
-  font: italic 15px/1.5 zeitung, Georgia, serif;
-}
 .curated-page .curated-card__title {
-  font-family: "gotti-variable", "transat", "Jost", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-  font-synthesis: none;
-  font-size: clamp(.92rem, 1.15vw, 1.08rem);
-  line-height: 1.35;
-  letter-spacing: .14em;
+  font: 400 clamp(1.15rem, 1.55vw, 1.4rem)/1.25 "transat", "Jost", sans-serif;
+  letter-spacing: .05em;
 }
 .curated-page .curated-card__title a { text-shadow: none; }
 .curated-page .curated-card__excerpt { text-shadow: none; }
@@ -59,8 +40,6 @@
 }
 .curated-page .curated-card__read:hover { color: #E12BC0; border-color: transparent; }
 @media (max-width: 900px) {
-  .curated-page .curated-grid { align-items: stretch; }
-.curated-page .curated-card__media {
-  flex: none; max-height: 62vh; }
+  .curated-page .curated-card__media { max-height: 62vh; }
   .curated-page .curated-card__body { padding: 16px; }
 }
