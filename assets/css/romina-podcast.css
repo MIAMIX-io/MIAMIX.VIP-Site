@@ -20,16 +20,16 @@
   overflow-x: auto;
   max-width: 1080px;
   margin: 0 auto;
-  padding: 32px 0 10px;
+  padding: clamp(46px, 5vw, 66px) 0 22px;
 }
-.rn-card { flex: none; width: 33.333%; padding: 0 16px; box-sizing: border-box; }
+.rn-card { flex: none; width: max(33.333%, 316px); padding: 0 16px; box-sizing: border-box; }
 .rn-card img {
   display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 1;
   object-fit: cover;
-  margin-bottom: 18px;
+
   box-shadow: 0 0 25px #e136c425;
 }
 .rn-card h3 { color: white; font: 400 clamp(18px,2vw,24px)/1.24 zeitung,Georgia,serif; margin: 7px 0; }
@@ -66,12 +66,37 @@
 .rn-picker::after { content: ' ▾'; color: #ff8fe6; }
 .rn-picker select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
 .rn-picker:focus-within,.rn-show :focus-visible { outline: 2px solid white; outline-offset: 3px; }
-.rn-player { max-width: 660px; margin: 24px auto 16px; padding: 0 18px; }
+.rn-cover { position: relative; margin-bottom: 18px; }
+.rn-play { display: none; }
+.current .rn-play:not([hidden]) {
+  position: absolute; bottom: 14px; right: 14px;
+  display: grid; place-items: center; width: 54px; height: 54px;
+  padding: 0; border: 1px solid #fff9; border-radius: 50%;
+  background: #e136c4; color: #120913; cursor: pointer;
+  box-shadow: 0 3px 16px #0008;
+}
+.current .rn-play:hover { background: #ff8fe6; }
+.rn-card.near { cursor: pointer; }
+.rn-card.current a:hover { text-decoration: underline; }
+.rn-player { position: absolute; inset: auto 0 0; height: 152px; background: #171317; border-radius: 12px; }
+.rn-player iframe { height: 152px; }
+.rn-link { display: inline-block; margin-top: 22px; }
+@media(max-width: 395px) {
+  .rn-card { width: 300px; padding: 0 9px; }
+  .rn-ready .rn-stage { mask-image: linear-gradient(90deg,transparent,black 5% 95%,transparent); }
+}
 .rn-player iframe { width: 100%; border: 0; border-radius: 12px; display: block; }
 .rn-link:hover { text-decoration: underline; }
-@media(max-width: 760px) {
-  .rn-card { width: min(72%, 350px); padding: 0 9px; }
+@media(min-width: 396px) and (max-width: 760px) {
+  .rn-card { width: clamp(302px, 72%, 350px); padding: 0 9px; }
   .rn-ready .rn-stage { mask-image: linear-gradient(90deg,transparent,black 14% 86%,transparent); }
   .rn-label { font-size: 10px; }
 }
 @media(prefers-reduced-motion: reduce) { .rn-ready .rn-card { transition: none; } }
+/* Long titles on off-screen episodes shouldn't stretch the current card. */
+.rn-ready .rn-card:not(.current) h3 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
