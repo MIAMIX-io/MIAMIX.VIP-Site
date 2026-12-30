@@ -16,18 +16,25 @@ _thumbnail: >-
 <style>
 .post-content .gallery.chapman-runway {
   display: flex;
-  justify-content: center;
+  align-items: flex-start;
   gap: clamp(10px, 2vw, 24px);
   margin: clamp(26px, 4vw, 48px) auto;
 }
 .post-content .gallery.chapman-runway img {
-  width: min(48%, 420px);
+  min-width: 0;
+  width: 33.333%;
   height: auto;
   aspect-ratio: 2 / 3;
   object-fit: contain;
   margin: 0;
 }
-.post-content .gallery.chapman-runway img:only-child { width: min(100%, 420px); }
+.post-content .chapman-group img {
+  display: block;
+  width: 100vw;
+  max-width: none;
+  height: auto;
+  margin: clamp(26px, 4vw, 48px) 0 clamp(26px, 4vw, 48px) calc(50% - 50vw);
+}
 .post-content .gallery--carousel[data-ratio="3:2"] .carousel-slide {
   height: min(52vw, 786.67px);
 }
@@ -51,8 +58,8 @@ _thumbnail: >-
 
 An afternoon rooted in purpose, elegance, and community impact unfolded at the iconic Hotel Colonnade Coral Gables, Autograph Collection as Chapman Partnership welcomed guests to its annual Take a Walk in Her Shoes luncheon and fashion experience.
 
-<div class="gallery chapman-runway">
-  <img src="/images/curated/DSC_8935_0.webp" alt="A floral look on the Take a Walk in Her Shoes runway" width="1280" height="1920" loading="lazy" decoding="async">
+<div class="chapman-group">
+  <img src="/images/curated/chapman-2026/rgo-146.webp" alt="Luncheon guests posing in front of the Chapman Partnership backdrop" width="1920" height="1280" decoding="async">
 </div>
 
 Bringing together more than 400 philanthropists, civic leaders, corporate partners, and advocates from across South Florida, the highly anticipated event shined a light on the realities faced by women and children experiencing homelessness in Miami-Dade County, while celebrating the transformative power of compassion, opportunity, and collective support.
@@ -60,6 +67,7 @@ Bringing together more than 400 philanthropists, civic leaders, corporate partne
 This year’s luncheon honored an inspiring group of women whose leadership and dedication continue to create meaningful impact throughout the community. Guests gathered for an afternoon that seamlessly blended philanthropy, fashion, and storytelling, all while supporting Chapman Partnership’s ongoing mission of providing comprehensive programs and long-term solutions for families experiencing homelessness.
 
 <div class="gallery chapman-runway">
+  <img src="/images/curated/DSC_8935_0.webp" alt="A floral look on the Take a Walk in Her Shoes runway" width="1280" height="1920" loading="lazy" decoding="async">
   <img src="/images/curated/DSC_8940_1.webp" alt="A model in coral on the luncheon runway" width="1280" height="1920" loading="lazy" decoding="async">
   <img src="/images/curated/DSC_8943_2.webp" alt="A model in yellow on the luncheon runway" width="1280" height="1920" loading="lazy" decoding="async">
 </div>
@@ -68,4 +76,4 @@ Throughout the event, attendees were reminded that homelessness is not defined b
 
 Set against the timeless backdrop of Coral Gables, the luncheon reflected both sophistication and substance, creating a meaningful atmosphere where advocacy and community engagement took center stage. From heartfelt moments shared on stage to conversations taking place throughout the ballroom, Take a Walk in Her Shoes 2026 served as a powerful reminder of what can be accomplished when a community comes together with purpose, compassion, and a commitment to lasting change.
 
-{% include gallery.html folder="/images/curated" images="DSC_8786_0.webp|DSC_8437_1.webp|chapman-2026/rgo-102.webp|DSC_8462_4.webp|chapman-2026/rgo-151.webp|chapman-2026/fountain.webp|chapman-2026/rgo-146.webp|chapman-2026/rgo-315.webp" ratio="3:2" %}
+{% include gallery.html folder="/images/curated" images="DSC_8786_0.webp|DSC_8437_1.webp|chapman-2026/rgo-102.webp|DSC_8462_4.webp|chapman-2026/rgo-151.webp|chapman-2026/fountain.webp|chapman-2026/rgo-315.webp" ratio="3:2" %}
