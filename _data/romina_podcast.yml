@@ -1,2 +1,9 @@
-# Add the Spotify show ID here to enable the episode player.
-show_id: ""
+show_id: "2kcw3k0Vh7b8CjP5WZIBvN"
+# Use the ID after /episode/ in a Spotify link. The first entry opens by default.
+episodes:
+  - id: "6Pka7rJ7W23nRFXNehGAAJ"
+    title: "Lujo, Visión y Estilo en el MB Limitless Summit 2025"
+  - id: "1romONOadUCZZdKCIgsToK"
+    title: "Creativity, Curation, and the Human Touch"
+  - id: "0l4qwvrdYbe6iUW7YWh2pt"
+    title: "From Jet Set to Star Set - A New Era of Travel & Lifestyle"
