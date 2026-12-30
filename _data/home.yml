@@ -1,11 +1,11 @@
 # Homepage settings. Edit here instead of the HTML.
 
 hero:
-  title: "SOBEWFF 2027"
-  subtitle: "South Beach Wine & Food Festival"
-  cta_text: "Get Tickets Now"
-  cta_url: https://sobewff.org
-  image: /assets/hero/SBFW-hero.jpeg
+  title: "50th Annual Art Deco Weekend"
+  subtitle: "JANUARY 15–17, 2027 • OCEAN DRIVE, MIAMI BEACH"
+  cta_text: "Plan Your Weekend"
+  cta_url: https://artdecoweekend.org
+  image: /assets/hero/miamix-art-deco.jpg
 
 latest:
   eyebrow: "Just Dropped"
