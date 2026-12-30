@@ -95,9 +95,23 @@
 
   async function place(root) {
     root = root || document;
-    var imgs = Array.prototype.filter.call(root.querySelectorAll('.post-content img, .poster-img img'), function (img) {
-      if (img.closest && img.closest('.row--featured, .partners, .brand-logos')) return false;
-      return img.src && !/logo/i.test(img.getAttribute('src') || img.src);
+    var imgs = Array.prototype.filter.call(root.querySelectorAll([
+      '.post-content img',
+      '.poster-img img',
+      '.curated-card__media img',
+      '.curated-page .gallery-grid img',
+      '.curated-page .portrait-wrap img',
+      '.curated-page .bio-photo',
+      '.curated-page .mid-break-figure img',
+      '.inter-post-img',
+      '.ad-ring img',
+      '.ad-hero-media__sharp',
+      '.gallery-slide img'
+    ].join(',')), function (img) {
+      if (img.closest && img.closest('.row--featured, .partners, .brand-logos, .inter-crest')) return false;
+      var src = img.getAttribute('src') || img.src || '';
+      if (/logo/i.test(src) || /\/images\/partners\//i.test(src)) return false;
+      return !!src;
     });
     var groups = {};
     imgs.forEach(function (img) {
@@ -138,7 +152,7 @@
 
   window.miamixPlaceFaces = place;
 
-  if (document.querySelector('.poster-img img')) {
+  if (document.querySelector('.poster-img img, .curated-card__media img, .inter-post-img, .ad-ring img, .ad-hero-media__sharp, .gallery-slide img, .post-content img')) {
     var start = function () { place(document); };
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
     else start();
