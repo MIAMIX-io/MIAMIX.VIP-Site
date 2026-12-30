@@ -32,3 +32,15 @@
 @media (max-width: 800px) {
     .row--lead .poster-img { height: min(40vh, 320px); }
 }
+
+/* Curated Lifestyle — MiamiX pink */
+#curated .poster-img {position:relative;isolation:isolate}
+#curated .poster-img img {filter:none}
+#curated .poster-img::after {
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(165deg,#e136c42e, #e136c400 30%, #e136c400 55%, #e136c44d 100%),
+    radial-gradient(ellipse at bottom left,#e136c442, #e136c400 62%);
+  mix-blend-mode:normal;
+  opacity:var(--pink-strength, .78);
+}

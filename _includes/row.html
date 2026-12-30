@@ -30,7 +30,7 @@
                     {%- assign brand_title = post.business_name | default: post.page_title %}
                     {%- include poster.html post=post accent=include.accent title=brand_title %}
                 {%- else %}
-                    {%- include poster.html post=post accent=include.accent %}
+                    {%- include poster.html post=post accent=include.accent row_id=include.id %}
                 {%- endif %}
             {%- endfor %}
         </div>

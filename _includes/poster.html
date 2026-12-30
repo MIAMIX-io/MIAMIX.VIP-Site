@@ -29,7 +29,9 @@
 {%- assign card_title = include.title | default: p.page_title | default: p.title -%}
 <a class="poster" href="{{ p.url | relative_url }}" style="--accent: {{ include.accent | default: '#d9008d' }};" draggable="false">
     <span class="poster-img">
-        {%- if site.data.thumbs contains stem -%}
+        {%- if include.row_id == 'curated' and site.data.curated_covers[stem] -%}
+        <img src="/assets/curated-covers/{{ site.data.curated_covers[stem] }}" alt="" width="300" height="400" loading="lazy" decoding="async" draggable="false">
+        {%- elsif site.data.thumbs contains stem -%}
         <img src="/assets/thumbs/{{ stem | replace: ' ', '%20' }}.webp" alt="" width="300" height="400" loading="lazy" decoding="async" draggable="false">
         {%- elsif p.cover_image -%}
         <img src="{{ p.cover_image | relative_url }}" alt="" width="300" height="400" loading="lazy" decoding="async" draggable="false">
