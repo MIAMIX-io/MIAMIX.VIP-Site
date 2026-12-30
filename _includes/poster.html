@@ -1,6 +1,6 @@
 {%- comment -%}
   One portrait "poster" card.
-  Params: post (required), accent (hex), title (optional override)
+  Params: post (required), accent (hex), title (optional override), row_id (homepage shelves only)
   Handles channel as string OR list, falls back to cover_image when thumbs is missing.
   No hardcoded channel - label comes from labels data, then per-channel mapping.
 {%- endcomment -%}
@@ -29,8 +29,8 @@
 {%- assign card_title = include.title | default: p.page_title | default: p.title -%}
 <a class="poster" href="{{ p.url | relative_url }}" style="--accent: {{ include.accent | default: '#d9008d' }};" draggable="false">
     <span class="poster-img">
-        {%- if include.row_id == 'curated' and site.data.curated_covers[stem] -%}
-        <img src="/assets/curated-covers/{{ site.data.curated_covers[stem] }}" alt="" width="300" height="400" loading="lazy" decoding="async" draggable="false">
+        {%- if include.row_id and site.data.homepage_covers[stem] -%}
+        <img src="/assets/homepage-covers/{{ site.data.homepage_covers[stem] | uri_escape }}" alt="" width="300" height="400" loading="lazy" decoding="async" draggable="false">
         {%- elsif site.data.thumbs contains stem -%}
         <img src="/assets/thumbs/{{ stem | replace: ' ', '%20' }}.webp" alt="" width="300" height="400" loading="lazy" decoding="async" draggable="false">
         {%- elsif p.cover_image -%}

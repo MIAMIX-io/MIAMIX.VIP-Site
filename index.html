@@ -50,7 +50,7 @@ layout: null
         {%- for post in sorted_posts -%}
             {%- assign stem = post.path | split: '/' | last | remove: '.md' -%}
             {%- assign key = '|' | append: post.title | append: '|' -%}
-            {%- if site.data.thumbs contains stem -%}
+            {%- if site.data.thumbs contains stem or site.data.homepage_covers[stem] -%}
                 {%- unless seen contains key -%}
                     {%- assign latest = latest | push: post -%}
                     {%- assign seen = seen | append: post.title | append: '|' -%}
