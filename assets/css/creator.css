@@ -451,67 +451,6 @@
 }
 .curated-page .curated-card:hover .curated-card__media img { transform: scale(1.03); }
 
-/* Watermark: small, transparent, top-left */
-.curated-page .curated-card__watermark {
-  position: absolute;
-  top: 16px;
-  left: 16px;
-  z-index: 2;
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  padding: 7px 10px 8px;
-  background: linear-gradient(135deg, rgba(0,0,0,0.10), rgba(0,0,0,0.02));
-  border: 1px solid rgba(255,255,255,0.08);
-  border-left: 2px solid rgba(225,43,192,0.30);
-  box-shadow: none;
-  backdrop-filter: blur(2px);
-  -webkit-backdrop-filter: blur(2px);
-  opacity: 0.70;
-}
-.curated-page .curated-card__wm-kicker {
-  color: #E12BC0;
-  font-size: .58rem;
-  font-weight: 500;
-  letter-spacing: .28em;
-  text-transform: uppercase;
-}
-.curated-page .curated-card__wm-date {
-  color: #fff;
-  font-size: .64rem;
-  font-weight: 300;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-}
-.curated-page .curated-card__wm-author {
-  color: #bbb;
-  font-size: .62rem;
-  font-weight: 300;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-}
-
-/* Overlapping body card */
-.curated-page .curated-card__body {
-  position: relative;
-  z-index: 3;
-  width: 76%;
-  max-width: 460px;
-  min-height: 0;
-  margin: -64px 0 0 auto;
-  background: linear-gradient(to bottom, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.78) 30%, rgba(0,0,0,0.42) 62%, rgba(0,0,0,0) 100%);
-  border: 1px solid rgba(225,43,192,.35);
-  border-radius: 14px;
-  box-shadow: 0 12px 28px rgba(0,0,0,.5);
-  backdrop-filter: blur(14px) saturate(1.15);
-  -webkit-backdrop-filter: blur(14px) saturate(1.15);
-  padding: 18px 20px 18px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-.curated-page .curated-card--flip .curated-card__body { margin-left: auto; margin-right: 0; }
-
 .curated-page .curated-card__title {
   margin: 0;
   font-size: clamp(1.25rem, 2.2vw, 1.55rem);
@@ -591,14 +530,6 @@
 
   /* Stories: stack, 1 column */
   .curated-page .curated-grid { grid-template-columns: 1fr; gap: 28px; }
-  .curated-page .curated-card__body {
-    width: calc(100% - 32px);
-    margin: -48px 0 0 auto;
-    padding: 16px 18px 14px;
-    border-radius: 14px;
-  }
-  .curated-page .curated-card--flip .curated-card__body { margin-left: auto; margin-right: 0; }
-
   .curated-page .main-nav {
     background: linear-gradient(180deg, rgba(0,0,0,.96), rgba(20,0,18,.92)) !important;
     backdrop-filter: blur(20px) !important;

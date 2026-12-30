@@ -1,23 +1,41 @@
 /* Curated Lifestyle story cards. Loaded after creator.css. */
+.curated-page .curated-grid { align-items: stretch; }
 .curated-page .curated-card__media {
+  flex: none;
   aspect-ratio: 3 / 4;
   max-height: 68vh;
   border-color: rgba(225,43,192,.28);
 }
 .curated-page .curated-card__body {
-  width: calc(100% - 28px);
-  max-width: none;
-  margin: -28px 14px 0 auto;
-  padding: 14px 16px 13px;
-  background: rgba(10,9,8,.42);
-  border: 0;
-  border-top: 1px solid rgba(225,43,192,.85);
-  border-radius: 0;
-  box-shadow: none;
-  backdrop-filter: blur(18px) saturate(1.15);
-  -webkit-backdrop-filter: blur(18px) saturate(1.15);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 18px;
+  background: #191817;
+  border-top: 1px solid #e136c4;
 }
-.curated-page .curated-card--flip .curated-card__body { margin-left: 14px; margin-right: auto; }
+.curated-page .curated-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 100%;
+  gap: 5px 12px;
+  margin-bottom: 12px;
+  font: 400 12px/1.5 Jost, sans-serif;
+  color: #ccc;
+}
+.curated-page .curated-card__meta span {
+  font-weight: 500;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: #f269d9;
+}
+.curated-page .curated-card__author {
+  margin: 6px 0 4px;
+  color: #ccc;
+  font: italic 15px/1.5 zeitung, Georgia, serif;
+}
 .curated-page .curated-card__title {
   font-family: "gotti-variable", "transat", "Jost", sans-serif;
   font-weight: 400;
@@ -30,7 +48,8 @@
 .curated-page .curated-card__title a { text-shadow: none; }
 .curated-page .curated-card__excerpt { text-shadow: none; }
 .curated-page .curated-card__read {
-  margin-top: 10px;
+  margin-top: auto;
+  padding-top: 10px;
   padding-bottom: 0;
   border-bottom: 0;
   font-family: "gotti-variable", "transat", "Jost", sans-serif;
@@ -40,12 +59,8 @@
 }
 .curated-page .curated-card__read:hover { color: #E12BC0; border-color: transparent; }
 @media (max-width: 900px) {
-  .curated-page .curated-card__media { max-height: 62vh; }
-  .curated-page .curated-card__body {
-    width: calc(100% - 24px);
-    margin: -20px 12px 0 auto;
-    padding: 12px 14px 12px;
-    border-radius: 0;
-  }
-  .curated-page .curated-card--flip .curated-card__body { margin-left: 12px; margin-right: auto; }
+  .curated-page .curated-grid { align-items: stretch; }
+.curated-page .curated-card__media {
+  flex: none; max-height: 62vh; }
+  .curated-page .curated-card__body { padding: 16px; }
 }

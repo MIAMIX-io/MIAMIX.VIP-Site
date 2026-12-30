@@ -21,8 +21,8 @@ layout: null
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/channel.css">
-  <link rel="stylesheet" href="/assets/css/creator.css">
-  <link rel="stylesheet" href="/assets/css/creator-cards.css?v=1">
+  <link rel="stylesheet" href="/assets/css/creator.css?v=2">
+  <link rel="stylesheet" href="/assets/css/creator-cards.css?v=2">
   <link rel="stylesheet" href="/assets/css/romina-podcast.css?v=3">
 </head>
 <body class="curated-page">
@@ -105,27 +105,26 @@ layout: null
 
     <section class="curated-stories" id="stories">
       <div class="wrap">
-        <h2>Curated Lifestyle Posts</h2>
+        <h2>Curated Lifestyle on MIAMIX</h2>
         <p class="stories-sub">Fashion, beauty and lifestyle stories by Romina.</p>
         {%- if curated.size > 0 %}
         <div class="curated-grid">
           {%- for post in curated %}
           {%- assign label = post.page_title | default: post.title -%}
           {%- assign img = post.cover_image | default: post.thumbnail | default: post.cover -%}
-          {%- assign teaser = post.description | default: post.excerpt | default: post.content | strip_html | truncatewords: 32 -%}
-          <article class="curated-card {% if forloop.index0 == 1 or forloop.index0 == 3 %}curated-card--flip{% endif %}">
+          <article class="curated-card">
             <a class="curated-card__media" href="{{ post.url | relative_url }}">
               {%- if img %}<img src="{{ img }}" alt="{{ label | escape }}" loading="lazy">{% endif %}
-              <span class="curated-card__watermark">
-                <span class="curated-card__wm-kicker">Curated Lifestyle</span>
-                <span class="curated-card__wm-date">{{ post.date | date: "%B %-d, %Y" }}</span>
-                {%- if post.author %}<span class="curated-card__wm-author">By {{ post.author }}</span>{% endif %}
-              </span>
             </a>
             <div class="curated-card__body">
-            <h3 class="curated-card__title"><a href="{{ post.url | relative_url }}">{{ label }}</a></h3>
-            <a class="curated-card__read" href="{{ post.url | relative_url }}">Read Story &rarr;</a>
-          </div>
+              <div class="curated-card__meta">
+                <span>Curated Lifestyle</span>
+                <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+              </div>
+              <h3 class="curated-card__title"><a href="{{ post.url | relative_url }}">{{ label }}</a></h3>
+              {% if post.author %}<p class="curated-card__author">By {{ post.author | escape }}</p>{% endif %}
+              <a class="curated-card__read" href="{{ post.url | relative_url }}">Read Story &rarr;</a>
+            </div>
           </article>
           {%- endfor %}
         </div>
