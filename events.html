@@ -41,7 +41,7 @@ layout: null
 :root {
   --magenta: #E12BC0;
   --border: #444;
-  --hero-img: url("/assets/hero/miamix-events-hero-upscale.jpg");
+  --hero-img: url("/assets/hero/miamix-events-desktop.webp");
   --about-img: url("https://images.unsplash.com/photo-1597241693839-07d7fb803af1?auto=format&fit=crop&w=2000&q=85");
 }
 
@@ -189,6 +189,9 @@ h1, h2, h3, a, p { overflow-wrap: break-word; }
 }
 @media (max-width: 767px) {
   .hero { background-position: 70% center; }
+  @media (orientation: portrait) {
+    .hero { --hero-img: url("/assets/hero/miamix-events-mobile.webp"); }
+  }
   .hero-copy { padding: 112px 20px 56px; }
   .hero h1 { font-size: clamp(2.35rem, 11vw, 3.3rem); letter-spacing: .03em; }
   .hero-copy .kicker { letter-spacing: .16em; font-size: 12px; }
