@@ -3,17 +3,39 @@ title: "Angels for Humanity"
 page_title: "Angels for Humanity"
 description: "Angels for Humanity hosted its fifth annual Tea for a Cause at the Biltmore Hotel, featuring a Gardens of Versailles theme, a fashion presentation by Giannina Azar, and a celebration of its mission to support underserved children."
 date: 2026-05-10T00:10:00.000Z
-cover_image: /images/curated/20260426-0T0A0093.webp
+cover_image: /images/curated/Tea03.webp
 external_url: null
 channel: [CuratedLifestyle]
 business_name: null
 author: "Romina Nabhen"
 featured: false
 _thumbnail: >-
-  /images/curated/20260426-0T0A0093.webp
+  /images/curated/Tea03.webp
 ---
 
 <style>
+/* Frame both runway faces above the title, including when it wraps. */
+.post-page .post-hero {
+  height: auto;
+  min-height: 0;
+  padding-top: calc(48vw + 56px);
+}
+.post-page .post-hero::after {
+  inset: calc(56px - 15vw) 0 auto;
+  aspect-ratio: 2 / 3;
+  animation: none;
+}
+.post-page .post-hero-overlay {
+  background: linear-gradient(transparent calc(42vw + 56px), rgba(0,0,0,.76) calc(53vw + 56px), #000);
+}
+.post-page .post-hero-content { padding-bottom: 40px; }
+@media (max-width: 700px) {
+  .post-page .post-hero { padding-top: 90vw; }
+  .post-page .post-hero::after { top: 0; }
+  .post-page .post-hero-overlay {
+    background: linear-gradient(transparent 65vw, rgba(0,0,0,.75) 95vw, #000);
+  }
+}
 .post-content .gallery.angels-portraits {
   display: flex;
   align-items: center;
