@@ -1,41 +1,29 @@
-{% assign show_id = site.data.romina_podcast.show_id | strip %}
-<section class="rn-show" id="podcast" aria-labelledby="rn-title">
-  <div class="wrap">
-    <div class="rn-feature">
-      <div class="rn-art">
-        <img src="/images/romina-img1.webp" alt="Romina Nabhen" loading="lazy">
-      </div>
-      <div class="rn-info">
-        <div class="rn-label"><svg aria-hidden="true" width="38" height="30" viewBox="0 0 38 30" stroke="var(--pink)" stroke-width="3" stroke-linecap="round">
-          <path d="M2 13v4m6-10v16M14 2v26m6-18v10m6-15v20m6-16v12m5-8v4"/>
-        </svg>
-        Podcast with Romina Nabhen</div>
-        <h2 id="rn-title">My LIFE <span>|</span> <em>Mi VIDA</em></h2>
-        <p>Join Romina for conversations in English and Spanish about fashion, beauty, travel, and the people shaping Miami’s luxury scene.</p>
-        <a class="romina-cta" href="https://open.spotify.com/show/{{ show_id }}" target="_blank" rel="noopener">Listen on Spotify ↗</a>
-      </div>
-    </div>
-    {% assign episodes = site.data.romina_podcast.episodes %}
-    {% assign first_episode = episodes | first %}
-    <div class="rn-episodes" role="group" aria-roledescription="carousel" aria-label="Featured episodes">
-      <div class="rn-toolbar">
-        <h3>Featured episodes</h3>
-        <div class="rn-controls" hidden>
-          <button type="button" aria-label="Previous episode">←</button>
-          <span aria-live="polite"></span>
-          <button type="button" aria-label="Next episode">→</button>
-        </div>
-      </div>
-      <iframe loading="lazy" title="Spotify player for {{ first_episode.title | escape }}" src="https://open.spotify.com/embed/episode/{{ first_episode.id }}?theme=0" width="100%" height="232" allow="encrypted-media; fullscreen; picture-in-picture"></iframe>
-      <div class="rn-list">
-        {% for episode in episodes %}
-        <a href="https://open.spotify.com/episode/{{ episode.id }}" data-episode="{{ episode.id }}" target="_blank" rel="noopener">
-          <span>{{ forloop.index | prepend: '0' }}</span>
-          {{ episode.title | escape }}
-        </a>
-        {% endfor %}
-      </div>
-    </div>
+{% assign podcast = site.data.romina_podcast %}
+<section class="rn-show" id="podcast" aria-labelledby="rn-title" aria-roledescription="carousel">
+  <div class="rn-label">Podcast with Romina Nabhen</div>
+  <h2 id="rn-title">My LIFE <span>|</span> <em>Mi VIDA</em></h2>
+  <div class="rn-stage">
+    {% for episode in podcast.episodes %}
+    <a class="rn-card" data-id="{{ episode.id }}" href="https://open.spotify.com/episode/{{ episode.id }}" target="_blank" rel="noopener">
+      <img src="{{ episode.art }}" width="300" height="300" loading="lazy" alt="">
+      <span>{{ episode.meta }}</span>
+      <h3>{{ episode.title | escape }}</h3>
+    </a>
+    {% endfor %}
   </div>
+  <div class="rn-controls" hidden>
+    <button type="button" aria-label="Previous episode">←</button>
+    <label class="rn-picker">
+      <span aria-hidden="true"></span>
+      <select aria-label="Choose an episode">
+      {% for episode in podcast.episodes %}
+        <option value="{{ forloop.index0 }}">{{ episode.title | escape }}</option>
+      {% endfor %}
+      </select>
+    </label>
+    <button type="button" aria-label="Next episode">→</button>
+  </div>
+  <div class="rn-player"></div>
+  <a class="rn-link" href="https://open.spotify.com/show/{{ podcast.show_id }}" target="_blank" rel="noopener">Full show on Spotify ↗</a>
 </section>
-<script src="/assets/js/romina-podcast.js" defer></script>
+<script src="/assets/js/romina-podcast.js?v=2" defer></script>
