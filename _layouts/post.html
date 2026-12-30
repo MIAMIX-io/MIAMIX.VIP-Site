@@ -40,7 +40,7 @@ layout: null
 <body class="post-page{{ cover_tone }}">
   {% include header.html %}
 
-  {%- assign hero_img = page.cover_image | default: page.cover -%}
+  {%- assign hero_img = page.hero_photo | default: page.cover_image | default: page.cover -%}
   {%- if hero_img -%}
   <section class="post-hero" style="--hero-image: url('{{ hero_img | relative_url }}');">
     <div class="post-hero-overlay"></div>

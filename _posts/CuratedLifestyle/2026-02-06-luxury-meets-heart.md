@@ -3,17 +3,48 @@ title: "Luxury Meets Heart at Jimmy Choo Coral Gables"
 page_title: "Luxury Meets Heart"
 description: "The Jimmy Choo boutique at Merrick Park set the scene for an elegant, intimate afternoon celebrating craftsmanship, community, and conscious living."
 date: 2026-02-06
-cover_image: /images/curated/WHERE-LUXURY-MEETS-HEART-FOTOS_369A2820.webp
+hero_photo: /images/curated/luxury-meets-heart/369a2685.webp
+cover_image: /images/curated/luxury-meets-heart/369a2796.webp
 external_url: "https://www.miamix.io/romina-nabhen/luxury-meets-heart-at-jimmy-choo-coral-gables"
 channel: CuratedLifestyle
 business_name: "Jimmy Choo"
 author: "Romina Nabhen"
 featured: false
 published: true
-_thumbnail: /images/curated/WHERE-LUXURY-MEETS-HEART-FOTOS_369A2820.webp
+_thumbnail: /images/curated/luxury-meets-heart/369a2796.webp
 ---
 
 <style>
+/* Keep all five guests visible, with room for the title beneath the certificates. */
+.post-page .post-hero {
+  flex-direction: column;
+  align-items: center;
+  height: auto;
+  min-height: 0;
+  padding-top: 80px;
+  background-image: none;
+}
+.post-page .post-hero::after {
+  position: relative;
+  order: -1;
+  width: min(100%, 125svh);
+  aspect-ratio: 3 / 2;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  animation: none;
+}
+.post-page .post-hero-content {
+  margin-top: max(-9vw, -11svh);
+  padding-bottom: clamp(32px, 5vw, 64px);
+}
+.post-page .post-hero-overlay {
+  background: linear-gradient(transparent 45%, rgba(0,0,0,.16) 60%, #000 88%);
+}
+@media (max-width: 700px) {
+  .post-page .post-hero-content { margin-top: 20px; }
+  .post-page .post-hero-overlay { background: linear-gradient(transparent 50%, #000 85%); }
+}
 .post-content .gallery--carousel[data-ratio="3:2"] .carousel-slide {
   height: min(52vw, 786.67px);
 }
@@ -99,4 +130,4 @@ The event was made possible by Doral Genesis, a luxury automotive brand known fo
 
 What made An Afternoon with Purpose truly special was its sense of intention. This was not merely a social gathering or a shopping moment, but a thoughtfully curated experience designed to foster awareness and generosity. As guests departed, they carried with them more than memories of a beautiful afternoon they left with a renewed belief that when luxury meets heart, real impact follows.
 
-{% include gallery.html folder="/images/curated/luxury-meets-heart" images="369a2685.webp|369a2803.webp|369a2757.webp|369a2820.webp|369a2869.webp" type="carousel" ratio="3:2" %}
+{% include gallery.html folder="/images/curated/luxury-meets-heart" images="369a2685.webp|369a2803.webp|369a2757.webp" type="carousel" ratio="3:2" %}
