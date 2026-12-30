@@ -95,7 +95,8 @@
 
   async function place(root) {
     root = root || document;
-    var imgs = Array.prototype.filter.call(root.querySelectorAll('.post-content img'), function (img) {
+    var imgs = Array.prototype.filter.call(root.querySelectorAll('.post-content img, .poster-img img'), function (img) {
+      if (img.closest && img.closest('.row--featured, .partners, .brand-logos')) return false;
       return img.src && !/logo/i.test(img.getAttribute('src') || img.src);
     });
     var groups = {};
@@ -120,7 +121,7 @@
     if (hero && hero.style.getPropertyValue('--hero-image')) {
       jobs.push((async function () {
         var raw = hero.style.getPropertyValue('--hero-image');
-        var match = raw && raw.match(/url\((['"]?)(.*?)\1\)/);
+        var match = raw && raw.match(/url\(([\'\"]?)(.*?)\1\)/);
         if (!match) return;
         var im = new Image();
         im.src = match[2];
@@ -136,4 +137,10 @@
   }
 
   window.miamixPlaceFaces = place;
+
+  if (document.querySelector('.poster-img img')) {
+    var start = function () { place(document); };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+    else start();
+  }
 })();
