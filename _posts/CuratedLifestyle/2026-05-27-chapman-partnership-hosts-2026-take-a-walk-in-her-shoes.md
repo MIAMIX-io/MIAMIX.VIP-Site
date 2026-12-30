@@ -20,9 +20,17 @@ _thumbnail: >-
   gap: clamp(10px, 2vw, 24px);
   margin: clamp(26px, 4vw, 48px) auto;
 }
-.post-content .gallery.chapman-runway img {
+.post-content .chapman-runway > span {
+  flex: 1;
   min-width: 0;
-  width: 33.333%;
+  overflow: hidden;
+  border-radius: 6px;
+}
+.post-content .gallery.chapman-runway img {
+  display: block;
+  transform: scale(var(--zoom));
+  transform-origin: var(--anchor);
+  width: 100%;
   height: auto;
   aspect-ratio: auto;
   object-fit: contain;
@@ -56,9 +64,9 @@ Bringing together more than 400 philanthropists, civic leaders, corporate partne
 This year’s luncheon honored an inspiring group of women whose leadership and dedication continue to create meaningful impact throughout the community. Guests gathered for an afternoon that seamlessly blended philanthropy, fashion, and storytelling, all while supporting Chapman Partnership’s ongoing mission of providing comprehensive programs and long-term solutions for families experiencing homelessness.
 
 <div class="gallery chapman-runway">
-  <img src="/images/curated/chapman-2026/runway-8935_0.webp" alt="A floral look on the Take a Walk in Her Shoes runway" width="1248" height="1888" loading="lazy" decoding="async">
-  <img src="/images/curated/chapman-2026/runway-8940_1.webp" alt="A model in coral on the luncheon runway" width="1248" height="1888" loading="lazy" decoding="async">
-  <img src="/images/curated/chapman-2026/runway-8943_2.webp" alt="A model in yellow on the luncheon runway" width="1248" height="1888" loading="lazy" decoding="async">
+  <span style="--zoom: 1.28; --anchor: 42% 62%"><img src="/images/curated/chapman-2026/runway-8935_0.webp" alt="A floral look on the Take a Walk in Her Shoes runway" width="1248" height="1888" loading="lazy" decoding="async"></span>
+  <span style="--zoom: 1.31; --anchor: 47% 82%"><img src="/images/curated/chapman-2026/runway-8940_1.webp" alt="A model in coral on the luncheon runway" width="1248" height="1888" loading="lazy" decoding="async"></span>
+  <span style="--zoom: 1.55; --anchor: 50% 72%"><img src="/images/curated/chapman-2026/runway-8943_2.webp" alt="A model in yellow on the luncheon runway" width="1248" height="1888" loading="lazy" decoding="async"></span>
 </div>
 
 Throughout the event, attendees were reminded that homelessness is not defined by circumstance alone, but by the urgent need for resources, stability, guidance, and human connection. Through its work, Chapman Partnership continues to provide education, healthcare support, job placement assistance, mental health services, and housing-focused programs designed to help individuals and families rebuild their lives with dignity and hope.
