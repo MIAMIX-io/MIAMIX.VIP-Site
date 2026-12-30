@@ -67,7 +67,7 @@ At its core, S.H.E. Gives Back is about connection, bringing together women who 
 It is an invitation to shop with intention, support a greater cause, and engage with a community of like-minded individuals who value impact as much as image.
 
 <div class="gallery she-portraits">
-  <img src="/images/curated/she-gives-back/guests.webp" alt="Two guests in blue and gray at the S.H.E. Gives Back backdrop" width="1080" height="1555" loading="lazy" decoding="async">
+  <img src="/images/curated/she-gives-back/fashion.webp" alt="Two women among the clothing displays" width="1080" height="1351" loading="lazy" decoding="async">
   <img src="/images/curated/she-gives-back/floral.webp" alt="Guest in a floral dress at the event backdrop" width="1080" height="1524" loading="lazy" decoding="async">
 </div>
 
@@ -78,8 +78,7 @@ A portion of the proceeds benefited St. Jude Children’s Research Hospital, an 
 What set S.H.E. Gives Back apart was its ability to blend sophistication with sincerity. It speaks to a modern woman who understands that true empowerment is not defined by labels or price tags, but by impact, connection, and heart. It is about aligning personal style with personal values and recognizing that the two can coexist beautifully.
 
 <div class="gallery she-portraits">
-  <img src="/images/curated/she-gives-back/fashion.webp" alt="Two women among the clothing displays" width="1080" height="1351" loading="lazy" decoding="async">
-  <img src="/images/curated/she-gives-back/message-board.webp" alt="A guest adds a handwritten note to the event message board" width="1080" height="1351" loading="lazy" decoding="async">
+  <img src="/images/curated/she-gives-back/guests.webp" alt="Two guests in blue and gray at the S.H.E. Gives Back backdrop" width="1080" height="1555" loading="lazy" decoding="async">
   <img src="/images/curated/she-gives-back/shopping.webp" alt="Four guests beside the racks of designer clothing" width="1080" height="1351" loading="lazy" decoding="async">
 </div>
 
