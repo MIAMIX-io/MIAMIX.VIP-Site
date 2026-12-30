@@ -3,6 +3,7 @@ title: "The Modern Mother’s Day Edit"
 page_title: "The Modern Mother’s Day Edit"
 description: "A modern Mother’s Day edit celebrating thoughtful gifting through beauty, wellness, and fragrance—where individuality, everyday comfort, and intention matter more than excess."
 date: 2026-05-06T00:00:00.000Z
+hero_photo: /images/curated/Mothers-Day-Jasmine-10.webp
 cover_image: /images/curated/Mothers-Day-Adriana-9.webp
 external_url: www.victoriassecret.com
 channel: [Curated Lifestyle]
@@ -13,6 +14,31 @@ _thumbnail: >-
 ---
 
 <style>
+/* Keep the title below the faces even when it wraps. */
+.post-page .post-hero {
+  height: auto;
+  min-height: 0;
+  padding-top: 46vw;
+  background: #000;
+}
+.post-page .post-hero::before { display: none; }
+.post-page .post-hero::after {
+  inset: 0 0 auto;
+  aspect-ratio: 4 / 3;
+  background-position: center;
+  animation: none;
+}
+.post-page .post-hero-overlay {
+  background: linear-gradient(transparent 32vw, rgba(0,0,0,.62) 49vw, #000 75vw);
+}
+.post-page .post-hero-content { padding-bottom: 36px; }
+@media (max-width: 850px) {
+  .post-page .post-hero { padding-top: calc(80px + 70vw); }
+  .post-page .post-hero::after { top: 80px; }
+  .post-page .post-hero-overlay {
+    background: linear-gradient(transparent calc(80px + 48vw), #000 calc(80px + 75vw));
+  }
+}
 .post-content .gallery.mothers-portraits {
   display: flex;
   justify-content: center;
