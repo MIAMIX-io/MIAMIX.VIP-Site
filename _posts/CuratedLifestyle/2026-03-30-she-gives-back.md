@@ -3,14 +3,14 @@ title: "S.H.E. Gives Back"
 page_title: "S.H.E. Gives Back"
 description: "Founded by Jenisbel Acevedo, S.H.E. Gives Back brought style and philanthropy together, creating a purpose-driven shopping experience presented by Acevedo and Friends."
 date: 2026-03-30
-cover_image: /images/curated/IMG_5786.jpg
+cover_image: /images/curated/IMG_5786.webp
 external_url: "https://www.miamix.io/romina-nabhen/she-gives-back"
 channel: CuratedLifestyle
 business_name: ""
 author: "Romina Nabhen"
 featured: false
 published: true
-_thumbnail: /images/curated/IMG_5786.jpg
+_thumbnail: /images/curated/IMG_5786.webp
 ---
 
 Where Style Meets Purpose
@@ -31,7 +31,7 @@ Throughout the day, attendees were encouraged not only to shop, but to engage. C
 
 As a featured special guest, the experience offered a unique and intimate glimpse into the intention behind S.H.E. Gives Back and the meaningful connections it fosters.
 
-{% include gallery.html folder="/images/curated" images="IMG_5786.jpg" cols=3 %}
+{% include gallery.html folder="/images/curated" images="IMG_5786.webp" cols=3 %}
 
 S.H.E. Gives Back also highlights the growing shift within the fashion industry toward conscious consumerism. Today’s consumers are increasingly seeking brands and experiences that reflect their values, and initiatives like this answer that call. They serve as a reminder that fashion can be a force for good when approached thoughtfully.
 

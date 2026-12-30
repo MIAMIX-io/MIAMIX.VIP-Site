@@ -32,6 +32,6 @@ There is also a more current side to gifting that feels equally relevant. Todayâ
 
 In the end, Motherâ€™s Day is not defined by the gift itself, but by the intention behind it. It is a moment to recognize her fully, her beauty, her strength, her individuality, and the quiet ways she shows up every day. When chosen with care, even the simplest gesture becomes something lasting, a reflection of how deeply she is seen and appreciated.
 
-{% include gallery.html folder="/images/curated" images="Mothers-Day-Adriana-9.webp|Mothers-Day-Jasmine-1.webp|Mothers-Day-Jasmine-10.webp|ceek_nellaspec_product_shot7_390_1.webp|112756207100_OM_F_0.jpeg" cols=3 %}
+{% include gallery.html folder="/images/curated" images="Mothers-Day-Adriana-9.webp|Mothers-Day-Jasmine-1.webp|Mothers-Day-Jasmine-10.webp|ceek_nellaspec_product_shot7_390_1.webp|112756207100_OM_F_0.webp" cols=3 %}
 
 

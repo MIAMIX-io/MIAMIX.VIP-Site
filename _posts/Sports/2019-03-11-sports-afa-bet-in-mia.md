@@ -37,6 +37,6 @@ Through concrete investments, high-impact collaborations, and a national identit
 In its dual role as world champion and ambassador of Argentine soccer, its presence in Miami is much more than symbolic: it is a firm commitment to the future of the sport globally.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/sports" images="afa-f1-683x1024.jpg" cols=2 %}
+{% include gallery.html folder="/images/sports" images="afa-f1-683x1024.webp" cols=2 %}
 
 PH: Nanker Benavides [@nanker.art](https://www.instagram.com/nanker.art/)

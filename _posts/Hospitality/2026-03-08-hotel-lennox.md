@@ -23,14 +23,14 @@ Strategically located in downtown Buenos Aires, the Lennox offers 57 carefully d
 One of the property’s highlights is its terrace, an ideal space to enjoy Buenos Aires’ pleasant weather, especially in spring. This privileged spot allows guests to relax outdoors while taking in panoramic city views, making it the perfect setting for memorable moments in a sophisticated and welcoming atmosphere.
 
 <!-- SINGLE IMAGE -->
-![IMG_0047.JPG](/images/hospitality/IMG_0047.JPG)
+![IMG_0047.JPG](/images/hospitality/IMG_0047.webp)
 
 Lennox Hotel Buenos Aires stands out not only for its lodging facilities but also for its capacity to host all kinds of events and meetings. With a wide variety of event spaces, the hotel provides the perfect setting for celebrations, business conferences, or any special occasion. Life is a celebration, and Lennox is committed to creating memorable experiences for every guest.
 
 The hotel’s commitment to excellence extends to every aspect of the guest experience. From arrival to departure, every detail is meticulously planned to exceed expectations. The highly trained staff provides personalized service that distinguishes the Lennox from other establishments, ensuring each stay is truly unique and special.
 
 <!-- SINGLE IMAGE -->
-![IMG_0048.JPG](/images/hospitality/IMG_0048.JPG)
+![IMG_0048.JPG](/images/hospitality/IMG_0048.webp)
 
 Thanks to its privileged location, guests can easily explore everything Buenos Aires has to offer. The hotel is situated in a central area that provides easy access to the city’s main attractions, restaurants, theaters, and shopping centers making it the ideal starting point to discover the rich culture and charm of the Argentine capital.
 

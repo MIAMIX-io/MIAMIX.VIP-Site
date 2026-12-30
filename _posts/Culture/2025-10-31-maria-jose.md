@@ -15,7 +15,7 @@ _thumbnail: /images/culture/mj-cover.jpg
 
 In an exclusive interview with Miamix.us, María José, known as "La Josa," opened her heart to us in an intimate conversation. With her trademark authenticity, the Mexican singer, dancer, and actress shared her story, from her beginnings as part of the iconic group Kabah to her present as an established solo artist and proud mother.
 
-{% include gallery.html folder="/images/culture" images="mj-01.jpg|mj-02.jpg|mj-03.jpg|mj-04.jpg|mj-05.jpg|mj-06.jpg" %}
+{% include gallery.html folder="/images/culture" images="mj-01.jpg|mj-02.webp|mj-03.webp|mj-04.jpg|mj-05.jpg|mj-06.jpg" %}
 
 <!-- VIDEO: YouTube or Vimeo link, or file="/assets/video/clip.mp4" -->
 {% include video.html url="https://www.youtube.com/embed/d_wBOQYsRoU?feature=oembed" caption="Maria José" %}

@@ -3,14 +3,14 @@ title: "Sabrina Olmedo"
 page_title: "Talent and International Success"
 description: "Argentine actress and comedian Sabrina Olmedo has built a multifaceted career that now puts her in the international spotlight. Daughter of legendary comedian Alberto Olmedo, she inherited his charisma and love for the stage, growing up around cameras, TV sets, and theater. After numerous roles in Argentina, she found widespread recognition in the United States, becoming known across Latin America through Spanish-language telenovelas for Telemundo, Univisión, and Televisa."
 date: 2025-10-31
-cover_image: /images/culture/PHOTO-2019-02-27-15-09-24.jpg
+cover_image: /images/culture/PHOTO-2019-02-27-15-09-24.webp
 external_url: "https://www.miamix.io/culture-arts/sabrina-olmedo"
 channel: [Culture]
 business_name: ""
 author: "Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/culture/PHOTO-2019-02-27-15-09-24.jpg
+_thumbnail: /images/culture/PHOTO-2019-02-27-15-09-24.webp
 ---
 
 Sabrina Olmedo, Argentine actress and comedian, has built a solid and multifaceted career that now places her in the international spotlight. The daughter of legendary comedian Alberto Olmedo, Sabrina not only inherited her father's charisma and grace, but also his love for art and the stage. From a young age, she grew up in an environment where cameras, television sets, and stages were part of everyday life, forever shaping her artistic destiny.
@@ -32,14 +32,14 @@ Sabrina hasn't forgotten her roots. She claims that her passion for acting, humo
 Beyond the glare of the spotlight, Sabrina strikes an admirable balance between her career and her personal life. A soccer fanatic and devoted mother, she never misses an opportunity to cheer on her son from the stands at every game. She also proves to be a faithful and close companion, the unconditional wife who is always there, without ever losing her characteristic humorous spark.
 
 <!-- SINGLE IMAGE -->
-![Sabrina Olmedo](/images/culture/PHOTO-2018-05-19-14-46-50.jpg)
+![Sabrina Olmedo](/images/culture/PHOTO-2018-05-19-14-46-50.webp)
 
 Professionally, Sabrina continues to pursue theater and comedy as her greatest passions. She produces and stars in shows that combine her unique style with a strong emotional connection with the audience.
 
 Each show showcases her dedication, talent, and that unique signature that distinguishes her on every stage she appears on, whether in Miami, New York, or Buenos Aires.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/culture" images="PHOTO-2019-02-27-15-09-24.jpg" cols=3 %}
+{% include gallery.html folder="/images/culture" images="PHOTO-2019-02-27-15-09-24.webp" cols=3 %}
 
 Sabrina Olmedo is a well-rounded artist who has forged her own path while honoring her roots. Her story is a celebration of talent, effort, and authenticity. From the United States, she continues to win hearts with her art and her charm, proving that when you work with passion, dreams not only come true, but are also enjoyed and shared.
 

@@ -3,19 +3,19 @@ title: "Paris, France"
 page_title: "Charm and Elegance"
 description: "Paris reinvents itself without losing its essence. Corner cafés, galleries and luxury boutiques live with a vibrant contemporary scene, and among all neighborhoods there is one I always return to: Montmartre, with cobblestone streets, Place du Tertre and the golden age of Picasso, Toulouse-Lautrec and the Moulin Rouge."
 date: 2025-10-31
-cover_image: /images/travel/paris-cover.jpg
+cover_image: /images/travel/paris-cover.webp
 external_url: "https://www.miamix.io/travel-leisure/paris-charm-and-elegance"
 channel: [Travel]
 business_name: "Paris"
 author: "Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/travel/paris-cover.jpg
+_thumbnail: /images/travel/paris-cover.webp
 ---
 
 Paris is much more than a city; it is a sensory experience lived with every step. From its iconic boulevards to its most secret corners, the French capital remains the dream destination of millions of travelers seeking to immerse themselves in its unparalleled atmosphere of elegance, history, and innovation. During our recent stay, we have walked its streets once again, discovering that each visit reveals a new facet of this eternal metropolis.
 
-{% include gallery.html folder="/images/travel" images="paris-01.jpg|paris-02.jpg|paris-03.jpg|paris-04.jpg|paris-05.jpg|paris-06.jpg|paris-07.jpg|paris-08.jpg" %}
+{% include gallery.html folder="/images/travel" images="paris-01.jpg|paris-02.jpg|paris-03.webp|paris-04.webp|paris-05.jpg|paris-06.webp|paris-07.webp|paris-08.jpg" %}
 
 <!-- VIDEO: YouTube or Vimeo link, or file="/assets/video/clip.mp4" -->
 {% include video.html url="https://www.youtube.com/embed/hrRYre289cA?feature=oembed" caption="Paris, Francia" %}

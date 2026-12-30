@@ -15,7 +15,7 @@ _thumbnail: /images/intermia/nu-01.jpg
 
 The night of April 4 marked a historic milestone in American soccer with the grand opening of the new stadium of Inter Miami CF. More than just a sporting venue, the stadium represents a bold and strategic statement about the continued growth of the game in the United States, positioning Miami as a global hub where football, entertainment, and culture converge. From early in the afternoon, thousands of fans gathered around the stadium, building an atmosphere charged with anticipation, pride, and a sense of belonging to a transformative moment in the sport’s history.
 
-{% include gallery.html folder="/images/intermia" images="nu-01.jpg|nu-02.jpg|nu-03.jpg|nu-04.jpg|nu-05.jpg|nu-06.jpg|nu-07.jpg|nu-08.jpg|nu-09.jpg" %}
+{% include gallery.html folder="/images/intermia" images="nu-01.jpg|nu-02.webp|nu-03.webp|nu-04.webp|nu-05.webp|nu-06.webp|nu-07.webp|nu-08.webp|nu-09.webp" %}
 
 At the center of this historic occasion was Lionel Messi, the undisputed icon of the club and the player who has elevated the international profile of soccer in the region to unprecedented levels. His presence alone has turned Inter Miami into a global phenomenon, attracting worldwide attention and redefining expectations for the league. Throughout the match, every movement, pass, and attempt from Messi generated a wave of excitement in the stands, reinforcing his enduring influence and unique connection with fans.
 

@@ -3,18 +3,18 @@ title: "Fiorito Miami"
 page_title: "Fiorito Miami"
 description: "If you are craving authentic Argentine asado without the fuss, Fiorito is your spot. Think fire grilled meats cooked over open flame, golden flaky empanadas, generous portions made for sharing, and a laid back room that feels like a friend's place, only with a much better cook."
 date: 2026-03-08
-cover_image: /images/hospitality/Fiorito+Miami_cover.jpeg
+cover_image: /images/hospitality/Fiorito-Miami_cover.webp
 external_url: "https://www.miamix.io/hospitality-mix/fiorito-miami"
 channel: [Hospitality]
 business_name: "Fiorito Miami"
 author: "Robert Eldridge"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/hospitality/Fiorito+Miami_cover.jpeg
+_thumbnail: /images/hospitality/Fiorito-Miami_cover.webp
 ---
 
 <!-- SINGLE IMAGE -->
-![Fiorito Miami](/images/hospitality/Fiorito+Miami_cover.jpeg)
+![Fiorito Miami](/images/hospitality/Fiorito-Miami_cover.webp)
 
 If you're craving authentic Argentine cuisine with a side of Miami vibes, Fiorito is calling your name. This gem brings together the best of fire grilled meats, handmade empanadas, and a warm, laid back atmosphere that makes you feel right at home. Whether you're a local or just passing through, Fiorito is the kind of spot that turns a regular meal into a memorable experience.
 

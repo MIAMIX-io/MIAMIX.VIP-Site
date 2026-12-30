@@ -3,14 +3,14 @@ title: "Supreme Twins Foundation"
 page_title: "An Event For Inclusion"
 description: "Miami welcomed notables supporting the Supreme Twins Foundation and its mission to help children and adolescents with special needs and their families build a more inclusive future. The foundation provides essential therapeutic services, access to education and career opportunities, and emotional support and resources for parents."
 date: 2025-10-31
-cover_image: /images/culture/DBatista+Photography+SUPREME+MIAMI+TWINS+FUNDATION+EPIC+EVENTS-88.jpg
+cover_image: /images/culture/DBatista-Photography-SUPREME-MIAMI-TWINS-FUNDATION-EPIC-EVENTS-88.webp
 external_url: "https://www.miamix.io/culture-arts/supreme-twins-foundation-an-event-for-inclusion"
 channel: [Culture]
 business_name: "Supreme Twins Foundation"
 author: "Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/culture/DBatista+Photography+SUPREME+MIAMI+TWINS+FUNDATION+EPIC+EVENTS-88.jpg
+_thumbnail: /images/culture/DBatista-Photography-SUPREME-MIAMI-TWINS-FUNDATION-EPIC-EVENTS-88.webp
 ---
 
 Miami dressed up to welcome a host of notables who came together to support an extraordinary cause: the Supreme Twins Foundation.
@@ -18,12 +18,12 @@ Miami dressed up to welcome a host of notables who came together to support an e
 This event focused on the foundation's main objective: to provide comprehensive support to children and adolescents with special needs and their families, helping to create a more inclusive future full of opportunities for the most vulnerable.
 
 <!-- SINGLE IMAGE -->
-![Supreme Twins Foundation event](/images/culture/DBatista+Photography+SUPREME+MIAMI+TWINS+FUNDATION+EPIC+EVENTS-88.jpg)
+![Supreme Twins Foundation event](/images/culture/DBatista-Photography-SUPREME-MIAMI-TWINS-FUNDATION-EPIC-EVENTS-88.webp)
 
 The Supreme Twins Foundation works tirelessly to provide these families with essential resources in three key areas. First, they offer access to essential therapeutic services, improving the quality of life for these children and adolescents. Second, they focus on ensuring these young people have access to education and career opportunities that will allow them to fully integrate into society. Finally, they provide emotional support and resources to parents, helping them guide their children through this important process of growth and development.
 
 <!-- SINGLE IMAGE -->
-![Ambiance](/images/culture/Ambiance.jpg)
+![Ambiance](/images/culture/Ambiance.webp)
 
 The event, held in an elegant and supportive atmosphere, was attended by prominent figures from the worlds of entertainment and television, who showed their unwavering support for this worthy cause.
 

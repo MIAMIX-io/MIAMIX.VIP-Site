@@ -3,14 +3,14 @@ title: "Messi In Miami"
 page_title: "He Did it Again"
 description: "HE DID IT AGAIN. Lionel Messi scored twice to lead Inter Miami to a 2–1 victory over Nashville SC at Chase Stadium. His standout performance included a brilliant low free-kick goal, extending his scoring streak and adding another memorable night in Fort Lauderdale."
 date: 2025-10-09
-cover_image: /images/intermia/IMG_6985.jpg
+cover_image: /images/intermia/IMG_6985.webp
 external_url: "https://www.miamix.io/inter-miami-cf/blog-post-title-three-dwttt-g3ak7"
 channel: [Inter Miami, Sports]
 business_name: "Inter Miami CF"
 author: "Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/intermia/IMG_6985.jpg
+_thumbnail: /images/intermia/IMG_6985.webp
 ---
 
 With a brace at home against Nashville SC, the Argentine star led Inter Miami to another MLS victory, this time 2-1, and extended his scoring streak, which is already entering the record books. Saturday night at Chase Stadium witnessed, once again, the inevitable: Messi, when he wants to, can decide games.
@@ -23,7 +23,7 @@ The opening goal came early, in the 17th minute, with a brilliant free kick. Whi
 Nashville, who were riding a 15-match unbeaten streak, responded early in the second half. Andy Najar sent in a perfect cross from the right, and Hany Mukhtar burst through the center backs to equalize with a header. The silence in the stadium was momentary, as the script still had Messi's final act in store.
 
 <!-- SINGLE IMAGE -->
-![Messi](/images/intermia/IMG_6985.jpg)
+![Messi](/images/intermia/IMG_6985.webp)
 
 With that goal, Messi reached a record five consecutive matches scoring at least two goals in MLS. He also tied Josef Martínez and Sam Surridge for the league's all-time scoring record. At 38, he proves he's still the tournament's most influential player. And in Miami, every game he plays is a spectacle.
 

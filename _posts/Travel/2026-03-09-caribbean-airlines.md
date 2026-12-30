@@ -3,18 +3,18 @@ title: "Caribbean Airlines"
 page_title: "Caribbean Airlines"
 description: "Caribbean Airlines has established itself as a vital link between the Caribbean region and the United States. With its hub at Piarco, it serves both the large Caribbean diaspora in America and tourists seeking tropical getaways, with complimentary meals, generous baggage and Caribbean music on board."
 date: 2026-03-09
-cover_image: /images/travel/IMG_6314_0.png
+cover_image: /images/travel/IMG_6314_0.webp
 external_url: "https://www.miamix.io/travel-leisure/caribbean-airlines"
 channel: [Travel]
 business_name: "Caribbean Airlines"
 author: "Robert Eldridge"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/travel/IMG_6314_0.png
+_thumbnail: /images/travel/IMG_6314_0.webp
 ---
 
 <!-- SINGLE IMAGE -->
-![Caribbean Airlines cover](/images/travel/IMG_6314_0.png)
+![Caribbean Airlines cover](/images/travel/IMG_6314_0.webp)
 
 Caribbean Airlines, the national airline of Trinidad and Tobago, has established itself as a vital link between the Caribbean region and the United States. Founded in 2007, the airline has grown to become one of the leading carriers in the Caribbean, offering passengers reliable service and convenient connections to major U.S. cities. With its hub at Piarco International Airport in Port of Spain, Caribbean Airlines operates a modern fleet that includes Boeing 737 aircraft, ensuring comfort and safety for all travelers crossing the Caribbean Sea to reach American destinations.
 

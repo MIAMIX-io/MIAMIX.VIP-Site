@@ -3,14 +3,14 @@ title: "Cantina La Veinte"
 page_title: "Cantina La Veinte"
 description: "In the heart of Brickell, where skyscrapers meet luxury, Cantina La Veinte is a culinary refuge that captures Mexico with elegance. Expect citrus bright ceviches, tacos elevated to fine dining, tender grilled octopus on black bean puree with morita chile, and cocktails built on premium mezcal and tequila."
 date: 2026-03-09
-cover_image: /images/hospitality/Cantina+La+Veinte_post02.jpeg
+cover_image: /images/hospitality/Cantina-La-Veinte_post02.webp
 external_url: "https://www.miamix.io/hospitality-mix/cantina-la-veinte"
 channel: [Hospitality]
 business_name: "Cantina La Veinte"
 author: "Robert Eldridge"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/hospitality/Cantina+La+Veinte_post02.jpeg
+_thumbnail: /images/hospitality/Cantina-La-Veinte_post02.webp
 ---
 
 In the heart of Brickell, where skyscrapers rise like guardians of modernity and luxury permeates every corner, there exists a culinary refuge that has managed to capture the essence of Mexico with incomparable elegance. Cantina La Veinte is not simply a restaurant, it is a sensory experience that transports its diners through the most authentic and sophisticated flavors of Mexican gastronomy, all while rubbing shoulders with some of the most recognized personalities in international entertainment.
@@ -23,7 +23,7 @@ From the moment you cross its doors, the atmosphere envelops you with a warmth t
 The menu at Cantina La Veinte is a testament to the profound respect for Mexican culinary traditions, elevated through modern techniques and presentations worthy of the world's finest tables. Each dish tells a story, from fresh ceviches that explode on the palate with citrus and spicy notes, to gourmet tacos prepared with the highest quality ingredients that transform a street classic into a gastronomic masterpiece. The chefs, true artists in the kitchen, have achieved that perfect balance between authenticity and innovation that distinguishes great restaurants.
 
 <!-- SINGLE IMAGE -->
-![Cantina La Veinte](/images/hospitality/Cantina+La+Veinte_post02.jpeg)
+![Cantina La Veinte](/images/hospitality/Cantina-La-Veinte_post02.webp)
 
 It is no coincidence that international celebrities have made this place one of their favorite destinations when visiting Miami. Actors, musicians, athletes, and globally recognized business leaders have been spotted enjoying the privacy and discreet luxury that Cantina La Veinte offers. The staff's discretion and the exclusive atmosphere allow these public figures to relax and enjoy an evening without the constant pressures of fame, knowing they are in a space that values both excellence and intimacy.
 
@@ -35,7 +35,7 @@ Among the most emblematic dishes is the grilled octopus, tender and perfectly se
 The experience at Cantina La Veinte would not be complete without exploring its exceptional beverage menu. The restaurant's mixologists have created a selection of artisanal cocktails that pay homage to the finest Mexican spirits, with premium mezcals and tequilas combined with fresh ingredients and innovative techniques. Each drink is a celebration in itself, designed to perfectly complement the intense and complex flavors of the food, creating harmonies that elevate the entire gastronomic experience.
 
 <!-- SINGLE IMAGE -->
-![Cantina La Veinte](/images/hospitality/cantina-ambiente-15-1536x1024-1-1024x683.jpg)
+![Cantina La Veinte](/images/hospitality/cantina-ambiente-15-1536x1024-1-1024x683.webp)
 
 Service at this establishment is another of its fundamental pillars. The team has been trained not only in the technical aspects of luxury hospitality, but also in the art of anticipating the needs of each diner. From personalized recommendations based on individual preferences to attention to the smallest details, each staff member contributes to creating that feeling of being treated like a special guest in an old friend's home, but with all the sophistication of a world class restaurant.
 

@@ -3,14 +3,14 @@ title: "Argentina In Miami"
 page_title: "Sport & Style"
 description: "Miami welcomed Argentina as if a movie star were arriving on the red carpet. Two friendlies against Venezuela and Puerto Rico became more than preparation matches. They were confirmation that this world champion team understands image is as important as results, from the redesigned Adidas home jersey with metallic details and golden touches for the third star to the oversize jackets and limited sneakers on arrival."
 date: 2025-10-19
-cover_image: /images/sports/ar-01.jpg
+cover_image: /images/sports/ar-01.webp
 external_url: "https://www.miamix.io/sports-miamix-member/seleccion-arg-miami"
 channel: [Sports]
 business_name: "Argentina National Team"
 author: "Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/sports/ar-01.jpg
+_thumbnail: /images/sports/ar-01.webp
 ---
 
 Miami welcomed the Argentina National Team as if a movie star were arriving on the red carpet. Two friendlies against Venezuela and Puerto Rico became more than just preparation matches: they were confirmation that this world champion team understands that their image is as important as their results. With each arrival at the stadium, at each press conference, the players displayed a sophisticated visual code that speaks of both present and future.
@@ -21,7 +21,7 @@ The first match, played on October 10 at Hard Rock Stadium, pitted Argentina aga
 
 Four days later, at Chase Stadium in Fort Lauderdale, Argentina crushed Puerto Rico 6-0 with Messi back and in his best playmaker form. Two assists from the captain sealed a perfect afternoon, but what happened off the pitch was equally striking. The players arrived at the stadium with carefully assembled looks: oversize jackets, limited edition sneakers, minimalist sunglasses. They didn't look like footballers going to a match, but influencers attending an exclusive event.
 
-{% include gallery.html folder="/images/sports" images="ar-01.jpg|ar-02.jpg|ar-03.jpg|ar-04.jpg|ar-05.jpg|ar-06.jpg|ar-07.jpg|ar-08.jpg|ar-09.jpg|ar-10.jpg" %}
+{% include gallery.html folder="/images/sports" images="ar-01.webp|ar-02.webp|ar-03.webp|ar-04.webp|ar-05.webp|ar-06.jpg|ar-07.webp|ar-08.jpg|ar-09.webp|ar-10.webp" %}
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
 

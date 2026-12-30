@@ -3,23 +3,23 @@ title: "Culebra, Puerto Rico"
 page_title: "A Caribbean Treasure"
 description: "Just a 30 minute flight from San Juan, the island of Culebra unfolds like a small Caribbean paradise. Getting here is an experience in itself: hop on a light aircraft with Air Flamenco, enjoy aerial views of turquoise waters and white sand beaches, and in under half an hour go from urban bustle to total island relaxation."
 date: 2025-11-05
-cover_image: /images/travel/Puerto_Rico_20190301_1840.jpg
+cover_image: /images/travel/Puerto_Rico_20190301_1840.webp
 external_url: "https://www.miamix.io/travel-leisure/culebra-puerto-rico"
 channel: [Travel]
 business_name: "Culebra, Puerto Rico"
 author: "Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/travel/Puerto_Rico_20190301_1840.jpg
+_thumbnail: /images/travel/Puerto_Rico_20190301_1840.webp
 ---
 
 <!-- SINGLE IMAGE -->
-![Culebra, Puerto Rico](/images/travel/Puerto_Rico_20190301_1840.jpg)
+![Culebra, Puerto Rico](/images/travel/Puerto_Rico_20190301_1840.webp)
 
 Just a 30 minutes flight from San Juan, the island of Culebra unfolds like a small Caribbean paradise. Getting here is an experience in itself: hop on a light aircraft with [Air Flamenco](https://www.airflamenco.net/) ([@airflamencopr](https://www.instagram.com/airflamencopr)), which runs daily flights from Isla Grande Airport. You’ll enjoy jaw‑dropping aerial views of turquoise waters and white‑sand beaches before landing in this natural refuge. In under half an hour, you go from urban bustle to total island relaxation.
 
 <!-- SINGLE IMAGE -->
-![Flamenco Airplane](/images/travel/Puerto_Rico_20190301_1840.jpg)
+![Flamenco Airplane](/images/travel/Puerto_Rico_20190301_1840.webp)
 
 Flamenco Airplane
 
@@ -34,7 +34,7 @@ For those who want more privacy and space, [Culebra Island Villas](https://www.c
 Life in Culebra is best enjoyed in daylight, but staying a few nights lets you catch violet sunsets over the sea, soak in absolute quiet, and savor the island vibe without rushing. Every moment becomes memorable: ocean‑view breakfasts, kayaking across glassy bays, and starry nights that feel infinite.
 
 <!-- SINGLE IMAGE -->
-![Culebra, Puerto Rico](/images/travel/Puerto_Rico_20190301_1840.jpg)
+![Culebra, Puerto Rico](/images/travel/Puerto_Rico_20190301_1840.webp)
 
 Locals welcome you with a smile and invite you to discover secret corners: small restaurants serving fresh‑caught seafood, hidden cafés with the best Puerto Rican coffee, and trails leading to secluded coves where you might be the only visitor. Genuine, warm hospitality is core to the experience.
 
@@ -43,4 +43,4 @@ Culebra combines adventure, relaxation, and raw nature, perfect for disconnectin
 If you want a place you don’t just visit but truly feel, Culebra is it. From the adrenaline of a small‑plane flight to the peace of Flamenco Beach, from the understated luxury of Club Seabourne to the authenticity of Mamacita’s, this island promises an unforgettable journey for anyone dreaming of a slice of paradise.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/travel" images="Puerto_Rico_20190301_1840.jpg" cols=3 %}
+{% include gallery.html folder="/images/travel" images="Puerto_Rico_20190301_1840.webp" cols=3 %}

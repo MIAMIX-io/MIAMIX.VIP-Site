@@ -15,7 +15,7 @@ _thumbnail: /images/intermia/dc-02.jpg
 
 Under the bright lights of Chase Stadium, Inter Miami once again delivered what fans have come to expect: football as spectacle. The stands pulsed with music, color, and the unmistakable Miami energy that turns every match into a cultural event. On this night, the city’s biggest star, Lionel Messi, shone with effortless brilliance, guiding his team to a thrilling 3-2 victory over D.C. United.
 
-{% include gallery.html folder="/images/intermia" images="dc-01.jpg|dc-02.jpg|dc-03.jpg|dc-04.jpg|dc-05.jpg|dc-06.jpg" %}
+{% include gallery.html folder="/images/intermia" images="dc-01.webp|dc-02.jpg|dc-03.webp|dc-04.webp|dc-05.webp|dc-06.webp" %}
 
 From the first whistle, it was clear that this wasn’t just a game, it was a show. Celebrities filled the IO boxes, fans waved pink flags, and the rhythm of the drums echoed through the stands. Miami has turned soccer into performance art, and Inter Miami into the hottest ticket in town.
 

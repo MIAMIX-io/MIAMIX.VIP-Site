@@ -3,18 +3,18 @@ title: "Catena Zapata"
 page_title: "A Journey of Argentine Wines"
 description: "We were invited to live a unique experience with Catena Zapata. We tasted the best wines, learned how they are produced, and enjoyed exceptional gastronomy, from Tikal Júbilo and Campo del Cielo to Cosmovisión orange wine, paired with clay oven empanadas and Mendoza tomato."
 date: 2025-11-04
-cover_image: /images/travel/IMG_5457.JPG
+cover_image: /images/travel/IMG_5457.webp
 external_url: "https://www.miamix.io/travel-leisure/catena-zapata"
 channel: [Travel]
 business_name: "Catena Zapata"
 author: "Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/travel/IMG_5457.JPG
+_thumbnail: /images/travel/IMG_5457.webp
 ---
 
 <!-- SINGLE IMAGE -->
-![Catena Zapata](/images/travel/IMG_5457.JPG)
+![Catena Zapata](/images/travel/IMG_5457.webp)
 
 We were invited to live a unique experience with one of the most recognized Argentine wine brands in the world: CATENA Zapata. Not only did we taste the best wines, but we also learned a lot about how they are produced and enjoyed an exceptional gastronomy. The history of this winery began in 1902, when Nicola Catena, an Italian immigrant, arrived in Argentina and planted his first vineyards in Mendoza. Throughout four generations, the Catena family has dedicated its life to viticulture, turning the winery into a world reference for high quality wines that today combines tradition, innovation and an unparalleled gastronomic proposal.
 
@@ -25,7 +25,7 @@ Both in Tikal and in other CATENA Zapata properties, a unique and surprise menu 
 According to Martín, what cannot be missing on the table when enjoying these wines is good produce. The Mendoza tomato, considered one of the best in the world, is a star ingredient. A simple tomato dish with olive oil and a touch of balsamic vinegar can be enough to accompany a great wine. The empanadas baked in the clay oven are another essential classic that is never missing in the experience. Martín's philosophy is clear: to pair one good product with another so that they mutually enhance each other, taking advantage of the great variety of vegetables and fruits grown in Mendoza along with the winery's exceptional wines.
 
 <!-- GALLERY: images are separated by | and cols can be 2, 3 or 4 -->
-{% include gallery.html folder="/images/travel" images="IMG_5457.JPG" cols=3 %}
+{% include gallery.html folder="/images/travel" images="IMG_5457.webp" cols=3 %}
 
 When asked about his favorite wines, he shared his top three: Tikal Júbilo, a Malbec Cabernet Sauvignon that he likes very much; Johana's Campo del Cielo, which he considers very rich; and Cosmovisión, an orange wine. However, he admitted that it is difficult to choose just three, as both Ernesto and Johana have many labels, which ensures that there is always something new to discover and you never get bored. This diversity of options is part of the legacy that Nicolás Catena Zapata, the third generation of the family, began to build in the 1980s.
 

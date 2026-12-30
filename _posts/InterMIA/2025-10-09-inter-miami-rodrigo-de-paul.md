@@ -3,19 +3,19 @@ title: "Rodrigo De Paul"
 page_title: "Puts on the Pink"
 description: "Rodrigo De Paul officially joined Inter Miami CF in a high-profile move from Atlético Madrid, bringing the Argentine midfielder to the pink side alongside Lionel Messi. Introduced before a packed crowd, De Paul signed a contract through 2028, marking a new chapter in his career and the club’s ambitions."
 date: 2025-10-09
-cover_image: /images/intermia/rdp-03.jpg
+cover_image: /images/intermia/rdp-03.webp
 external_url: "https://www.miamix.io/inter-miami-cf/rodrigo-de-paul-puts-on-the-pink"
 channel: [Inter Miami, Sports]
 business_name: "Inter Miami CF"
 author: "Silvina Fuentes & Cristhian Gassmann"
 featured: false
 # published: false   # uncomment while drafting to keep it off the site
-_thumbnail: /images/intermia/rdp-03.jpg
+_thumbnail: /images/intermia/rdp-03.webp
 ---
 
 The summer heat in Florida was even stronger, but it wasn't because of the weather: it was because of Rodrigo De Paul's official arrival at Inter Miami CF. In front of a stadium packed with fans and cameras, the "Little Engine" of the Argentine National Team was introduced as the new star of the pink team, accompanied by his family and the always radiant Tini Stoessel, who didn't stop smiling throughout the event.
 
-{% include gallery.html folder="/images/intermia" images="rdp-01.jpg|rdp-02.jpg|rdp-03.jpg|rdp-04.jpg|rdp-05.jpg|rdp-06.jpg|rdp-07.jpg|rdp-08.jpg|rdp-09.jpg|rdp-10.jpg" %}
+{% include gallery.html folder="/images/intermia" images="rdp-01.jpg|rdp-02.webp|rdp-03.webp|rdp-04.webp|rdp-05.jpg|rdp-06.webp|rdp-07.jpg|rdp-08.webp|rdp-09.webp|rdp-10.jpg" %}
 
 The deal that brought the midfielder from Atlético Madrid was worth around $35 million, making it one of the most expensive signings in MLS history. A contract until 2028 with an option for a further year, which includes variables based on performance and team titles, marked the beginning of a new phase in the Argentine's career.
 
