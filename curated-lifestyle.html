@@ -24,6 +24,14 @@ layout: null
   <link rel="stylesheet" href="/assets/css/creator.css?v=3">
   <link rel="stylesheet" href="/assets/css/creator-cards.css?v=3">
   <link rel="stylesheet" href="/assets/css/romina-podcast.css?v=3">
+  <style>
+    /* Ensures 23 preview dots wrap neatly on narrow mobile viewports */
+    .romina-page-dots {
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+  </style>
 </head>
 <body class="curated-page">
 
@@ -51,9 +59,9 @@ layout: null
     <!-- Gallery: trio, 3 images side by side even on mobile -->
     <section class="band band--stone romina-strip">
       <div class="wrap gallery-grid">
-        <img src="/images/romina-img1.webp" alt="Romina gallery image 1" loading="lazy">
-        <img src="/images/romina-img2.webp" alt="Romina gallery image 2" loading="lazy">
-        <img src="/images/rominapic.jpg" alt="Romina gallery image 3" loading="lazy">
+        <img src="/images/romina-img1.webp" alt="Romina Nabhen editorial gallery portrait 1" loading="lazy">
+        <img src="/images/romina-img2.webp" alt="Romina Nabhen editorial gallery portrait 2" loading="lazy">
+        <img src="/images/rominapic.jpg" alt="Romina Nabhen editorial gallery portrait 3" loading="lazy">
       </div>
     </section>
 
@@ -188,7 +196,7 @@ layout: null
                 Look Inside
               </button>
               <a
-                href="https://www.amazon.com/"
+                href="https://www.amazon.com/dp/B0HR676NC4"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="romina-cta romina-cta--solid"
@@ -245,7 +253,7 @@ layout: null
         <div class="romina-book-modal__actions">
           <a
             id="romina-modal-buy"
-            href="https://www.amazon.com/"
+            href="https://www.amazon.com/dp/B0HR676NC4"
             target="_blank"
             rel="noopener noreferrer"
             class="romina-cta romina-cta--solid"
@@ -265,7 +273,7 @@ layout: null
       </div>
 
       <footer class="romina-book-modal__foot">
-        <span id="romina-page-count" class="romina-page-count">Page 1 of 4</span>
+        <span id="romina-page-count" class="romina-page-count">Page 1 of 23</span>
         <div id="romina-page-dots" class="romina-page-dots"></div>
       </footer>
     </div>
@@ -273,48 +281,34 @@ layout: null
 
   <script>
     (function () {
-      /*
-       * Swap or add `{ image: "/images/books/freedom-page-1.jpg", alt: "Preview page 1" }`
-       * inside `pages` anytime you want actual scanned spreads or Romina's sketch pages.
-       */
       var BOOKS = {
         freedom: {
           title: "FREEDOM — Romina Nabhen",
-          buyUrl: "https://www.amazon.com/",
+          buyUrl: "https://www.amazon.com/dp/B0HR676NC4",
           pages: [
-            {
-              kicker: "FREEDOM · Romina Nabhen",
-              heading: "Living on Your Own Terms",
-              body:
-                "<p><em>&ldquo;Freedom, to me, is being able to do what I want, when I want, with whom I want.&rdquo;</em></p>" +
-                "<p>It sounds simple. Building it has taken years.</p>",
-              folio: "I"
-            },
-            {
-              kicker: "About the Book",
-              heading: "Beginning Your Next Chapter",
-              body:
-                "<p>A practical guide for women navigating change—exploring wellness, financial independence, emotional strength, and what it means to live on your own terms.</p>" +
-                "<p>Through personal stories and reflections on work, money, relationships, and style, Romina invites you to decide what you want next and take a first step before you have every answer.</p>",
-              folio: "01"
-            },
-            {
-              kicker: "Inside FREEDOM",
-              heading: "Four Foundations",
-              body:
-                "<p><strong>Wellness</strong> — Build habits that support your energy and well-being.</p>" +
-                "<p><strong>Emotional Strength</strong> — Set boundaries and recognize what supports you through change.</p>" +
-                "<p><strong>Financial Independence</strong> — Consider how money shapes the choices available to you.</p>" +
-                "<p><strong>A Strong Mind</strong> — Make intentional decisions when the next step feels uncertain.</p>",
-              folio: "02"
-            },
-            {
-              kicker: "Style & Reinvention",
-              heading: "Curating What Still Feels Like You",
-              body:
-                "<p>Drawing on nearly thirty years across fashion, beauty, and editorial storytelling, Romina brings reinvention into daily life—paired with original illustrations created and produced by RCN Curated Luxury.</p>",
-              folio: "03"
-            }
+            { image: "/images/books/freedom-01-half-title.jpg", alt: "FREEDOM half-title page" },
+            { image: "/images/books/freedom-02-title-page.jpg", alt: "FREEDOM title page by Romina Nabhen" },
+            { image: "/images/books/freedom-03-copyright.jpg", alt: "FREEDOM copyright page" },
+            { image: "/images/books/freedom-04-illustration.jpg", alt: "FREEDOM frontmatter fashion sketch illustration" },
+            { image: "/images/books/freedom-05-dedication-p5.jpg", alt: "FREEDOM Dedication, page 5" },
+            { image: "/images/books/freedom-06-contents-p6.jpg", alt: "FREEDOM Table of Contents, page 6" },
+            { image: "/images/books/freedom-07-introduction-p7.jpg", alt: "FREEDOM Introduction, page 7" },
+            { image: "/images/books/freedom-08-introduction-p8.jpg", alt: "FREEDOM Introduction signed by Romina Nabhen, page 8" },
+            { image: "/images/books/freedom-09-chapter1-p9.jpg", alt: "FREEDOM Chapter 1: Reinvention, page 9" },
+            { image: "/images/books/freedom-10-chapter1-p10.jpg", alt: "FREEDOM Chapter 1: Accept the Help, page 10" },
+            { image: "/images/books/freedom-11-chapter1-p11.jpg", alt: "FREEDOM Chapter 1: Give Your Day Some Structure, page 11" },
+            { image: "/images/books/freedom-12-chapter1-p12.jpg", alt: "FREEDOM Chapter 1: When Emotions Make Everything Feel Bigger, page 12" },
+            { image: "/images/books/freedom-13-chapter1-p13.jpg", alt: "FREEDOM Chapter 1: Find Your Way Back to Purpose, page 13" },
+            { image: "/images/books/freedom-14-chapter1-p14.jpg", alt: "FREEDOM Chapter 1: Make Room for a Good Evening, page 14" },
+            { image: "/images/books/freedom-15-chapter1-p15.jpg", alt: "FREEDOM Chapter 1: Reinvention Can Begin Before a Crisis, page 15" },
+            { image: "/images/books/freedom-16-chapter1-p16.jpg", alt: "FREEDOM Chapter 1: Your Turn, page 16" },
+            { image: "/images/books/freedom-17-chapter2-p17.jpg", alt: "FREEDOM Chapter 2: A Beautiful Becoming, page 17" },
+            { image: "/images/books/freedom-18-chapter2-p18.jpg", alt: "FREEDOM Chapter 2 excerpt, page 18" },
+            { image: "/images/books/freedom-19-chapter2-p19.jpg", alt: "FREEDOM Chapter 2: Beauty on Your Own Terms, page 19" },
+            { image: "/images/books/freedom-20-chapter2-p20.jpg", alt: "FREEDOM Chapter 2: Give Yourself Room to Change, page 20" },
+            { image: "/images/books/freedom-21-acknowledgments-p77.jpg", alt: "FREEDOM Acknowledgments, page 77" },
+            { image: "/images/books/freedom-22-about-author-p78.jpg", alt: "FREEDOM About the Author, page 78" },
+            { image: "/images/books/freedom-23-continue-conversation-p79.jpg", alt: "FREEDOM Let's Continue the Conversation, page 79" }
           ]
         }
       };
