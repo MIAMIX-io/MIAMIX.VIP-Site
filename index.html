@@ -16,9 +16,9 @@ layout: null
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
-    <link rel="preload" as="image" href="{{ home.hero.image }}">
+    <link rel="preload" fetchpriority="high" as="image" href="{{ home.hero.image }}">
     <link rel="stylesheet" href="/assets/css/site.css">
-    <link rel="stylesheet" href="/assets/css/home.css?v=2">
+    <link rel="stylesheet" href="/assets/css/home.css?v=3">
     <link rel="stylesheet" href="/assets/css/home-grade.css?v=4">
     <link rel="stylesheet" href="/assets/css/partners.css">
 </head>
@@ -128,9 +128,8 @@ layout: null
 
                <!-- SERVICES -->
             <section class="services-wrapper" id="services">
-                <video class="services-video-bg" autoplay loop muted playsinline preload="metadata" aria-hidden="true">
-                    <source src="/video/MIAMIX_logoEdits-4.mp4" type="video/mp4">
-                </video>
+                <video class="services-video-bg" loop muted playsinline preload="none" aria-hidden="true"
+                       data-src="/video/MIAMIX_logoEdits-4.mp4"></video>
                 <div class="services-overlay"></div>
             
                 <div class="services-inner">
@@ -158,9 +157,8 @@ layout: null
 
     {% include footer.html %}
 
+    <script src="/assets/js/services-video.js" defer></script>
     <script src="/assets/js/nav.js" defer></script>
-    <script src="/assets/js/rows.js" defer></script>
-    <script src="/assets/js/pico.js" defer></script>
-    <script src="/assets/js/faces.js?v=3" defer></script>
+    <script src="/assets/js/rows.js?v=2" defer></script>
 </body>
 </html>

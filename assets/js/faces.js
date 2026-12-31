@@ -1,18 +1,23 @@
-/* Shift cropped story photos so detected faces stay inside the frame.
-   Chrome uses the built-in face detector. Every other browser uses pico. */
+// Static homepage crops are rendered by Liquid. Only inspect uncropped sources near the viewport.
 (function () {
-  var classify = null;
-  var cascadeReady = null;
+  if (window.miamixPlaceFaces) return;
+  var known = new Map();
+  var seen = new WeakSet();
+  var jobs = new Map();
+  var pending = new Map();
+  var worker, detector, nextId = 0;
+  var key = 'miamix:focus:v4';
+  try {
+    known = new Map(JSON.parse(localStorage.getItem(key) || '[]'));
+  } catch (_) {}
 
-  function loadCascade() {
-    if (cascadeReady) return cascadeReady;
-    cascadeReady = fetch('/assets/js/facefinder')
-      .then(function (res) { return res.arrayBuffer(); })
-      .then(function (buf) {
-        if (window.pico) classify = pico.unpack_cascade(new Int8Array(buf));
-      })
-      .catch(function () { classify = null; });
-    return cascadeReady;
+  function remember(src, position) {
+    known.set(src, position);
+    while (known.size > 200) known.delete(known.keys().next().value);
+    clearTimeout(remember.timer);
+    remember.timer = setTimeout(function () {
+      try { localStorage.setItem(key, JSON.stringify(Array.from(known))); } catch (_) {}
+    }, 500);
   }
 
   function positionFromBoxes(boxes, nw, nh) {
@@ -35,66 +40,97 @@
     return cx.toFixed(1) + '% ' + cy.toFixed(1) + '%';
   }
 
-  function picoBoxes(canvas) {
-    if (!classify || !window.pico) return [];
-    var w = canvas.width;
-    var h = canvas.height;
-    var data = canvas.getContext('2d', { willReadFrequently: true }).getImageData(0, 0, w, h).data;
-    var gray = new Uint8Array(w * h);
-    for (var i = 0, p = 0; i < data.length; i += 4, p++) {
-      gray[p] = (data[i] * 0.299 + data[i + 1] * 0.587 + data[i + 2] * 0.114) | 0;
+
+  function detect(canvas) {
+    if (worker === null) return Promise.resolve(null);
+    if (!worker) {
+      worker = new Worker('/assets/js/face-worker.js?v=1');
+      worker.onmessage = function (event) {
+        var resolve = pending.get(event.data.id);
+        pending.delete(event.data.id);
+        if (resolve) resolve(event.data.boxes);
+      };
+      worker.onerror = function () {
+        worker.terminate();
+        worker = null;
+        pending.forEach(function (resolve) { resolve(null); });
+        pending.clear();
+      };
     }
-    var dets = pico.run_cascade(
-      { pixels: gray, nrows: h, ncols: w, ldim: w },
-      classify,
-      {
-        shiftfactor: 0.1,
-        minsize: Math.max(24, Math.round(Math.min(w, h) * 0.06)),
-        maxsize: Math.round(Math.max(w, h) * 0.95),
-        scalefactor: 1.1
-      }
-    );
-    return pico.cluster_detections(dets, 0.2).filter(function (d) { return d[3] >= 5; }).map(function (d) {
-      return { x: d[1] - d[2] / 2, y: d[0] - d[2] / 2, w: d[2], h: d[2] };
-    });
-  }
-
-  async function boxesOnCanvas(canvas) {
-    if ('FaceDetector' in window) {
-      try {
-        var faces = await new FaceDetector({ fastMode: true, maxDetectedFaces: 12 }).detect(canvas);
-        if (faces && faces.length) {
-          return faces.map(function (f) {
-            var b = f.boundingBox;
-            return { x: b.x, y: b.y, w: b.width, h: b.height };
-          });
-        }
-      } catch (e) { /* fall through to pico */ }
-    }
-    await loadCascade();
-    return picoBoxes(canvas);
-  }
-
-  function sampleCanvas(img) {
-    var maxEdge = 640;
-    var scale = Math.min(1, maxEdge / Math.max(img.naturalWidth, img.naturalHeight));
-    var canvas = document.createElement('canvas');
-    canvas.width = Math.max(32, Math.round(img.naturalWidth * scale));
-    canvas.height = Math.max(32, Math.round(img.naturalHeight * scale));
-    canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
-    return { canvas: canvas, scale: scale };
-  }
-
-  function whenReady(img) {
-    if (img.complete && img.naturalWidth) return Promise.resolve();
+    var pixels = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height).data;
     return new Promise(function (resolve) {
-      img.addEventListener('load', resolve, { once: true });
-      img.addEventListener('error', resolve, { once: true });
+      var id = ++nextId;
+      pending.set(id, resolve);
+      worker.postMessage({ id: id, data: pixels, width: canvas.width, height: canvas.height }, [pixels.buffer]);
     });
   }
 
-  async function place(root) {
+  async function analyze(img, src) {
+    var scale = Math.min(1, 640 / Math.max(img.naturalWidth, img.naturalHeight));
+    var canvas = document.createElement('canvas');
+    canvas.width = Math.max(1, Math.round(img.naturalWidth * scale));
+    canvas.height = Math.max(1, Math.round(img.naturalHeight * scale));
+    canvas.getContext('2d', { willReadFrequently: true }).drawImage(img, 0, 0, canvas.width, canvas.height);
+    var boxes;
+    if ('FaceDetector' in window && detector !== null) {
+      try {
+        detector = detector || new FaceDetector({ fastMode: true, maxDetectedFaces: 12 });
+        var faces = await detector.detect(canvas);
+        boxes = faces.map(function (face) {
+          var b = face.boundingBox;
+          return { x: b.x, y: b.y, w: b.width, h: b.height };
+        });
+      } catch (_) { detector = null; }
+    }
+    if (!boxes || !boxes.length) boxes = await detect(canvas);
+    if (!boxes) return;
+    var position = positionFromBoxes(boxes, canvas.width, canvas.height) || '';
+    remember(src, position);
+    return position;
+  }
+
+  function focus(img, apply) {
+    var src = img.currentSrc || img.src;
+    if (known.has(src)) return apply(known.get(src));
+    if (!img.complete) {
+      img.addEventListener('load', function () { focus(img, apply); }, { once: true });
+      return;
+    }
+    if (!img.naturalWidth) return;
+    if (!jobs.has(src)) {
+      jobs.set(src, analyze(img, src).catch(function () {
+        // Remote images may disallow canvas access. Keep the CSS crop.
+      }).finally(function () { jobs.delete(src); }));
+    }
+    jobs.get(src).then(apply);
+  }
+
+  function positionImage(img) {
+    focus(img, function (pos) {
+      if (pos) img.style.objectPosition = pos;
+    });
+  }
+
+  var observer = 'IntersectionObserver' in window && new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      observer.unobserve(entry.target);
+      positionImage(entry.target);
+    });
+  }, { rootMargin: '650px 350px' });
+
+  function place(root) {
     root = root || document;
+    var hero = root.querySelector('.post-hero');
+    if (hero && !seen.has(hero)) {
+      seen.add(hero);
+      var match = hero.style.getPropertyValue('--hero-image').match(/url\((['"]?)(.*?)\1\)/);
+      if (match) {
+        var im = new Image();
+        im.src = match[2];
+        focus(im, function (pos) { if (pos) hero.style.setProperty('--hero-pos', pos); });
+      }
+    }
     var imgs = Array.prototype.filter.call(root.querySelectorAll([
       '.post-content img',
       '.poster-img img',
@@ -108,53 +144,22 @@
       '.ad-hero-media__sharp',
       '.gallery-slide img'
     ].join(',')), function (img) {
+      if (img.hasAttribute('data-focus-ready')) return false;
       if (img.closest && img.closest('.row--featured, .partners, .brand-logos, .inter-crest')) return false;
       var src = img.getAttribute('src') || img.src || '';
       if (/logo/i.test(src) || /\/images\/partners\//i.test(src)) return false;
       return !!src;
     });
-    var groups = {};
     imgs.forEach(function (img) {
-      var src = img.currentSrc || img.src;
-      (groups[src] = groups[src] || []).push(img);
+      if (seen.has(img)) return;
+      seen.add(img);
+      if (known.has(img.currentSrc || img.src) || !observer) positionImage(img);
+      else observer.observe(img);
     });
-    var jobs = Object.keys(groups).map(function (src) {
-      return (async function () {
-        var sample = groups[src][0];
-        await whenReady(sample);
-        if (!sample.naturalWidth) return;
-        var drawn = sampleCanvas(sample);
-        var boxes = await boxesOnCanvas(drawn.canvas);
-        var pos = positionFromBoxes(boxes, drawn.canvas.width, drawn.canvas.height);
-        if (!pos) return;
-        groups[src].forEach(function (el) { el.style.objectPosition = pos; });
-      })();
-    });
-
-    var hero = document.querySelector('.post-hero');
-    if (hero && hero.style.getPropertyValue('--hero-image')) {
-      jobs.push((async function () {
-        var raw = hero.style.getPropertyValue('--hero-image');
-        var match = raw && raw.match(/url\((['"]?)(.*?)\1\)/);
-        if (!match) return;
-        var im = new Image();
-        im.src = match[2];
-        await whenReady(im);
-        if (!im.naturalWidth) return;
-        var drawn = sampleCanvas(im);
-        var boxes = await boxesOnCanvas(drawn.canvas);
-        var pos = positionFromBoxes(boxes, drawn.canvas.width, drawn.canvas.height);
-        if (pos) hero.style.setProperty('--hero-pos', pos);
-      })());
-    }
-    await Promise.all(jobs);
   }
 
   window.miamixPlaceFaces = place;
-
-  if (document.querySelector('.poster-img img, .curated-card__media img, .inter-post-img, .ad-ring img, .ad-hero-media__sharp, .gallery-slide img, .post-content img')) {
-    var start = function () { place(document); };
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
-    else start();
-  }
+  // Wait until post galleries have been arranged, without scanning them twice.
+  if (document.readyState === 'complete') place(document);
+  else document.addEventListener('DOMContentLoaded', function () { place(document); }, { once: true });
 })();
