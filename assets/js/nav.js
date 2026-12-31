@@ -3,59 +3,73 @@ document.addEventListener('DOMContentLoaded', () => {
   const nav = document.querySelector('.main-nav');
   if (!btn || !nav) return;
 
-  const closeMenu = () => {
-    nav.classList.remove('open');
-    btn.setAttribute('aria-expanded', 'false');
-    document.body.classList.remove('menu-open');
-    // Also close any open Channels dropdown
-    nav.querySelectorAll('.has-dropdown.open').forEach((item) => {
-      item.classList.remove('open');
-      const t = item.querySelector(':scope > button, :scope > a');
-      if (t) t.setAttribute('aria-expanded', 'false');
+  const mobile = matchMedia('(max-width: 900px)');
+  const groups = [...nav.querySelectorAll('.has-dropdown')];
+  let active = null;
+  let hovered = null;
+
+  function show(group) {
+    active = group;
+    hovered = null;
+    groups.forEach(item => {
+      const open = item === group;
+      item.classList.toggle('open', open);
+      item.querySelector('.nav-trigger').setAttribute('aria-expanded', String(open));
+      // Also override legacy :focus-within on standalone pages when Escape closes a list.
+      item.querySelector('.dropdown').style.display = open ? '' : 'none';
     });
-  };
+  }
 
-  btn.addEventListener('click', (e) => {
-    e.stopPropagation();
-    const isOpen = nav.classList.toggle('open');
-    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-    document.body.classList.toggle('menu-open', isOpen);
-    if (!isOpen) closeMenu();
-  });
+  function setMenu(open) {
+    show(null);
+    nav.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    document.body.classList.toggle('menu-open', open);
+  }
 
-  // Close when a real link is tapped — NOT the Channels trigger on mobile
-  nav.querySelectorAll('a').forEach((a) => {
-    // Channels trigger: let the dropdown handler below own it on mobile
-    if (a.parentElement && a.parentElement.classList.contains('has-dropdown') && window.innerWidth <= 900) {
-      return;
-    }
-    a.addEventListener('click', closeMenu);
-  });
-
-  // Close when tapping outside
-  document.addEventListener('click', (e) => {
-    if (nav.classList.contains('open') && !nav.contains(e.target) && !btn.contains(e.target)) {
-      closeMenu();
-    }
-  });
-
-  // Escape closes
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeMenu();
-  });
-
-  // CHANNELS dropdown on mobile — toggle .open on the PARENT, not the dropdown
-  const dropdownTriggers = nav.querySelectorAll('.has-dropdown > button, .has-dropdown > a');
-  dropdownTriggers.forEach((trigger) => {
-    trigger.addEventListener('click', (e) => {
-      if (window.innerWidth <= 900) {
-        e.preventDefault();
-        e.stopPropagation();
-        const parent = trigger.closest('.has-dropdown');
-        if (!parent) return;
-        const isOpen = parent.classList.toggle('open');
-        trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-      }
+  btn.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+  groups.forEach(item => {
+    const trigger = item.querySelector('.nav-trigger');
+    item.addEventListener('pointerenter', event => {
+      if (mobile.matches || event.pointerType !== 'mouse' || active === item) return;
+      show(item);
+      hovered = item;
+    });
+    item.addEventListener('pointerleave', event => {
+      if (!mobile.matches && event.pointerType === 'mouse' && active === item &&
+          !item.querySelector('.dropdown').contains(document.activeElement)) show(null);
+    });
+    trigger.addEventListener('click', () => {
+      show(active === item && hovered !== item ? null : item);
+    });
+    trigger.addEventListener('keydown', event => {
+      if (event.key !== 'ArrowDown') return;
+      event.preventDefault();
+      show(item);
+      item.querySelector('.dropdown a').focus();
     });
   });
+
+  document.addEventListener('click', event => {
+    if (btn.contains(event.target)) return;
+    if (!nav.contains(event.target) || event.target.closest('a')) setMenu(false);
+  });
+  document.addEventListener('focusin', event => {
+    if (!nav.contains(event.target) && !btn.contains(event.target)) setMenu(false);
+    else if (active && !active.contains(event.target)) show(null);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    if (active) {
+      const trigger = active.querySelector('.nav-trigger');
+      show(null);
+      trigger.focus();
+    } else if (nav.classList.contains('open')) {
+      setMenu(false);
+      btn.focus();
+    }
+  });
+  mobile.addEventListener('change', () => setMenu(false));
+  show(null);
 });

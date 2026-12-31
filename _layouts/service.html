@@ -1,0 +1,68 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} in Miami | MIAMIX</title>
+  <meta name="description" content="{{ page.intro | escape }}">
+  <meta property="og:image" content="{{ page.image | absolute_url }}">
+  <link rel="icon" href="/images/MIAMIX-favicon-2.png">
+  <link rel="stylesheet" href="https://use.typekit.net/oga2ozf.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&amp;display=swap">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/services.css">
+</head>
+<body id="top">
+  {% include header.html %}
+  {% assign inquiry = page.title | url_encode | prepend: '/contact?service=' %}
+  <main class="service-page">
+    <section class="service-intro">
+      <img src="{{ page.image }}" alt="{{ page.alt | escape }}" fetchpriority="high">
+      <div class="service-wrap">
+        <a class="eyebrow" href="/#services">MIAMIX &nbsp; / &nbsp; Services</a>
+        <h1>{{ page.title | replace_first: ' ', '<br>' }}</h1>
+        <p>{{ page.intro | escape }}</p>
+        <a class="service-action" href="{{ inquiry }}">{{ page.cta }} <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <div class="service-wrap">
+      <section class="service-process">
+        <h2 class="eyebrow">How we work</h2>
+        <ol>
+          {% for step in page.steps %}
+          <li>
+            <span class="eyebrow" aria-hidden="true">0{{ forloop.index }}</span>
+            <h3>{{ step.title | escape }}</h3>
+            <p>{{ step.text | escape }}</p>
+          </li>
+          {% endfor %}
+        </ol>
+      </section>
+      <section class="service-example">
+        <div>
+          <span class="eyebrow">Project example</span>
+          <h2>{{ page.concept | escape }}</h2>
+        </div>
+        {{ content }}
+      </section>
+      <section class="service-brief">
+        <h2>Start a project</h2>
+        <p>{{ page.brief | escape }}</p>
+        <a class="service-action" href="{{ inquiry }}">Contact MIAMIX <span aria-hidden="true">↗</span></a>
+      </section>
+      <nav class="service-more" aria-label="Other services">
+        <span class="eyebrow">More services</span>
+        {% for item in site.data.home.services.items %}
+          {% unless item.link == page.url %}<a href="{{ item.link }}">{{ item.title | escape }} →</a>{% endunless %}
+        {% endfor %}
+        <a class="eyebrow" href="#top">Back to top ↑</a>
+      </nav>
+    </div>
+  </main>
+  {% include footer.html %}
+  <script src="/assets/js/nav.js" defer></script>
+</body>
+</html>
