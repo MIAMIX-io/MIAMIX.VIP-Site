@@ -610,3 +610,611 @@
   .curated-page .curated-stories { padding: 100px 0 120px; }
   .curated-page .curated-grid { grid-template-columns: repeat(3, 1fr); gap: 28px; }
 }
+/* =====================================================================
+   ROMINA BOOKS - follows .curated-stories (stone), so returns to #000
+   Julio 2-column layout styled with MIAMIX tokens (#E12BC0, transat, zeitung)
+   ===================================================================== */
+.curated-page .romina-books {
+  background: radial-gradient(65% 80% at 15% 20%, rgba(225,43,192,.12) 0%, rgba(225,43,192,0) 65%), #000;
+  padding: 90px 0 110px;
+}
+
+.curated-page .romina-books-head {
+  padding-bottom: 24px;
+  margin-bottom: 56px;
+  border-bottom: 1px solid rgba(225,43,192,.28);
+}
+
+.curated-page .romina-books-head h2 {
+  font-family: 'transat', 'Jost', sans-serif;
+  font-weight: 200;
+  font-size: clamp(32px, 4vw, 48px);
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: #fff;
+  margin: 0;
+}
+
+/* Book row (supports multiple stacked books separated by hairline) */
+.curated-page .romina-book-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.curated-page .romina-book-row + .romina-book-row {
+  margin-top: 64px;
+  padding-top: 64px;
+  border-top: 1px solid rgba(225,43,192,.25);
+}
+
+/* Clickable cover with .portrait-wrap style offset #E12BC0 frame */
+.curated-page .romina-book-trigger {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  max-width: 310px;
+  text-align: left;
+}
+
+.curated-page .romina-book-frame {
+  position: relative;
+  display: block;
+  margin: 0 14px 14px 0;
+}
+
+.curated-page .romina-book-frame::after {
+  content: "";
+  position: absolute;
+  inset: 14px -14px -14px 14px;
+  border: 2px solid #E12BC0;
+  z-index: 0;
+  pointer-events: none;
+  transition: transform .35s ease;
+}
+
+.curated-page .romina-book-frame img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  display: block;
+  background: #111;
+  border: 1px solid rgba(225,43,192,.45);
+  box-shadow: 0 20px 50px rgba(0,0,0,.75);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.curated-page .romina-book-trigger:hover .romina-book-frame img,
+.curated-page .romina-book-trigger:focus-visible .romina-book-frame img {
+  transform: translate(-4px, -4px);
+  box-shadow: 0 24px 56px rgba(225,43,192,.28);
+}
+
+.curated-page .romina-book-badge {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  background: rgba(0,0,0,.86);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #fff;
+  border: 1px solid #E12BC0;
+  padding: 8px 16px;
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  font-weight: 400;
+  white-space: nowrap;
+  transition: background .25s ease;
+}
+
+.curated-page .romina-book-trigger:hover .romina-book-badge {
+  background: #E12BC0;
+}
+
+/* Book copy column */
+.curated-page .romina-book-title {
+  font-family: 'transat', 'Jost', sans-serif;
+  font-weight: 200;
+  font-size: clamp(32px, 3.6vw, 46px);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: #fff;
+  line-height: 1.05;
+  margin: 0 0 10px;
+}
+
+.curated-page .romina-book-sub {
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 1.4;
+  color: #fff;
+  margin: 0 0 6px;
+}
+
+.curated-page .romina-book-author {
+  font-family: "zeitung", "transat", "Jost", sans-serif;
+  font-style: italic;
+  font-weight: 100;
+  font-size: 18px;
+  color: #ff8fe6;
+  margin: 0 0 26px;
+}
+
+.curated-page .romina-book-quote {
+  font-family: "zeitung", "transat", "Jost", sans-serif;
+  font-size: 21px;
+  line-height: 1.55;
+  font-style: italic;
+  font-weight: 100;
+  font-synthesis: none;
+  color: #fff;
+  border-left: 3px solid #E12BC0;
+  padding-left: 20px;
+  margin: 0 0 26px;
+}
+
+.curated-page .romina-book-quote span {
+  display: block;
+  margin-top: 6px;
+  font-family: 'Jost', sans-serif;
+  font-style: normal;
+  font-weight: 300;
+  font-size: 15px;
+  color: #bbb;
+}
+
+.curated-page .romina-book-copy p {
+  font-size: 18px;
+  line-height: 1.85;
+  color: #ddd;
+  font-weight: 300;
+  margin: 0 0 24px;
+  max-width: 680px;
+}
+
+/* 4 Pillars from FREEDOM media kit */
+.curated-page .romina-book-pillars {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.curated-page .romina-book-pillars li {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 400;
+  color: #ddd;
+  padding: 8px 14px;
+  border: 1px solid rgba(225,43,192,.4);
+  background: rgba(225,43,192,.06);
+}
+
+/* Action buttons - matches .romina-cta */
+.curated-page .romina-book-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.curated-page .romina-cta--solid {
+  background: #E12BC0;
+  color: #fff;
+}
+
+.curated-page .romina-cta--solid:hover {
+  background: transparent;
+  color: #fff;
+}
+
+.curated-page button.romina-cta {
+  background: transparent;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.curated-page button.romina-cta:hover {
+  background: #E12BC0;
+}
+
+.curated-page .romina-book-formats {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #999;
+  margin: 0;
+}
+
+/* Concise Speaking & Press bar below books */
+.curated-page .romina-speaking-bar {
+  margin-top: 64px;
+  padding: 28px 32px;
+  background: linear-gradient(180deg, #2b2a28 0%, #1f1e1d 100%);
+  border: 1px solid rgba(225,43,192,.35);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.curated-page .romina-speaking-copy {
+  max-width: 600px;
+}
+
+.curated-page .romina-speaking-copy p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.7;
+  font-weight: 300;
+  color: #ddd;
+}
+
+.curated-page .romina-speaking-copy strong {
+  color: #fff;
+  font-weight: 400;
+}
+
+.curated-page .romina-speaking-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.curated-page .romina-speaking-links a {
+  padding-bottom: 3px;
+  border-bottom: 1px solid #E12BC0;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #E12BC0;
+  text-decoration: none;
+  align-self: flex-start;
+}
+
+.curated-page .romina-speaking-links a:hover {
+  color: #fff;
+  border-color: #fff;
+}
+
+/* =====================================================================
+   BOOK PREVIEW MODAL - MIAMIX dark glass + #E12BC0 controls
+   ===================================================================== */
+.romina-book-modal[hidden] { display: none !important; }
+
+.romina-book-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.romina-book-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.86);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.romina-book-modal__dialog {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 780px;
+  max-height: 90vh;
+  background: linear-gradient(180deg, #161316 0%, #0b090c 100%);
+  border: 1px solid rgba(225,43,192,.5);
+  box-shadow: 0 28px 80px rgba(0,0,0,.9), 0 0 36px rgba(225,43,192,.18);
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+}
+
+.romina-book-modal__top,
+.romina-book-modal__foot {
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid rgba(225,43,192,.25);
+}
+
+.romina-book-modal__foot {
+  border-bottom: 0;
+  border-top: 1px solid rgba(225,43,192,.25);
+}
+
+.romina-book-modal__title {
+  font-family: 'transat', 'Jost', sans-serif;
+  font-weight: 200;
+  font-size: 20px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  margin: 4px 0 0;
+  color: #fff;
+}
+
+.romina-book-modal__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.romina-book-modal__close {
+  border: 1px solid #E12BC0;
+  background: transparent;
+  color: #fff;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.romina-book-modal__close:hover {
+  background: #E12BC0;
+  color: #000;
+}
+
+.romina-book-modal__stage {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 28px 20px;
+  overflow-y: auto;
+}
+
+/* Round arrow buttons matching .rn-controls button */
+.romina-page-btn {
+  border: 1px solid #E12BC0;
+  color: #fff;
+  background: transparent;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font: 22px Arial, sans-serif;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.romina-page-btn:hover:not(:disabled) {
+  background: #E12BC0;
+  color: #000;
+}
+
+.romina-page-btn:disabled {
+  opacity: .25;
+  cursor: not-allowed;
+}
+
+/* Interior preview page sheet */
+.romina-book-sheet {
+  flex: 1;
+  max-width: 520px;
+  min-height: 430px;
+  margin: 0 auto;
+  background: #faf8f5;
+  color: #161515;
+  padding: 40px 36px;
+  box-shadow: inset 14px 0 24px rgba(0,0,0,.06), 0 18px 46px rgba(0,0,0,.65);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.romina-book-sheet.is-image {
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  min-height: 0;
+}
+
+.romina-book-sheet img {
+  width: 100%;
+  max-height: 62vh;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  border: 1px solid rgba(225,43,192,.35);
+}
+
+.romina-sheet-kicker {
+  font: 500 11px/1.4 'Jost', sans-serif;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #8c857e;
+  border-bottom: 1px solid rgba(0,0,0,.1);
+  padding-bottom: 10px;
+  margin-bottom: 22px;
+}
+
+.romina-book-sheet h4 {
+  font-family: 'transat', 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: 26px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: #111;
+  margin: 0 0 18px;
+}
+
+.romina-book-sheet p {
+  font-family: "zeitung", Georgia, serif;
+  font-size: 16px;
+  line-height: 1.75;
+  color: #2b2a28;
+  margin: 0 0 14px;
+}
+
+.romina-sheet-folio {
+  margin-top: 24px;
+  text-align: center;
+  font: 400 12px 'Jost', sans-serif;
+  letter-spacing: 2px;
+  color: #8c857e;
+}
+
+.romina-page-count {
+  font: 400 12px 'Jost', sans-serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #ff8fe6;
+}
+
+.romina-page-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.romina-page-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid #E12BC0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.romina-page-dot.is-active {
+  background: #E12BC0;
+}
+
+@media (max-width: 900px) {
+  .curated-page .romina-books { padding: 56px 0 68px; }
+  .curated-page .romina-book-trigger { margin: 0 auto; max-width: 260px; }
+  .curated-page .romina-speaking-bar { padding: 22px 20px; }
+  .romina-book-sheet { padding: 26px 20px; min-height: 360px; }
+  .romina-book-modal__stage { padding: 18px 10px; gap: 8px; }
+  .romina-page-btn { width: 36px; height: 36px; font-size: 18px; }
+}
+
+@media (min-width: 901px) {
+  .curated-page .romina-book-row {
+    grid-template-columns: 310px minmax(0, 1fr);
+    column-gap: clamp(48px, 6vw, 84px);
+  }
+}
+/* =====================================================================
+   KEEP THIS ORIGINAL BLOCK AT THE BOTTOM (OR ABOVE ROMINA BOOKS)
+   ===================================================================== */
+.rn-show {
+  --pink: #e136c4;
+  scroll-margin-top: 86px;
+  padding: clamp(42px,5vw,68px) 0;
+  text-align: center;
+  color: white;
+  background: radial-gradient(ellipse 65% 55% at 50% 23%, #e136c41c, transparent), #0d0a0e;
+}
+.rn-label,.rn-card span,.rn-link {
+  color: #ff8fe6;
+  font: 500 12px/1.5 Jost,sans-serif;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.rn-show h2 { font: 300 clamp(30px,5vw,58px)/1.15 transat,Jost,sans-serif; margin: 10px 0 0; }
+.rn-show h2 span { color: var(--pink); }
+.rn-show em { font-family: zeitung,Georgia,serif; }
+.rn-stage {
+  display: flex;
+  overflow-x: auto;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: clamp(46px, 5vw, 66px) 0 22px;
+}
+.rn-card { flex: none; width: max(33.333%, 316px); padding: 0 16px; box-sizing: border-box; }
+.rn-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  box-shadow: 0 0 25px #e136c425;
+}
+.rn-card h3 { color: white; font: 400 clamp(18px,2vw,24px)/1.24 zeitung,Georgia,serif; margin: 7px 0; }
+.rn-ready .rn-stage {
+  display: grid;
+  grid-template-columns: 100%;
+  justify-items: center;
+  overflow: hidden;
+  touch-action: pan-y pinch-zoom;
+  mask-image: linear-gradient(90deg,transparent,#0005 8%,black 25% 75%,#0005 92%,transparent);
+}
+.rn-ready .rn-card {
+  grid-area: 1/1;
+  align-self: start;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(calc(var(--offset) * 100%)) scale(.84);
+  transition: transform .48s cubic-bezier(.25,.8,.25,1),opacity .42s;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.rn-ready .rn-card img { pointer-events: none; }
+.rn-card.near { opacity: .52; pointer-events: auto; cursor: pointer; }
+.rn-card.current { opacity: 1; transform: none; pointer-events: auto; z-index: 1; }
+.rn-card.current img { outline: 1px solid var(--pink); }
+.rn-card.near:hover { opacity: .8; }
+.rn-controls:not([hidden]) { display: flex; align-items: center; justify-content: center; gap: 22px; }
+.rn-controls button {
+  border: 1px solid var(--pink); color: white; background: transparent;
+  width: 44px; height: 44px; border-radius: 50%; font: 22px Arial; cursor: pointer;
+}
+.rn-controls button:hover { background: var(--pink); color: black; }
+.rn-picker { position: relative; padding: 12px; font: 400 15px Jost,sans-serif; font-variant-numeric: tabular-nums; }
+.rn-picker::after { content: ' ▾'; color: #ff8fe6; }
+.rn-picker select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.rn-picker:focus-within,.rn-show :focus-visible { outline: 2px solid white; outline-offset: 3px; }
+.rn-cover { position: relative; margin-bottom: 18px; }
+.rn-play { display: none; }
+.current .rn-play:not([hidden]) {
+  position: absolute; bottom: 14px; right: 14px;
+  display: grid; place-items: center; width: 54px; height: 54px;
+  padding: 0; border: 1px solid #fff9; border-radius: 50%;
+  background: #e136c4; color: #120913; cursor: pointer;
+  box-shadow: 0 3px 16px #0008;
+}
+.current .rn-play:hover { background: #ff8fe6; }
+.rn-card.current a:hover { text-decoration: underline; }
+.rn-player { position: absolute; inset: auto 0 0; height: 152px; background: #171317; border-radius: 12px; }
+.rn-player iframe { width: 100%; height: 152px; border: 0; border-radius: 12px; display: block; }
+.rn-link { display: inline-block; margin-top: 22px; }
+.rn-link:hover { text-decoration: underline; }
+@media(max-width: 395px) {
+  .rn-card { width: 300px; padding: 0 9px; }
+  .rn-ready .rn-stage { mask-image: linear-gradient(90deg,transparent,black 5% 95%,transparent); }
+}
+@media(min-width: 396px) and (max-width: 760px) {
+  .rn-card { width: clamp(302px, 72%, 350px); padding: 0 9px; }
+  .rn-ready .rn-stage { mask-image: linear-gradient(90deg,transparent,black 14% 86%,transparent); }
+  .rn-label { font-size: 10px; }
+}
+@media(prefers-reduced-motion: reduce) { .rn-ready .rn-card { transition: none; } }
+.rn-ready .rn-card:not(.current) h3 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+
