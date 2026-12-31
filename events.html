@@ -42,7 +42,6 @@ layout: null
 :root {
   --magenta: #E12BC0;
   --border: #444;
-  --about-img: url("https://images.unsplash.com/photo-1597241693839-07d7fb803af1?auto=format&fit=crop&w=2000&q=85");
 }
 
 html, body { max-width: 100%; overflow-x: hidden; overflow-x: clip; }
@@ -196,39 +195,6 @@ h1, h2, h3, a, p { overflow-wrap: break-word; }
 .menu-panel a { text-shadow: 0 1px 10px rgba(0,0,0,.8); transition: color .25s ease; }
 .menu-panel a:hover { color: var(--magenta); }
 
-/* ABOUT */
-.about-bg {
-  background:
-    linear-gradient(90deg, rgba(0,0,0,.88) 0%, rgba(0,0,0,.55) 42%, rgba(0,0,0,.12) 78%, rgba(0,0,0,.35) 100%),
-    var(--about-img) center right / cover no-repeat,
-    #000;
-}
-.about-bg h2, .about-bg p { text-shadow: 0 2px 10px rgba(0,0,0,.5); }
-@media (min-width: 1024px) {
-  #about.band { min-height: 620px; display: flex; align-items: center; }
-}
-
-/* Phones and tablets: copy first, a shorter photo under it */
-@media (max-width: 1023px) {
-  .about-bg {
-    background:
-      linear-gradient(180deg, #000 0%, #000 calc(100% - 240px), rgba(0,0,0,0) calc(100% - 150px)),
-      var(--about-img) center bottom / cover no-repeat,
-      #000;
-  }
-  #about { padding-bottom: 260px; padding-top: 3.25rem; }
-  #about h2 { margin-bottom: 1.25rem; line-height: 1.2; }
-}
-@media (min-width: 768px) and (max-width: 1023px) {
-  .about-bg {
-    background:
-      linear-gradient(180deg, #000 0%, #000 calc(100% - 340px), rgba(0,0,0,0) calc(100% - 210px)),
-      var(--about-img) center bottom / cover no-repeat,
-      #000;
-  }
-  #about { padding-bottom: 360px; padding-top: 4.5rem; }
-}
-
 .band { padding: clamp(56px, 8vw, 96px) 0; border-bottom: 1px solid #333; }
 .band-inner { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
 @media (max-width: 767px) { .band-inner { padding: 0 20px; } }
@@ -265,7 +231,7 @@ h1, h2, h3, a, p { overflow-wrap: break-word; }
 
 /* Gallery: full-bleed, gradient on the text side so photos stay bright */
 #gallery { background: #000; overflow: hidden; }
-.gallery-wrapper { position: relative; width: 100%; height: min(78vh, 760px); min-height: 460px; overflow: hidden; }
+.gallery-wrapper { position: relative; width: 100%; height: clamp(360px, 56svh, 560px); overflow: hidden; }
 .gallery-heading { position: absolute; z-index: 5; top: 8%; left: max(24px, env(safe-area-inset-left)); right: 8%; max-width: 640px; pointer-events: none; }
 .gallery-heading p { font-family: "gotti-variable", "transat", "Jost", sans-serif; font-weight: 400; color: var(--magenta); letter-spacing: .22em; font-size: 13px; margin-bottom: 12px; text-shadow: 0 2px 10px rgba(0,0,0,.6); }
 .gallery-heading h2 { color: #fff; font-weight: 200; letter-spacing: .04em; text-transform: uppercase; font-size: clamp(2rem, 5vw, 4.2rem); line-height: 1.05; text-shadow: 0 2px 14px rgba(0,0,0,.6); }
@@ -281,7 +247,7 @@ h1, h2, h3, a, p { overflow-wrap: break-word; }
 .gallery-nav-btn.prev { left: max(16px, env(safe-area-inset-left)); }
 .gallery-nav-btn.next { right: max(16px, env(safe-area-inset-right)); }
 @media (max-width: 767px) {
-  .gallery-wrapper { height: 68svh; min-height: 420px; }
+  .gallery-wrapper { height: clamp(320px, 49svh, 440px); }
   .gallery-heading { top: 10%; }
   .gallery-heading h2 { font-size: clamp(1.8rem, 9vw, 2.6rem); }
   .gallery-slide::after { background: linear-gradient(180deg, rgba(0,0,0,.7) 0%, rgba(0,0,0,.18) 42%, rgba(0,0,0,0) 72%); }
@@ -384,20 +350,25 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   </div>
 </section>
 
-<!-- ABOUT -->
-<div class="about-bg">
-  <section id="about" class="band">
-    <div class="band-inner">
-      <div class="about-copy">
-      <p class="kicker text-sm mb-3">About Us</p>
-      <h2 class="text-3xl md:text-4xl font-light uppercase tracking-wide mb-6 leading-tight">Professional Staffing.<br>Exceptional Hospitality.</h2>
-      <p class="text-brand-secondary leading-relaxed text-base lg:text-lg">
-        MIAMIX Events connects Miami’s events with reliable, bilingual hospitality professionals who make every occasion exceptional. More than staffing, we’re your hospitality partner, delivering polished, friendly, and attentive service with seamless coordination in English and Spanish.
-      </p>
-      </div>
+<!-- GALLERY -->
+<section id="gallery" aria-label="Events in action">
+  <div class="gallery-wrapper">
+    <div class="gallery-heading">
+      <p>MIAMIX EVENTS</p>
+      <h2>Events in Action</h2>
     </div>
-  </section>
-</div>
+    <button id="galPrev" type="button" class="arrow-btn gallery-nav-btn prev" aria-label="Previous photo">&larr;</button>
+    <button id="galNext" type="button" class="arrow-btn gallery-nav-btn next" aria-label="Next photo">&rarr;</button>
+    <div class="gallery" id="gallery-track">
+      <figure class="gallery-slide"><img src="/images/gallery-1.webp" alt="MIAMIX event hospitality" loading="lazy"></figure>
+      <figure class="gallery-slide"><img src="/images/gallery-2.webp" alt="MIAMIX event service" loading="lazy"></figure>
+      <figure class="gallery-slide"><img src="/images/gallery-3.webp" alt="MIAMIX private event" loading="lazy"></figure>
+      <figure class="gallery-slide"><img src="/images/gallery-4.webp" alt="MIAMIX hospitality" loading="lazy"></figure>
+      <figure class="gallery-slide"><img src="/images/gallery-5.webp" alt="MIAMIX event experience" loading="lazy"></figure>
+      <figure class="gallery-slide"><img src="/images/gallery-6.webp" alt="MIAMIX event team" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
 
 <!-- HOW IT WORKS -->
 <section id="how-it-works-section" class="band">
@@ -422,26 +393,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       <p>Hospitality professional? Work with us.</p>
     </div>
     <a href="/events/apply.html" class="brand-button px-9 py-4 text-sm tracking-widest uppercase text-center">Work With Us</a>
-  </div>
-</section>
-
-<!-- GALLERY -->
-<section id="gallery" aria-label="Events in action">
-  <div class="gallery-wrapper">
-    <div class="gallery-heading">
-      <p>MIAMIX EVENTS</p>
-      <h2>Events in Action</h2>
-    </div>
-    <button id="galPrev" type="button" class="arrow-btn gallery-nav-btn prev" aria-label="Previous photo">&larr;</button>
-    <button id="galNext" type="button" class="arrow-btn gallery-nav-btn next" aria-label="Next photo">&rarr;</button>
-    <div class="gallery" id="gallery-track">
-      <figure class="gallery-slide"><img src="/images/gallery-1.webp" alt="MIAMIX event hospitality" loading="lazy"></figure>
-      <figure class="gallery-slide"><img src="/images/gallery-2.webp" alt="MIAMIX event service" loading="lazy"></figure>
-      <figure class="gallery-slide"><img src="/images/gallery-3.webp" alt="MIAMIX private event" loading="lazy"></figure>
-      <figure class="gallery-slide"><img src="/images/gallery-4.webp" alt="MIAMIX hospitality" loading="lazy"></figure>
-      <figure class="gallery-slide"><img src="/images/gallery-5.webp" alt="MIAMIX event experience" loading="lazy"></figure>
-      <figure class="gallery-slide"><img src="/images/gallery-6.webp" alt="MIAMIX event team" loading="lazy"></figure>
-    </div>
   </div>
 </section>
 

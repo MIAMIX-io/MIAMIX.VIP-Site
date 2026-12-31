@@ -41,13 +41,13 @@
 .service-action span { color: var(--primary-pink); font: 1.35rem sans-serif; }
 .service-page a:hover { color: var(--primary-pink); }
 .service-page a.eyebrow:hover { color: var(--text-main); }
-.service-process { padding-block: 64px 88px; }
+.service-process { padding-block: 56px 40px; }
 .service-process ol { display: grid; grid-template-columns: repeat(3,1fr); gap: 4%; list-style: none; margin-top: 26px; }
 .service-process li { border-top: var(--rule); padding-top: 24px; }
 .service-process h3 { font-size: clamp(1.45rem, 2vw, 1.85rem); margin: 18px 0; }
 .service-example {
   display: grid; grid-template-columns: 1fr 1.2fr; align-items: center; gap: 8%;
-  border-block: var(--rule); padding-block: 64px;
+  border-bottom: var(--rule); padding-block: 44px 56px;
 }
 .service-page h2:not(.eyebrow) { font-size: clamp(2rem, 4vw, 3.5rem); margin-top: 18px; }
 .service-example p { font: italic 400 clamp(1.05rem,1.55vw,1.35rem)/1.65 zeitung, Jost, sans-serif; }
@@ -65,4 +65,31 @@
   .service-process ol, .service-example { grid-template-columns: 1fr; gap: 28px; }
   .service-more { flex-direction: column; align-items: flex-start; gap: 20px; }
   .service-more a:last-child { margin: 12px 0 0; }
+}
+
+.story-photos { scroll-margin-top: 80px; }
+.photo-strip { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+.photo-strip a { cursor: zoom-in; min-width: 0; }
+.photo-strip img { display: block; width: 100%; aspect-ratio: 1.1; object-fit: cover; }
+.photo-strip figcaption { padding: 14px 0; border-bottom: var(--rule); line-height: 1.4; font-size: 1.06rem; }
+.photo-strip .eyebrow { margin-right: 10px; }
+.story-photos dialog {
+  margin: auto; padding: 0; border: 0; max-width: 94vw; max-height: 96svh;
+  color: var(--text-main); background: var(--bg-dark-grey);
+}
+.story-photos dialog::backdrop { background: rgba(0,0,0,.92); }
+.story-photos dialog img { display: block; max-height: 80svh; max-width: 94vw; margin: auto; }
+.story-photos button {
+  width: 44px; height: 44px; flex: none; background: var(--bg-black);
+  color: var(--text-main); border: none; font: 24px sans-serif; cursor: pointer;
+}
+.story-photos button:hover { color: var(--primary-pink); }
+.photo-close { position: absolute; top: 8px; right: 8px; }
+.photo-controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px; text-align: center; }
+@media (max-width: 740px) {
+  .photo-strip {
+    display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: var(--primary-pink) var(--bg-stone);
+  }
+  .photo-strip a { flex: 0 0 86%; scroll-snap-align: start; }
 }

@@ -13,7 +13,7 @@ layout: null
   <link rel="stylesheet" href="https://use.typekit.net/oga2ozf.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&amp;display=swap">
   <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/services.css">
+  <link rel="stylesheet" href="/assets/css/services.css?v=2">
   <link rel="stylesheet" href="/assets/css/inquiry.css">
 </head>
 <body id="top">
@@ -41,6 +41,30 @@ layout: null
           {% endfor %}
         </ol>
       </section>
+      {% if page.gallery %}
+      <section class="story-photos" aria-label="{{ page.title | escape }} gallery" id="gallery">
+        <div class="photo-strip">
+          {% for photo in page.gallery %}
+          <a href="{{ photo.src }}" aria-label="Enlarge photo {{ forloop.index }} – {{ photo.caption | escape }}">
+            <figure>
+              <img src="{{ photo.src }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async" style="object-position: {{ photo.position }}">
+              <figcaption><span class="eyebrow">0{{ forloop.index }}</span> {{ photo.caption | escape }}</figcaption>
+            </figure>
+          </a>
+          {% endfor %}
+        </div>
+        <dialog aria-label="Enlarged photo">
+          <button type="button" class="photo-close" aria-label="Close photo">×</button>
+          <img alt="">
+          <div class="photo-controls">
+            <button type="button" aria-label="Previous photo">←</button>
+            <span aria-live="polite"></span>
+            <button type="button" aria-label="Next photo">→</button>
+          </div>
+        </dialog>
+      </section>
+      <script src="/assets/js/service-gallery.js" defer></script>
+      {% endif %}
       <section class="service-example">
         <div>
           <span class="eyebrow">Project example</span>
