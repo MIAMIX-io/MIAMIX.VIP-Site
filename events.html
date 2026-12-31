@@ -240,28 +240,23 @@ h1, h2, h3, a, p { overflow-wrap: break-word; }
 textarea.form-input { height: auto; padding: 14px 16px; resize: vertical; }
 .form-input:focus { outline: none; border-color: var(--magenta); background: #000; }
 .form-input::placeholder { color: #aaa; font-weight: 300; opacity: 1; }
-input[type="date"].form-input { line-height: 50px; color-scheme: dark; }
+input[type="date"].form-input { line-height: normal; color-scheme: dark; }
 input[type="date"].form-input::-webkit-date-and-time-value { text-align: left; min-height: 1.2em; }
 input[type="date"].form-input::-webkit-datetime-edit { padding: 0; }
-input[type="date"].form-input::-webkit-calendar-picker-indicator { filter: invert(1); cursor: pointer; }
+input[type="date"].form-input::-webkit-calendar-picker-indicator { cursor: pointer; }
 
 .band { padding: clamp(56px, 8vw, 96px) 0; border-bottom: 1px solid #333; }
 .band-inner { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
 @media (max-width: 767px) { .band-inner { padding: 0 20px; } }
 
 .count-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.count-row label { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
-.count-row span { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #aaa; }
+.count-row label, .request-schedule label { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.count-row span, .request-schedule span { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #aaa; }
 .contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
 .work-band { background: #111; border-bottom: 1px solid #333; padding: clamp(40px, 6vw, 72px) 0; }
 .work-band .band-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
 .work-band p:last-child { margin: 0; font-size: 1.15rem; letter-spacing: .12em; text-transform: uppercase; }
 
-/* "Event date" label (iOS shows empty date inputs blank) */
-.date-wrap { position: relative; }
-.date-ph { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); color: #aaa; font-weight: 300;
-  font-size: 16px; pointer-events: none; z-index: 1; }
-.date-wrap.has-value .date-ph { display: none; }
 
 /* Round arrow buttons (services + gallery) */
 .arrow-btn {
@@ -499,9 +494,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
           <input type="text" id="r-name" class="form-input" placeholder="FULL NAME" autocomplete="name" required>
           <input type="email" id="r-email" class="form-input" placeholder="EMAIL ADDRESS" autocomplete="email" required>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <input type="tel" id="r-phone" class="form-input" placeholder="PHONE NUMBER" autocomplete="tel">
-          <div class="date-wrap"><span class="date-ph" aria-hidden="true">EVENT DATE</span><input type="date" id="event_date" class="form-input" aria-label="Event date" required></div>
+        <div class="request-schedule grid grid-cols-1 md:grid-cols-2 gap-4">
+          <label for="r-phone"><span>Phone number (optional)</span>
+            <input type="tel" id="r-phone" class="form-input" autocomplete="tel">
+          </label>
+          <label for="event_date"><span>Event date</span>
+            <input type="date" id="event_date" class="form-input" required>
+          </label>
         </div>
         <input type="text" id="r-location" class="form-input" placeholder="EVENT TYPE &amp; LOCATION" required>
         <div class="count-row">
@@ -532,9 +531,6 @@ const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const eventDate = document.getElementById('event_date');
 const now = new Date();
 eventDate.min = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'), String(now.getDate()).padStart(2, '0')].join('-');
-const syncDate = () => eventDate.parentElement.classList.toggle('has-value', !!eventDate.value);
-['input', 'change', 'blur'].forEach(ev => eventDate.addEventListener(ev, syncDate));
-syncDate();
 
 /* Request form -> Google Sheet (Apps Script), with email fallback */
 const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyfEC_AxQz_3cA2zsGEIjB0ABBA1iS-BE2qXGUK90iJIO4M_9GTNBetYDN_o2R_ONGKIA/exec';
@@ -593,7 +589,7 @@ form.addEventListener('submit', async (e) => {
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
       body: JSON.stringify(d)
     });
-    form.reset(); syncDate();
+    form.reset();
     statusEl.style.color = '#E12BC0';
     statusEl.textContent = 'Thank you. We will be in touch shortly.';
   } catch (err) {
