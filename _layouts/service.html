@@ -54,7 +54,7 @@ layout: null
         <div class="gallery" id="gallery-track" tabindex="0" aria-label="Photos" role="group">
           {% for photo in page.gallery %}
           <figure class="gallery-slide" data-caption="{{ photo.caption | escape }}" aria-label="{{ forloop.index }} of {{ forloop.length }}">
-            <img src="{{ photo.src }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async" style="object-position: {{ photo.position }}">
+            <img src="{{ photo.src }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async" data-focus-ready style="object-position: {{ photo.position }}">
           </figure>
           {% endfor %}
         </div>
