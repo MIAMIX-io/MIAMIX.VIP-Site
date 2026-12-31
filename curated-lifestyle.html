@@ -21,7 +21,7 @@ layout: null
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/channel.css">
-  <link rel="stylesheet" href="/assets/css/creator.css?v=2">
+  <link rel="stylesheet" href="/assets/css/creator.css?v=3">
   <link rel="stylesheet" href="/assets/css/creator-cards.css?v=3">
   <link rel="stylesheet" href="/assets/css/romina-podcast.css?v=3">
 </head>
@@ -52,7 +52,7 @@ layout: null
     <section class="band band--stone romina-strip">
       <div class="wrap gallery-grid">
         <img src="/images/romina-img1.webp" alt="Romina gallery image 1" loading="lazy">
-        <img src="/images/romina-img2.webp" alt="Romina gallery image 3" loading="lazy">
+        <img src="/images/romina-img2.webp" alt="Romina gallery image 2" loading="lazy">
         <img src="/images/rominapic.jpg" alt="Romina gallery image 3" loading="lazy">
       </div>
     </section>
@@ -75,7 +75,7 @@ layout: null
     <!-- Bio part 2 -->
     <section class="band band--black bio bio--tight">
       <div class="wrap bio-single">
-        <p>Through her podcast My LIFE | Mi VIDA on Spotify and her project The Seasonal Review, Romina invites her audience into a space where style, reflection, and sensitivity coexist naturally. Her partnership collaboration with MIAMIX contributes special articles focused on Fashion, Beauty & Lifestyle, aligned with her contemporary and deeply human perspective on luxury.</p>
+        <p>Through her podcast My LIFE | Mi VIDA on Spotify and her project The Seasonal Review, Romina invites her audience into a space where style, reflection, and sensitivity coexist naturally. Her partnership collaboration with MIAMIX contributes special articles focused on Fashion, Beauty &amp; Lifestyle, aligned with her contemporary and deeply human perspective on luxury.</p>
       </div>
     </section>
 
@@ -129,978 +129,288 @@ layout: null
         {%- endif %}
       </div>
     </section>
-  </main>
-  
-  <!-- ============================================================
-     CURATED LIFESTYLE — BOOKS & INTERACTIVE PREVIEW SECTION
-     ============================================================ -->
-<section id="romina-books" class="mx-books-section" aria-labelledby="mx-books-heading">
-  <div class="mx-books-container">
 
-    <!-- Section Header (Julio-style title + editorial rule) -->
-    <header class="mx-books-header">
-      <span class="mx-books-eyebrow">Author &amp; Speaker</span>
-      <h2 id="mx-books-heading" class="mx-books-title">Books by Romina</h2>
-    </header>
+    <!-- BOOKS BY ROMINA (Inside <main> so glowing pink top hairline activates) -->
+    <section id="books" class="romina-books" aria-labelledby="romina-books-heading">
+      <div class="wrap">
 
-    <!-- Book Item 1: FREEDOM -->
-    <article class="mx-book-row">
-      <!-- Clickable Cover with Offset Frame & READ PREVIEW Badge -->
-      <div class="mx-book-cover-col">
-        <button
-          type="button"
-          class="mx-book-cover-trigger"
-          data-open-book="freedom"
-          aria-label="Open interactive preview of FREEDOM by Romina Nabhen"
-        >
-          <span class="mx-book-cover-frame">
-            <img
-              src="/images/books/freedom-cover.jpg"
-              alt="FREEDOM: Reinvention, Lifestyle, and Living on Your Own Terms book cover by Romina Nabhen"
-              class="mx-book-cover-img"
-              loading="lazy"
-            />
-            <span class="mx-book-preview-badge">READ PREVIEW</span>
-          </span>
-        </button>
+        <header class="romina-books-head">
+          <span class="romina-eyebrow">Author &amp; Speaker</span>
+          <h2 id="romina-books-heading">Books</h2>
+        </header>
+
+        <!-- Book 1: FREEDOM -->
+        <article class="romina-book-row">
+          <div class="romina-book-media">
+            <button
+              type="button"
+              class="romina-book-trigger"
+              data-open-book="freedom"
+              aria-label="Read preview of FREEDOM by Romina Nabhen"
+            >
+              <span class="romina-book-frame">
+                <img
+                  src="/images/books/freedom-cover.jpg"
+                  alt="FREEDOM: Reinvention, Lifestyle, and Living on Your Own Terms by Romina Nabhen"
+                  loading="lazy"
+                >
+                <span class="romina-book-badge">Read Preview</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="romina-book-copy">
+            <h3 class="romina-book-title">Freedom</h3>
+            <p class="romina-book-sub">Reinvention, Lifestyle, and Living on Your Own Terms</p>
+            <p class="romina-book-author">Romina Nabhen</p>
+
+            <blockquote class="romina-book-quote">
+              &ldquo;Freedom, to me, is being able to do what I want, when I want, with whom I want.&rdquo;
+              <span>It sounds simple. Building it has taken years.</span>
+            </blockquote>
+
+            <p>
+              A practical guide for women navigating change. Through personal stories, original artwork
+              created and produced by RCN Curated Luxury, and reflections on work, money, relationships,
+              and style, Romina invites readers to consider what they want from their next chapter and
+              what they can do to begin it.
+            </p>
+
+            <ul class="romina-book-pillars" aria-label="Core themes">
+              <li>Wellness</li>
+              <li>Emotional Strength</li>
+              <li>Financial Independence</li>
+              <li>A Strong Mind</li>
+            </ul>
+
+            <div class="romina-book-actions">
+              <button type="button" class="romina-cta" data-open-book="freedom">
+                Look Inside
+              </button>
+              <a
+                href="https://www.amazon.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="romina-cta romina-cta--solid"
+              >
+                Buy on Amazon &rarr;
+              </a>
+            </div>
+
+            <p class="romina-book-formats">Hardcover &middot; Paperback &middot; Kindle</p>
+          </div>
+        </article>
+
+        <!-- Summarized Speaking & Press Strip -->
+        <aside class="romina-speaking-bar" aria-label="Speaking and press inquiries">
+          <div class="romina-speaking-copy">
+            <span class="romina-eyebrow">Speaking &amp; Author Events</span>
+            <p>
+              Bring <strong>FREEDOM</strong> to your audience. Romina is available for
+              <strong>Keynotes</strong>, <strong>Fireside Chats &amp; Panels</strong>, and
+              <strong>Author Talks &amp; Book Signings</strong>.
+            </p>
+          </div>
+          <div class="romina-speaking-links">
+            <a href="mailto:Romina@rcncuratedluxury.org?subject=Speaking%20%26%20Author%20Events%20%E2%80%94%20MIAMIX">
+              Bookings: Romina@rcncuratedluxury.org &rarr;
+            </a>
+            <a href="mailto:aida@aidaphillipspr.com?subject=Press%20Inquiry%20%E2%80%94%20FREEDOM%20by%20Romina%20Nabhen">
+              Press: aida@aidaphillipspr.com &rarr;
+            </a>
+          </div>
+        </aside>
+
       </div>
+    </section>
+  </main>
 
-      <!-- Book Copy, Pillars & CTAs -->
-      <div class="mx-book-info-col">
-        <h3 class="mx-book-name">FREEDOM</h3>
-        <p class="mx-book-subtitle">Reinvention, Lifestyle, and Living on Your Own Terms</p>
-        <p class="mx-book-author">Romina Nabhen</p>
+  <!-- INTERACTIVE PREVIEW MODAL (Outside <main>) -->
+  <div
+    id="romina-book-modal"
+    class="romina-book-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="romina-modal-title"
+    hidden
+  >
+    <div class="romina-book-modal__backdrop" data-close-book></div>
 
-        <blockquote class="mx-book-quote">
-          &ldquo;Freedom, to me, is being able to do what I want, when I want, with whom I want.&rdquo;
-          <span>It sounds simple. Building it has taken years.</span>
-        </blockquote>
-
-        <p class="mx-book-desc">
-          A practical, deeply personal guide for women navigating change. Through candid stories,
-          original artwork produced by RCN Curated Luxury, and reflections on work, money,
-          relationships, and personal style, Romina invites readers to define what they want from
-          their next chapter—and take the first step on their own terms.
-        </p>
-
-        <!-- Summarized 4 Pillars -->
-        <ul class="mx-book-pillars" aria-label="Core themes">
-          <li>Wellness</li>
-          <li>Emotional Strength</li>
-          <li>Financial Independence</li>
-          <li>A Strong Mind</li>
-        </ul>
-
-        <!-- Primary Action Buttons -->
-        <div class="mx-book-actions">
-          <button
-            type="button"
-            class="mx-btn mx-btn-outline"
-            data-open-book="freedom"
-          >
-            Look inside
-          </button>
+    <div class="romina-book-modal__dialog">
+      <header class="romina-book-modal__top">
+        <div>
+          <span class="rn-label">Book Preview</span>
+          <h3 id="romina-modal-title" class="romina-book-modal__title">FREEDOM — Romina Nabhen</h3>
+        </div>
+        <div class="romina-book-modal__actions">
           <a
+            id="romina-modal-buy"
             href="https://www.amazon.com/"
             target="_blank"
             rel="noopener noreferrer"
-            class="mx-btn mx-btn-primary"
+            class="romina-cta romina-cta--solid"
           >
             Buy on Amazon
           </a>
+          <button type="button" class="romina-book-modal__close" data-close-book aria-label="Close preview">
+            &times;
+          </button>
         </div>
+      </header>
 
-        <p class="mx-book-formats">
-          Available in Hardcover, Paperback &amp; Kindle
-        </p>
-      </div>
-    </article>
-
-    <!--
-      OPTIONAL SECOND BOOK SLOT:
-      Duplicate <article class="mx-book-row">...</article> right here for additional
-      titles or editions (e.g., Spanish edition or The Book of Rockstar Leaders).
-      The top border divider renders automatically between rows.
-    -->
-
-    <!-- Concise Speaking & Press Strip (Distilled from Media Kit) -->
-    <aside class="mx-speaking-strip" aria-label="Speaking and press inquiries">
-      <div class="mx-speaking-copy">
-        <span class="mx-speaking-label">Bring FREEDOM to Your Audience</span>
-        <p>
-          Romina is available for <strong>Keynotes</strong>, <strong>Fireside Chats &amp; Panels</strong>,
-          and <strong>Author Talks &amp; Book Signings</strong> for conferences, leadership networks,
-          and private gatherings.
-        </p>
-      </div>
-      <div class="mx-speaking-links">
-        <a href="mailto:Romina@rcncuratedluxury.org?subject=Speaking%20%26%20Author%20Event%20Inquiry%20%E2%80%94%20MIAMIX" class="mx-speaking-link">
-          <span>Speaking &amp; Events</span>
-          <strong>Romina@rcncuratedluxury.org &rarr;</strong>
-        </a>
-        <a href="mailto:aida@aidaphillipspr.com?subject=Press%20Inquiry%3A%20FREEDOM%20by%20Romina%20Nabhen" class="mx-speaking-link">
-          <span>Press Inquiries · Aida Phillips</span>
-          <strong>aida@aidaphillipspr.com &rarr;</strong>
-        </a>
-      </div>
-    </aside>
-
-  </div>
-</section>
-
-<!-- ============================================================
-     INTERACTIVE "LOOK INSIDE" BOOK PREVIEW MODAL
-     ============================================================ -->
-<div
-  id="mx-book-modal"
-  class="mx-book-modal"
-  role="dialog"
-  aria-modal="true"
-  aria-labelledby="mx-modal-book-title"
-  hidden
->
-  <div class="mx-book-modal-backdrop" data-close-modal></div>
-
-  <div class="mx-book-modal-dialog">
-    <!-- Top Bar -->
-    <header class="mx-book-modal-bar">
-      <div>
-        <span class="mx-modal-kicker">Book Preview</span>
-        <h4 id="mx-modal-book-title" class="mx-modal-title">FREEDOM — Romina Nabhen</h4>
-      </div>
-      <div class="mx-modal-bar-actions">
-        <a
-          id="mx-modal-buy-link"
-          href="https://www.amazon.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="mx-modal-buy-btn"
-        >
-          Buy on Amazon
-        </a>
-        <button
-          type="button"
-          class="mx-modal-close"
-          data-close-modal
-          aria-label="Close book preview"
-        >
-          &times;
-        </button>
-      </div>
-    </header>
-
-    <!-- Interactive Page Stage -->
-    <div class="mx-book-stage">
-      <button
-        type="button"
-        class="mx-page-nav mx-page-prev"
-        id="mx-page-prev"
-        aria-label="Previous preview page"
-      >
-        &#8592;
-      </button>
-
-      <div class="mx-book-sheet-wrap">
-        <div id="mx-book-sheet" class="mx-book-sheet" aria-live="polite">
-          <!-- Populated dynamically by JS -->
-        </div>
+      <div class="romina-book-modal__stage">
+        <button type="button" class="romina-page-btn" id="romina-prev-page" aria-label="Previous page">&#8249;</button>
+        <div id="romina-book-sheet" class="romina-book-sheet" aria-live="polite"></div>
+        <button type="button" class="romina-page-btn" id="romina-next-page" aria-label="Next page">&#8250;</button>
       </div>
 
-      <button
-        type="button"
-        class="mx-page-nav mx-page-next"
-        id="mx-page-next"
-        aria-label="Next preview page"
-      >
-        &#8594;
-      </button>
+      <footer class="romina-book-modal__foot">
+        <span id="romina-page-count" class="romina-page-count">Page 1 of 4</span>
+        <div id="romina-page-dots" class="romina-page-dots"></div>
+      </footer>
     </div>
-
-    <!-- Bottom Pagination Dots & Counter -->
-    <footer class="mx-book-modal-footer">
-      <span id="mx-page-indicator" class="mx-page-indicator">Page 1 of 5</span>
-      <div id="mx-page-dots" class="mx-page-dots" role="tablist" aria-label="Preview pages"></div>
-    </footer>
   </div>
-</div>
 
-<style>
-  /* Scoped MIAMIX Dark-Luxury Book Styles */
-  .mx-books-section {
-    --mx-bg: #0b0b0e;
-    --mx-surface: #131319;
-    --mx-surface-2: #191922;
-    --mx-text: #f5f3ef;
-    --mx-muted: rgba(245, 243, 239, 0.72);
-    --mx-subtle: rgba(245, 243, 239, 0.48);
-    --mx-border: rgba(255, 255, 255, 0.12);
-    --mx-pink: #ff2d87;
-    --mx-pink-soft: rgba(255, 45, 135, 0.14);
-    --mx-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
-    --mx-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-
-    background: var(--mx-bg);
-    color: var(--mx-text);
-    padding: 5.5rem 1.5rem;
-    font-family: var(--mx-sans);
-  }
-
-  .mx-books-container {
-    max-width: 1120px;
-    margin: 0 auto;
-  }
-
-  /* Header + horizontal rule like Julio reference */
-  .mx-books-header {
-    padding-bottom: 1.5rem;
-    border-bottom: 1px solid var(--mx-border);
-    margin-bottom: 3.5rem;
-  }
-
-  .mx-books-eyebrow {
-    display: block;
-    font-size: 0.75rem;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: var(--mx-pink);
-    margin-bottom: 0.5rem;
-    font-weight: 600;
-  }
-
-  .mx-books-title {
-    font-family: var(--mx-serif);
-    font-size: clamp(2.1rem, 4vw, 3rem);
-    font-weight: 500;
-    margin: 0;
-    letter-spacing: -0.01em;
-    color: var(--mx-text);
-  }
-
-  /* Two-Column Book Row */
-  .mx-book-row {
-    display: grid;
-    grid-template-columns: 300px 1fr;
-    gap: 3.75rem;
-    align-items: start;
-    padding-bottom: 3.75rem;
-  }
-
-  .mx-book-row + .mx-book-row {
-    padding-top: 3.75rem;
-    border-top: 1px solid var(--mx-border);
-  }
-
-  /* Interactive Book Cover + Offset Shadow Frame */
-  .mx-book-cover-trigger {
-    appearance: none;
-    background: none;
-    border: 0;
-    padding: 0;
-    width: 100%;
-    cursor: pointer;
-    text-align: left;
-    display: block;
-  }
-
-  .mx-book-cover-frame {
-    position: relative;
-    display: block;
-    aspect-ratio: 2 / 3;
-    background: var(--mx-surface);
-    box-shadow:
-      14px 16px 0 rgba(255, 45, 135, 0.16),
-      0 22px 48px rgba(0, 0, 0, 0.65);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    overflow: hidden;
-    transition: transform 0.35s ease, box-shadow 0.35s ease;
-  }
-
-  .mx-book-cover-trigger:hover .mx-book-cover-frame,
-  .mx-book-cover-trigger:focus-visible .mx-book-cover-frame {
-    transform: translate(-4px, -4px);
-    box-shadow:
-      18px 20px 0 rgba(255, 45, 135, 0.28),
-      0 28px 56px rgba(0, 0, 0, 0.8);
-  }
-
-  .mx-book-cover-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: transform 0.5s ease;
-  }
-
-  .mx-book-cover-trigger:hover .mx-book-cover-img {
-    transform: scale(1.025);
-  }
-
-  .mx-book-preview-badge {
-    position: absolute;
-    left: 50%;
-    bottom: 1.15rem;
-    transform: translateX(-50%);
-    background: rgba(11, 11, 14, 0.88);
-    backdrop-filter: blur(6px);
-    color: var(--mx-text);
-    border: 1px solid rgba(255, 255, 255, 0.24);
-    padding: 0.45rem 1rem;
-    font-size: 0.7rem;
-    font-weight: 600;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    white-space: nowrap;
-    transition: background 0.25s ease, border-color 0.25s ease;
-  }
-
-  .mx-book-cover-trigger:hover .mx-book-preview-badge {
-    background: var(--mx-pink);
-    border-color: var(--mx-pink);
-    color: #fff;
-  }
-
-  /* Book Details Column */
-  .mx-book-name {
-    font-family: var(--mx-serif);
-    font-size: clamp(1.85rem, 3vw, 2.45rem);
-    font-weight: 500;
-    margin: 0 0 0.3rem;
-    letter-spacing: 0.04em;
-  }
-
-  .mx-book-subtitle {
-    font-family: var(--mx-serif);
-    font-size: 1.15rem;
-    color: var(--mx-muted);
-    margin: 0 0 0.4rem;
-    font-weight: 400;
-  }
-
-  .mx-book-author {
-    font-family: var(--mx-serif);
-    font-style: italic;
-    font-size: 1.05rem;
-    color: var(--mx-subtle);
-    margin: 0 0 1.5rem;
-  }
-
-  .mx-book-quote {
-    margin: 0 0 1.35rem;
-    padding-left: 1.1rem;
-    border-left: 2px solid var(--mx-pink);
-    font-family: var(--mx-serif);
-    font-size: 1.15rem;
-    line-height: 1.55;
-    color: var(--mx-text);
-  }
-
-  .mx-book-quote span {
-    display: block;
-    margin-top: 0.3rem;
-    font-family: var(--mx-sans);
-    font-size: 0.9rem;
-    font-style: normal;
-    color: var(--mx-muted);
-  }
-
-  .mx-book-desc {
-    font-size: 1rem;
-    line-height: 1.75;
-    color: var(--mx-muted);
-    margin: 0 0 1.35rem;
-    max-width: 64ch;
-  }
-
-  /* 4 Core Pillars */
-  .mx-book-pillars {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 1.85rem;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.55rem;
-  }
-
-  .mx-book-pillars li {
-    font-size: 0.76rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    padding: 0.38rem 0.8rem;
-    background: var(--mx-surface);
-    border: 1px solid var(--mx-border);
-    color: var(--mx-muted);
-  }
-
-  /* Buttons (Julio layout + MIAMIX styling) */
-  .mx-book-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.9rem;
-    margin-bottom: 0.9rem;
-  }
-
-  .mx-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0.85rem 1.65rem;
-    font-size: 0.9rem;
-    font-weight: 500;
-    letter-spacing: 0.04em;
-    text-decoration: none;
-    cursor: pointer;
-    transition: all 0.25s ease;
-    font-family: var(--mx-sans);
-  }
-
-  .mx-btn-outline {
-    background: transparent;
-    color: var(--mx-text);
-    border: 1px solid rgba(255, 255, 255, 0.32);
-  }
-
-  .mx-btn-outline:hover {
-    border-color: var(--mx-pink);
-    color: #fff;
-    background: var(--mx-pink-soft);
-  }
-
-  .mx-btn-primary {
-    background: var(--mx-pink);
-    color: #fff;
-    border: 1px solid var(--mx-pink);
-  }
-
-  .mx-btn-primary:hover {
-    filter: brightness(1.1);
-    transform: translateY(-1px);
-  }
-
-  .mx-book-formats {
-    font-size: 0.82rem;
-    color: var(--mx-subtle);
-    margin: 0;
-  }
-
-  /* Compact Speaking & Press Strip */
-  .mx-speaking-strip {
-    margin-top: 1rem;
-    padding: 1.75rem 2rem;
-    background: linear-gradient(135deg, var(--mx-surface) 0%, var(--mx-surface-2) 100%);
-    border: 1px solid var(--mx-border);
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1.5rem;
-  }
-
-  .mx-speaking-copy {
-    max-width: 540px;
-  }
-
-  .mx-speaking-label {
-    display: block;
-    font-size: 0.72rem;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: var(--mx-pink);
-    font-weight: 600;
-    margin-bottom: 0.35rem;
-  }
-
-  .mx-speaking-copy p {
-    margin: 0;
-    font-size: 0.92rem;
-    line-height: 1.6;
-    color: var(--mx-muted);
-  }
-
-  .mx-speaking-copy strong {
-    color: var(--mx-text);
-    font-weight: 500;
-  }
-
-  .mx-speaking-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1.5rem;
-  }
-
-  .mx-speaking-link {
-    text-decoration: none;
-    display: flex;
-    flex-direction: column;
-    gap: 0.2rem;
-  }
-
-  .mx-speaking-link span {
-    font-size: 0.72rem;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: var(--mx-subtle);
-  }
-
-  .mx-speaking-link strong {
-    font-size: 0.88rem;
-    color: var(--mx-text);
-    font-weight: 500;
-    transition: color 0.2s ease;
-  }
-
-  .mx-speaking-link:hover strong {
-    color: var(--mx-pink);
-  }
-
-  /* ============================================================
-     MODAL STYLES (Interactive Page Reader)
-     ============================================================ */
-  .mx-book-modal[hidden] {
-    display: none !important;
-  }
-
-  .mx-book-modal {
-    position: fixed;
-    inset: 0;
-    z-index: 9999;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 1.25rem;
-    font-family: var(--mx-sans, sans-serif);
-  }
-
-  .mx-book-modal-backdrop {
-    position: absolute;
-    inset: 0;
-    background: rgba(5, 5, 8, 0.86);
-    backdrop-filter: blur(8px);
-  }
-
-  .mx-book-modal-dialog {
-    position: relative;
-    z-index: 1;
-    width: 100%;
-    max-width: 760px;
-    background: #121218;
-    border: 1px solid rgba(255, 255, 255, 0.14);
-    box-shadow: 0 30px 90px rgba(0, 0, 0, 0.85);
-    display: flex;
-    flex-direction: column;
-    max-height: 90vh;
-  }
-
-  .mx-book-modal-bar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 1rem 1.35rem;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  }
-
-  .mx-modal-kicker {
-    display: block;
-    font-size: 0.68rem;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: #ff2d87;
-  }
-
-  .mx-modal-title {
-    margin: 0.15rem 0 0;
-    font-size: 1rem;
-    font-weight: 500;
-    color: #f5f3ef;
-  }
-
-  .mx-modal-bar-actions {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-  }
-
-  .mx-modal-buy-btn {
-    background: #ff2d87;
-    color: #fff;
-    text-decoration: none;
-    font-size: 0.78rem;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    padding: 0.5rem 0.95rem;
-  }
-
-  .mx-modal-close {
-    background: transparent;
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    color: #f5f3ef;
-    width: 34px;
-    height: 34px;
-    font-size: 1.3rem;
-    line-height: 1;
-    cursor: pointer;
-  }
-
-  .mx-book-stage {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 1.5rem 1rem;
-    gap: 0.75rem;
-    overflow-y: auto;
-  }
-
-  .mx-book-sheet-wrap {
-    flex: 1;
-    display: flex;
-    justify-content: center;
-  }
-
-  /* Editorial Paper Sheet inside Preview */
-  .mx-book-sheet {
-    width: 100%;
-    max-width: 520px;
-    min-height: 440px;
-    background: #faf8f4;
-    color: #18171c;
-    padding: 2.75rem 2.5rem;
-    box-shadow:
-      inset 14px 0 24px rgba(0, 0, 0, 0.06),
-      0 16px 40px rgba(0, 0, 0, 0.5);
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    transition: opacity 0.2s ease, transform 0.2s ease;
-  }
-
-  .mx-book-sheet.is-image-page {
-    padding: 0;
-    background: transparent;
-    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
-  }
-
-  .mx-sheet-img {
-    width: 100%;
-    height: auto;
-    max-height: 62vh;
-    object-fit: contain;
-    display: block;
-    margin: 0 auto;
-  }
-
-  .mx-sheet-header {
-    font-size: 0.68rem;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: #8a847c;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
-    padding-bottom: 0.6rem;
-    margin-bottom: 1.5rem;
-  }
-
-  .mx-sheet-title {
-    font-family: "Playfair Display", Georgia, serif;
-    font-size: 1.65rem;
-    font-weight: 500;
-    margin: 0 0 1rem;
-    color: #121115;
-  }
-
-  .mx-sheet-body p {
-    font-family: Georgia, serif;
-    font-size: 1rem;
-    line-height: 1.75;
-    color: #2d2b32;
-    margin: 0 0 1rem;
-  }
-
-  .mx-sheet-pillars-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-    margin-top: 0.75rem;
-  }
-
-  .mx-sheet-pillar-card {
-    padding: 0.85rem;
-    background: #f1ede6;
-    border-left: 2px solid #18171c;
-  }
-
-  .mx-sheet-pillar-card strong {
-    display: block;
-    font-size: 0.85rem;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    margin-bottom: 0.25rem;
-  }
-
-  .mx-sheet-pillar-card span {
-    font-size: 0.84rem;
-    line-height: 1.45;
-    color: #434049;
-    display: block;
-  }
-
-  .mx-sheet-folio {
-    margin-top: 1.75rem;
-    text-align: center;
-    font-size: 0.75rem;
-    color: #8a847c;
-    letter-spacing: 0.14em;
-  }
-
-  .mx-page-nav {
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    color: #f5f3ef;
-    width: 44px;
-    height: 44px;
-    font-size: 1.1rem;
-    cursor: pointer;
-    flex-shrink: 0;
-    transition: background 0.2s ease, border-color 0.2s ease;
-  }
-
-  .mx-page-nav:hover:not(:disabled) {
-    background: #ff2d87;
-    border-color: #ff2d87;
-  }
-
-  .mx-page-nav:disabled {
-    opacity: 0.28;
-    cursor: not-allowed;
-  }
-
-  .mx-book-modal-footer {
-    padding: 0.9rem 1.35rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-
-  .mx-page-indicator {
-    font-size: 0.78rem;
-    color: rgba(245, 243, 239, 0.65);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-  }
-
-  .mx-page-dots {
-    display: flex;
-    gap: 0.45rem;
-  }
-
-  .mx-page-dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    border: 0;
-    padding: 0;
-    background: rgba(255, 255, 255, 0.24);
-    cursor: pointer;
-  }
-
-  .mx-page-dot.is-active {
-    background: #ff2d87;
-    transform: scale(1.2);
-  }
-
-  /* Responsive */
-  @media (max-width: 820px) {
-    .mx-book-row {
-      grid-template-columns: 1fr;
-      gap: 2.25rem;
-    }
-
-    .mx-book-cover-col {
-      max-width: 260px;
-    }
-
-    .mx-book-sheet {
-      padding: 1.85rem 1.4rem;
-      min-height: 380px;
-    }
-
-    .mx-sheet-pillars-grid {
-      grid-template-columns: 1fr;
-    }
-  }
-</style>
-
-<script>
-  (function () {
-    /*
-     * Book Preview Registry
-     * Tip: Replace any page object with `{ image: "/images/books/page-01.jpg", alt: "Page 1" }`
-     * whenever you want to display scanned interior book pages or Romina's sketch spreads.
-     */
-    const ROMINA_BOOKS = {
-      freedom: {
-        title: "FREEDOM — Romina Nabhen",
-        buyUrl: "https://www.amazon.com/",
-        pages: [
-          {
-            runningHead: "FREEDOM · Romina Nabhen",
-            heading: "Reinvention, Lifestyle, and Living on Your Own Terms",
-            html:
-              "<p><em>Dedicated to the women choosing who they become next.</em></p>" +
-              "<p>&ldquo;Freedom, to me, is being able to do what I want, when I want, with whom I want.&rdquo;</p>" +
-              "<p>It sounds simple. Building it has taken years.</p>",
-            folio: "I"
-          },
-          {
-            runningHead: "Author’s Note",
-            heading: "Beginning Your Next Chapter",
-            html:
-              "<p>Every season of change asks a quiet but urgent question: what still feels like you, and what are you ready to leave behind?</p>" +
-              "<p>Through personal stories and practical reflections on work, money, relationships, and style, <em>FREEDOM</em> invites you to clarify what you want from your next chapter—and take a first step before you have every answer.</p>",
-            folio: "1"
-          },
-          {
-            runningHead: "Inside the Book",
-            heading: "Four Pillars of Living on Your Own Terms",
-            html:
-              '<div class="mx-sheet-pillars-grid">' +
-                '<div class="mx-sheet-pillar-card"><strong>Wellness</strong><span>Build everyday habits that protect your energy and well-being.</span></div>' +
-                '<div class="mx-sheet-pillar-card"><strong>Emotional Strength</strong><span>Set clear boundaries and recognize what supports you through change.</span></div>' +
-                '<div class="mx-sheet-pillar-card"><strong>Financial Independence</strong><span>Understand how money shapes the choices available to you.</span></div>' +
-                '<div class="mx-sheet-pillar-card"><strong>A Strong Mind</strong><span>Make intentional decisions even when the next step feels uncertain.</span></div>' +
-              "</div>",
-            folio: "2"
-          },
-          {
-            runningHead: "Style & Identity",
-            heading: "Curating the Life Around You",
-            html:
-              "<p>Drawing on nearly three decades in luxury fashion, beauty, and editorial storytelling, Romina brings reinvention into everyday life—from building a wardrobe that fits who you are becoming to designing routines that honor your time and confidence.</p>" +
-              "<p><em>Featuring original artwork created and produced by Romina Nabhen | RCN Curated Luxury.</em></p>",
-            folio: "3"
-          },
-          {
-            runningHead: "Continue Reading",
-            heading: "Order Your Copy of FREEDOM",
-            html:
-              "<p>Available now in <strong>Hardcover</strong>, <strong>Paperback</strong>, and <strong>Kindle</strong> editions on Amazon.</p>" +
-              "<p>For book clubs, private gatherings, author signings, or keynote bookings, contact <strong>Romina@rcncuratedluxury.org</strong>.</p>",
-            folio: "4"
-          }
-        ]
-      }
-    };
-
-    const modal = document.getElementById("mx-book-modal");
-    const modalTitle = document.getElementById("mx-modal-book-title");
-    const modalBuyLink = document.getElementById("mx-modal-buy-link");
-    const sheet = document.getElementById("mx-book-sheet");
-    const prevBtn = document.getElementById("mx-page-prev");
-    const nextBtn = document.getElementById("mx-page-next");
-    const indicator = document.getElementById("mx-page-indicator");
-    const dotsWrap = document.getElementById("mx-page-dots");
-
-    let activeBook = null;
-    let pageIndex = 0;
-    let lastTrigger = null;
-
-    function renderPage() {
-      if (!activeBook) return;
-      const total = activeBook.pages.length;
-      const page = activeBook.pages[pageIndex];
-
-      if (page.image) {
-        sheet.classList.add("is-image-page");
-        sheet.innerHTML =
-          '<img src="' + page.image + '" alt="' + (page.alt || activeBook.title) + '" class="mx-sheet-img" />';
-      } else {
-        sheet.classList.remove("is-image-page");
-        sheet.innerHTML =
-          "<div>" +
-            '<div class="mx-sheet-header">' + (page.runningHead || "") + "</div>" +
-            '<h5 class="mx-sheet-title">' + (page.heading || "") + "</h5>" +
-            '<div class="mx-sheet-body">' + (page.html || "") + "</div>" +
-          "</div>" +
-          '<div class="mx-sheet-folio">' + (page.folio || pageIndex + 1) + "</div>";
-      }
-
-      prevBtn.disabled = pageIndex === 0;
-      nextBtn.disabled = pageIndex === total - 1;
-      indicator.textContent = "Preview " + (pageIndex + 1) + " of " + total;
-
-      dotsWrap.innerHTML = "";
-      for (let i = 0; i < total; i++) {
-        const dot = document.createElement("button");
-        dot.type = "button";
-        dot.className = "mx-page-dot" + (i === pageIndex ? " is-active" : "");
-        dot.setAttribute("aria-label", "Go to preview page " + (i + 1));
-        dot.addEventListener("click", function () {
-          pageIndex = i;
-          renderPage();
+  <script>
+    (function () {
+      /*
+       * Swap or add `{ image: "/images/books/freedom-page-1.jpg", alt: "Preview page 1" }`
+       * inside `pages` anytime you want actual scanned spreads or Romina's sketch pages.
+       */
+      var BOOKS = {
+        freedom: {
+          title: "FREEDOM — Romina Nabhen",
+          buyUrl: "https://www.amazon.com/",
+          pages: [
+            {
+              kicker: "FREEDOM · Romina Nabhen",
+              heading: "Living on Your Own Terms",
+              body:
+                "<p><em>&ldquo;Freedom, to me, is being able to do what I want, when I want, with whom I want.&rdquo;</em></p>" +
+                "<p>It sounds simple. Building it has taken years.</p>",
+              folio: "I"
+            },
+            {
+              kicker: "About the Book",
+              heading: "Beginning Your Next Chapter",
+              body:
+                "<p>A practical guide for women navigating change—exploring wellness, financial independence, emotional strength, and what it means to live on your own terms.</p>" +
+                "<p>Through personal stories and reflections on work, money, relationships, and style, Romina invites you to decide what you want next and take a first step before you have every answer.</p>",
+              folio: "01"
+            },
+            {
+              kicker: "Inside FREEDOM",
+              heading: "Four Foundations",
+              body:
+                "<p><strong>Wellness</strong> — Build habits that support your energy and well-being.</p>" +
+                "<p><strong>Emotional Strength</strong> — Set boundaries and recognize what supports you through change.</p>" +
+                "<p><strong>Financial Independence</strong> — Consider how money shapes the choices available to you.</p>" +
+                "<p><strong>A Strong Mind</strong> — Make intentional decisions when the next step feels uncertain.</p>",
+              folio: "02"
+            },
+            {
+              kicker: "Style & Reinvention",
+              heading: "Curating What Still Feels Like You",
+              body:
+                "<p>Drawing on nearly thirty years across fashion, beauty, and editorial storytelling, Romina brings reinvention into daily life—paired with original illustrations created and produced by RCN Curated Luxury.</p>",
+              folio: "03"
+            }
+          ]
+        }
+      };
+
+      var modal = document.getElementById("romina-book-modal");
+      if (!modal) return;
+
+      var titleEl = document.getElementById("romina-modal-title");
+      var buyEl = document.getElementById("romina-modal-buy");
+      var sheetEl = document.getElementById("romina-book-sheet");
+      var prevBtn = document.getElementById("romina-prev-page");
+      var nextBtn = document.getElementById("romina-next-page");
+      var countEl = document.getElementById("romina-page-count");
+      var dotsEl = document.getElementById("romina-page-dots");
+
+      var active = null;
+      var index = 0;
+      var opener = null;
+
+      function render() {
+        var total = active.pages.length;
+        var p = active.pages[index];
+
+        if (p.image) {
+          sheetEl.classList.add("is-image");
+          sheetEl.innerHTML = '<img src="' + p.image + '" alt="' + (p.alt || active.title) + '">';
+        } else {
+          sheetEl.classList.remove("is-image");
+          sheetEl.innerHTML =
+            "<div>" +
+              '<div class="romina-sheet-kicker">' + (p.kicker || "") + "</div>" +
+              "<h4>" + (p.heading || "") + "</h4>" +
+              (p.body || "") +
+            "</div>" +
+            '<div class="romina-sheet-folio">' + (p.folio || index + 1) + "</div>";
+        }
+
+        prevBtn.disabled = index === 0;
+        nextBtn.disabled = index === total - 1;
+        countEl.textContent = "Page " + (index + 1) + " of " + total;
+
+        dotsEl.innerHTML = "";
+        active.pages.forEach(function (_, i) {
+          var dot = document.createElement("button");
+          dot.type = "button";
+          dot.className = "romina-page-dot" + (i === index ? " is-active" : "");
+          dot.setAttribute("aria-label", "Preview page " + (i + 1));
+          dot.addEventListener("click", function () {
+            index = i;
+            render();
+          });
+          dotsEl.appendChild(dot);
         });
-        dotsWrap.appendChild(dot);
       }
-    }
 
-    function openBook(bookKey, triggerEl) {
-      const book = ROMINA_BOOKS[bookKey];
-      if (!book) return;
-      activeBook = book;
-      pageIndex = 0;
-      lastTrigger = triggerEl || null;
+      function close() {
+        modal.hidden = true;
+        document.body.style.overflow = "";
+        if (opener) opener.focus();
+      }
 
-      modalTitle.textContent = book.title;
-      modalBuyLink.href = book.buyUrl;
-      renderPage();
-
-      modal.hidden = false;
-      document.body.style.overflow = "hidden";
-      modal.querySelector(".mx-modal-close").focus();
-    }
-
-    function closeModal() {
-      modal.hidden = true;
-      document.body.style.overflow = "";
-      if (lastTrigger) lastTrigger.focus();
-    }
-
-    document.querySelectorAll("[data-open-book]").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        openBook(btn.getAttribute("data-open-book"), btn);
+      document.querySelectorAll("[data-open-book]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var book = BOOKS[btn.getAttribute("data-open-book")];
+          if (!book) return;
+          active = book;
+          index = 0;
+          opener = btn;
+          titleEl.textContent = book.title;
+          buyEl.href = book.buyUrl;
+          render();
+          modal.hidden = false;
+          document.body.style.overflow = "hidden";
+        });
       });
-    });
 
-    modal.querySelectorAll("[data-close-modal]").forEach(function (el) {
-      el.addEventListener("click", closeModal);
-    });
+      modal.querySelectorAll("[data-close-book]").forEach(function (el) {
+        el.addEventListener("click", close);
+      });
 
-    prevBtn.addEventListener("click", function () {
-      if (pageIndex > 0) {
-        pageIndex--;
-        renderPage();
-      }
-    });
+      prevBtn.addEventListener("click", function () {
+        if (index > 0) { index--; render(); }
+      });
 
-    nextBtn.addEventListener("click", function () {
-      if (activeBook && pageIndex < activeBook.pages.length - 1) {
-        pageIndex++;
-        renderPage();
-      }
-    });
+      nextBtn.addEventListener("click", function () {
+        if (active && index < active.pages.length - 1) { index++; render(); }
+      });
 
-    document.addEventListener("keydown", function (e) {
-      if (modal.hidden) return;
-      if (e.key === "Escape") closeModal();
-      if (e.key === "ArrowLeft" && pageIndex > 0) {
-        pageIndex--;
-        renderPage();
-      }
-      if (e.key === "ArrowRight" && activeBook && pageIndex < activeBook.pages.length - 1) {
-        pageIndex++;
-        renderPage();
-      }
-    });
-  })();
-</script>
+      document.addEventListener("keydown", function (e) {
+        if (modal.hidden) return;
+        if (e.key === "Escape") close();
+        if (e.key === "ArrowLeft" && index > 0) { index--; render(); }
+        if (e.key === "ArrowRight" && active && index < active.pages.length - 1) { index++; render(); }
+      });
+    })();
+  </script>
 
   {% include footer.html %}
 
