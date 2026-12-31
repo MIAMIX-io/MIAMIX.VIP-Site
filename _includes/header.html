@@ -1,3 +1,16 @@
+<style>
+  @media (max-width: 900px) {
+    .site-header .main-nav .has-dropdown > .nav-trigger,
+    .site-header .main-nav .dropdown a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      min-height: 44px;
+    }
+    .site-header .main-nav .dropdown a { justify-content: flex-end; }
+  }
+</style>
 <header class="site-header">
   <div class="header-inner">
     <a class="logo" href="/"><img src="/images/MIAMIX-LandscapeHeader-BrandPinkV3-Transparent.png" alt="MIAMIX"></a>
@@ -35,4 +48,5 @@
     <button class="menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">MENU <span aria-hidden="true">&#9776;</span></button>
   </div>
 </header>
+<script src="/assets/js/nav.js?v=2" defer></script>
 <script src="/assets/js/faces.js?v=4" defer></script>

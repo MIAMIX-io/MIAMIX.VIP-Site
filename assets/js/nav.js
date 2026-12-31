@@ -57,7 +57,8 @@ document.addEventListener('DOMContentLoaded', () => {
   });
   document.addEventListener('focusin', event => {
     if (!nav.contains(event.target) && !btn.contains(event.target)) setMenu(false);
-    else if (active && !active.contains(event.target)) show(null);
+    // Keep the second trigger still between touch-down and click on narrow screens.
+    else if (!mobile.matches && active && !active.contains(event.target)) show(null);
   });
   document.addEventListener('keydown', event => {
     if (event.key !== 'Escape') return;
