@@ -1217,4 +1217,10 @@
   -webkit-line-clamp: 3;
   overflow: hidden;
 }
+.romina-page-dots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
 
