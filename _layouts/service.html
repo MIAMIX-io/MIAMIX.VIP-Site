@@ -14,10 +14,10 @@ layout: null
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&amp;display=swap">
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/services.css">
+  <link rel="stylesheet" href="/assets/css/inquiry.css">
 </head>
 <body id="top">
   {% include header.html %}
-  {% assign inquiry = page.title | url_encode | prepend: '/contact?service=' %}
   <main class="service-page">
     <section class="service-intro">
       <img src="{{ page.image }}" alt="{{ page.alt | escape }}" fetchpriority="high">
@@ -25,7 +25,7 @@ layout: null
         <a class="eyebrow" href="/#services">MIAMIX &nbsp; / &nbsp; Services</a>
         <h1>{{ page.title | replace_first: ' ', '<br>' }}</h1>
         <p>{{ page.intro | escape }}</p>
-        <a class="service-action" href="{{ inquiry }}">{{ page.cta }} <span aria-hidden="true">↗</span></a>
+        <a class="service-action" href="#request">{{ page.cta }} <span aria-hidden="true">↓</span></a>
       </div>
     </section>
     <div class="service-wrap">
@@ -48,10 +48,14 @@ layout: null
         </div>
         {{ content }}
       </section>
-      <section class="service-brief">
-        <h2>Start a project</h2>
-        <p>{{ page.brief | escape }}</p>
-        <a class="service-action" href="{{ inquiry }}">Contact MIAMIX <span aria-hidden="true">↗</span></a>
+      <section id="request" class="iq-section">
+        <div>
+          <span class="eyebrow">{{ page.title | escape }} &nbsp; / &nbsp; Inquiry</span>
+          <h2>Start a project</h2>
+          <p>{{ page.brief | escape }}</p>
+          <a class="iq-contact" href="mailto:info@miamix.io">info@miamix.io</a>
+        </div>
+        {% include inquiry.html service=page.title %}
       </section>
       <nav class="service-more" aria-label="Other services">
         <span class="eyebrow">More services</span>

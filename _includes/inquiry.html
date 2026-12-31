@@ -1,0 +1,89 @@
+<form class="mx-inquiry" id="request-form" data-service="{{ include.service | escape }}" action="https://script.google.com/macros/s/AKfycbwDp6296JSOiLzAXctG8ulREqRc6TfxZZOHxbLCTQztji-LzNoUNf3DwcYu0k03ITLsHA/exec" method="post">
+  <p class="iq-help">Fields marked <b>*</b> are required.</p>
+  <fieldset><legend>Contact details</legend><div class="iq-grid">
+<label class="iq-field " for="inquiry-full-name"><span>Full name <b aria-hidden="true">*</b></span><input type="text" id="inquiry-full-name" name="Full name" required autocomplete="name" maxlength="300"></label>
+<label class="iq-field " for="inquiry-email-address"><span>Email address <b aria-hidden="true">*</b></span><input type="email" id="inquiry-email-address" name="Email address" required autocomplete="email" maxlength="300"></label>
+<label class="iq-field " for="inquiry-phone-number"><span>Phone number{% if include.service == 'Events & Staffing' %} <b aria-hidden="true">*</b>{% endif %}</span><input type="tel" id="inquiry-phone-number" name="Phone number" {% if include.service == 'Events & Staffing' %}required {% endif %}autocomplete="tel" maxlength="300"></label>
+<label class="iq-field " for="inquiry-company-organization"><span>Company / organization</span><input type="text" id="inquiry-company-organization" name="Company / organization" autocomplete="organization" maxlength="300"></label>
+</div></fieldset>
+  {% case include.service %}
+  {% when 'Events & Staffing' %}
+  <fieldset><legend>Event details</legend><div class="iq-grid">
+<label class="iq-field " for="event_date"><span>Event date <b aria-hidden="true">*</b></span><input type="date" id="event_date" name="Event date" required></label>
+<label class="iq-field " for="inquiry-event-type"><span>Event type <b aria-hidden="true">*</b></span><select id="inquiry-event-type" name="Event type" required><option value="">Select…</option><option>Private party</option><option>Corporate event</option><option>Wedding</option><option>Brand activation</option><option>Cocktail reception</option><option>Gala / fundraiser</option><option>Festival / large-scale event</option><option>Other</option></select></label>
+<div class="iq-wide iq-grid" hidden data-when="Event type" data-value="Other"><label class="iq-field iq-wide" for="inquiry-describe-the-event"><span>Describe the event</span><input type="text" id="inquiry-describe-the-event" name="Describe the event"  maxlength="300"></label></div>
+<label class="iq-field " for="inquiry-venue-or-city"><span>Venue or city <b aria-hidden="true">*</b></span><input type="text" id="inquiry-venue-or-city" name="Venue or city" required placeholder="City is enough if undecided" maxlength="300"></label>
+<label class="iq-field " for="inquiry-estimated-guests"><span>Estimated guests <b aria-hidden="true">*</b></span><input type="number" id="inquiry-estimated-guests" name="Estimated guests" min="1" required inputmode="numeric"></label>
+<label class="iq-field " for="inquiry-start-time"><span>Start time</span><input type="time" id="inquiry-start-time" name="Start time" ></label>
+<label class="iq-field " for="inquiry-end-time"><span>End time</span><input type="time" id="inquiry-end-time" name="End time" ></label>
+<label class="iq-field " for="inquiry-service-style"><span>Service style</span><select id="inquiry-service-style" name="Service style" ><option value="">Select…</option><option>Cocktail reception</option><option>Seated / plated</option><option>Buffet</option><option>Family style</option><option>Bar service only</option><option>Mixed service</option><option>Please advise</option></select></label>
+<label class="iq-field " for="inquiry-estimated-budget-usd-"><span>Estimated budget (USD)</span><input type="text" id="inquiry-estimated-budget-usd-" name="Estimated budget (USD)" placeholder="A range is fine" maxlength="300"></label>
+</div></fieldset><fieldset><legend>Staffing & support</legend><div class="iq-grid">
+<p class="iq-wide iq-help">Select at least one option or ask us to recommend staffing. Leave quantities blank if you’re unsure.</p>
+<fieldset class="iq-wide"><legend>Services requested</legend><div class="iq-options"><label><input type="checkbox" name="Services requested" value="Waitstaff"><span>Waitstaff</span></label>
+<label><input type="checkbox" name="Services requested" value="Bartenders"><span>Bartenders</span></label>
+<label><input type="checkbox" name="Services requested" value="Barbacks"><span>Barbacks</span></label>
+<label><input type="checkbox" name="Services requested" value="Bussers"><span>Bussers</span></label>
+<label><input type="checkbox" name="Services requested" value="Event captains"><span>Event captains</span></label>
+<label><input type="checkbox" name="Services requested" value="Hosts / hostesses"><span>Hosts / hostesses</span></label>
+<label><input type="checkbox" name="Services requested" value="Setup &amp; breakdown"><span>Setup &amp; breakdown</span></label>
+<label><input type="checkbox" name="Services requested" value="Cocktail menu development"><span>Cocktail menu development</span></label>
+<label><input type="checkbox" name="Services requested" value="Beverage consulting"><span>Beverage consulting</span></label></div></fieldset>
+<label class="iq-wide iq-advice"><input type="checkbox" name="Staffing guidance" value="Please recommend staffing levels"><span>Please recommend how many staff I need</span></label>
+<div class="iq-wide iq-grid" data-counts hidden><div class="iq-wide iq-grid" hidden data-when="Services requested" data-value="Waitstaff"><label class="iq-field iq-wide" for="inquiry-waitstaff-count"><span>Waitstaff count</span><input type="number" id="inquiry-waitstaff-count" name="Waitstaff count" min="1" inputmode="numeric"></label></div><div class="iq-wide iq-grid" hidden data-when="Services requested" data-value="Bartenders"><label class="iq-field iq-wide" for="inquiry-bartenders-count"><span>Bartenders count</span><input type="number" id="inquiry-bartenders-count" name="Bartenders count" min="1" inputmode="numeric"></label></div><div class="iq-wide iq-grid" hidden data-when="Services requested" data-value="Barbacks"><label class="iq-field iq-wide" for="inquiry-barbacks-count"><span>Barbacks count</span><input type="number" id="inquiry-barbacks-count" name="Barbacks count" min="1" inputmode="numeric"></label></div><div class="iq-wide iq-grid" hidden data-when="Services requested" data-value="Bussers"><label class="iq-field iq-wide" for="inquiry-bussers-count"><span>Bussers count</span><input type="number" id="inquiry-bussers-count" name="Bussers count" min="1" inputmode="numeric"></label></div><div class="iq-wide iq-grid" hidden data-when="Services requested" data-value="Event captains"><label class="iq-field iq-wide" for="inquiry-event-captains-count"><span>Event captains count</span><input type="number" id="inquiry-event-captains-count" name="Event captains count" min="1" inputmode="numeric"></label></div><div class="iq-wide iq-grid" hidden data-when="Services requested" data-value="Hosts / hostesses"><label class="iq-field iq-wide" for="inquiry-hosts-hostesses-count"><span>Hosts / hostesses count</span><input type="number" id="inquiry-hosts-hostesses-count" name="Hosts / hostesses count" min="1" inputmode="numeric"></label></div></div>
+</div></fieldset>
+  {% when 'Video Design' %}
+  <fieldset><legend>Video project</legend><div class="iq-grid">
+<label class="iq-field " for="inquiry-project-type"><span>Project type <b aria-hidden="true">*</b></span><select id="inquiry-project-type" name="Project type" required><option value="">Select…</option><option>Brand film</option><option>Event coverage</option><option>Interview</option><option>Social video</option><option>Product launch</option><option>Other / undecided</option></select></label>
+<label class="iq-field " for="inquiry-production"><span>Production <b aria-hidden="true">*</b></span><select id="inquiry-production" name="Production" required><option value="">Select…</option><option>Filming and editing</option><option>Editing existing footage</option><option>Filming only</option><option>Please advise</option></select></label>
+<fieldset class="iq-wide"><legend>Video formats</legend><div class="iq-options"><label><input type="checkbox" name="Video formats" value="Vertical / social"><span>Vertical / social</span></label>
+<label><input type="checkbox" name="Video formats" value="Landscape / widescreen"><span>Landscape / widescreen</span></label>
+<label><input type="checkbox" name="Video formats" value="Square"><span>Square</span></label>
+<label><input type="checkbox" name="Video formats" value="Please advise"><span>Please advise</span></label></div></fieldset>
+<label class="iq-field " for="inquiry-desired-duration"><span>Desired duration</span><input type="text" id="inquiry-desired-duration" name="Desired duration" placeholder="For example, 30 seconds" maxlength="300"></label>
+<label class="iq-field " for="inquiry-delivery-deadline"><span>Delivery deadline</span><input type="date" id="inquiry-delivery-deadline" name="Delivery deadline" ></label>
+<div class="iq-wide iq-grid" data-except="Editing existing footage" data-when="Production"><label class="iq-field " for="inquiry-filming-location"><span>Filming location</span><input type="text" id="inquiry-filming-location" name="Filming location"  maxlength="300"></label><label class="iq-field " for="inquiry-production-date"><span>Production date</span><input type="date" id="inquiry-production-date" name="Production date" ></label></div>
+<div class="iq-wide iq-grid" hidden data-when="Production" data-value="Editing existing footage"><label class="iq-field iq-wide" for="inquiry-existing-footage"><span>Existing footage</span><input type="text" id="inquiry-existing-footage" name="Existing footage" placeholder="Length and file type" maxlength="300"></label></div>
+<label class="iq-field " for="inquiry-estimated-budget-usd-"><span>Estimated budget (USD)</span><input type="text" id="inquiry-estimated-budget-usd-" name="Estimated budget (USD)"  maxlength="300"></label>
+<label class="iq-field " for="inquiry-reference-link"><span>Reference link</span><input type="url" id="inquiry-reference-link" name="Reference link" placeholder="https://" maxlength="300"></label>
+</div></fieldset>
+  {% when 'Content Creation' %}
+  <fieldset><legend>Content plan</legend><div class="iq-grid">
+<label class="iq-field " for="inquiry-industry"><span>Industry <b aria-hidden="true">*</b></span><input type="text" id="inquiry-industry" name="Industry" required placeholder="For example, hospitality" maxlength="300"></label>
+<label class="iq-field " for="inquiry-social-handles"><span>Social handles</span><input type="text" id="inquiry-social-handles" name="Social handles"  maxlength="300"></label>
+<fieldset class="iq-wide"><legend>Content types</legend><div class="iq-options"><label><input type="checkbox" name="Content types" value="Photography"><span>Photography</span></label>
+<label><input type="checkbox" name="Content types" value="Short video"><span>Short video</span></label>
+<label><input type="checkbox" name="Content types" value="Copywriting"><span>Copywriting</span></label>
+<label><input type="checkbox" name="Content types" value="Editorial features"><span>Editorial features</span></label>
+<label><input type="checkbox" name="Content types" value="Social posts"><span>Social posts</span></label>
+<label><input type="checkbox" name="Content types" value="Please advise"><span>Please advise</span></label></div></fieldset>
+<fieldset class="iq-wide"><legend>Platforms</legend><div class="iq-options"><label><input type="checkbox" name="Platforms" value="Instagram"><span>Instagram</span></label>
+<label><input type="checkbox" name="Platforms" value="TikTok"><span>TikTok</span></label>
+<label><input type="checkbox" name="Platforms" value="YouTube"><span>YouTube</span></label>
+<label><input type="checkbox" name="Platforms" value="LinkedIn"><span>LinkedIn</span></label>
+<label><input type="checkbox" name="Platforms" value="Website"><span>Website</span></label>
+<label><input type="checkbox" name="Platforms" value="Other"><span>Other</span></label></div></fieldset>
+<label class="iq-field " for="inquiry-engagement"><span>Engagement <b aria-hidden="true">*</b></span><select id="inquiry-engagement" name="Engagement" required><option value="">Select…</option><option>One-time project</option><option>Monthly content</option><option>Please advise</option></select></label>
+<label class="iq-field " for="inquiry-target-launch-date"><span>Target launch date</span><input type="date" id="inquiry-target-launch-date" name="Target launch date" ></label>
+<div class="iq-wide iq-grid" hidden data-when="Engagement" data-value="Monthly content"><label class="iq-field iq-wide" for="inquiry-publishing-frequency"><span>Publishing frequency</span><input type="text" id="inquiry-publishing-frequency" name="Publishing frequency" placeholder="For example, 3 posts a week" maxlength="300"></label></div>
+<label class="iq-field " for="inquiry-estimated-budget-usd-"><span>Estimated budget (USD)</span><input type="text" id="inquiry-estimated-budget-usd-" name="Estimated budget (USD)" placeholder="Project or monthly" maxlength="300"></label>
+<label class="iq-field " for="inquiry-creative-reference"><span>Creative reference</span><input type="url" id="inquiry-creative-reference" name="Creative reference" placeholder="https://" maxlength="300"></label>
+</div></fieldset>
+  {% when 'Marketing Strategy' %}
+  <fieldset><legend>Campaign details</legend><div class="iq-grid">
+<label class="iq-field " for="inquiry-industry"><span>Industry <b aria-hidden="true">*</b></span><input type="text" id="inquiry-industry" name="Industry" required placeholder="For example, hospitality" maxlength="300"></label>
+<label class="iq-field " for="inquiry-website"><span>Website</span><input type="url" id="inquiry-website" name="Website" placeholder="https://" maxlength="300"></label>
+<label class="iq-field iq-wide" for="inquiry-target-audience"><span>Target audience <b aria-hidden="true">*</b></span><input type="text" id="inquiry-target-audience" name="Target audience" required maxlength="300"></label>
+<label class="iq-field " for="inquiry-primary-objective"><span>Primary objective <b aria-hidden="true">*</b></span><select id="inquiry-primary-objective" name="Primary objective" required><option value="">Select…</option><option>Build awareness</option><option>Generate inquiries</option><option>Drive bookings or sales</option><option>Launch a brand or product</option><option>Retain customers</option><option>Other / undecided</option></select></label>
+<label class="iq-field " for="inquiry-campaign-timeline"><span>Campaign timeline</span><input type="text" id="inquiry-campaign-timeline" name="Campaign timeline" placeholder="Target dates or duration" maxlength="300"></label>
+<label class="iq-field iq-wide" for="inquiry-current-marketing-efforts"><span>Current marketing efforts</span><textarea id="inquiry-current-marketing-efforts" name="Current marketing efforts" placeholder="Channels, campaigns and results so far" rows="4" maxlength="3000"></textarea></label>
+<label class="iq-field iq-wide" for="inquiry-marketing-budget-usd-"><span>Marketing budget (USD)</span><input type="text" id="inquiry-marketing-budget-usd-" name="Marketing budget (USD)" placeholder="Monthly or total" maxlength="300"></label>
+</div></fieldset>
+  {% endcase %}
+  <label class="iq-field " for="inquiry-additional-details"><span>Additional details</span><textarea id="inquiry-additional-details" name="Additional details" placeholder="Anything else we should know?" rows="4" maxlength="3000"></textarea></label>
+  <input type="text" name="website" class="iq-trap" autocomplete="off" aria-hidden="true" tabindex="-1">
+  <button type="submit" disabled>Submit request</button>
+  <p class="iq-status" role="status" aria-live="polite"></p>
+  <noscript>Please enable JavaScript or email <a href="mailto:info@miamix.io">info@miamix.io</a>.</noscript>
+</form>
+<script defer src="/assets/js/inquiry.js"></script>

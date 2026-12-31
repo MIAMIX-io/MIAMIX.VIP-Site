@@ -229,29 +229,10 @@ h1, h2, h3, a, p { overflow-wrap: break-word; }
   #about { padding-bottom: 360px; padding-top: 4.5rem; }
 }
 
-/* Form */
-.form-input {
-  -webkit-appearance: none; appearance: none; display: block;
-  width: 100%; min-width: 0; max-width: 100%; height: 52px; padding: 0 16px; box-sizing: border-box;
-  background: #0a0a0a; border: 1px solid var(--border); border-radius: 0; color: #fff;
-  font-family: 'transat', 'Jost', sans-serif; font-size: 16px; font-weight: 400;
-  transition: border-color .2s, background .2s;
-}
-textarea.form-input { height: auto; padding: 14px 16px; resize: vertical; }
-.form-input:focus { outline: none; border-color: var(--magenta); background: #000; }
-.form-input::placeholder { color: #aaa; font-weight: 300; opacity: 1; }
-input[type="date"].form-input { line-height: normal; color-scheme: dark; }
-input[type="date"].form-input::-webkit-date-and-time-value { text-align: left; min-height: 1.2em; }
-input[type="date"].form-input::-webkit-datetime-edit { padding: 0; }
-input[type="date"].form-input::-webkit-calendar-picker-indicator { cursor: pointer; }
-
 .band { padding: clamp(56px, 8vw, 96px) 0; border-bottom: 1px solid #333; }
 .band-inner { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
 @media (max-width: 767px) { .band-inner { padding: 0 20px; } }
 
-.count-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.count-row label, .request-schedule label { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
-.count-row span, .request-schedule span { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #aaa; }
 .contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
 .work-band { background: #111; border-bottom: 1px solid #333; padding: clamp(40px, 6vw, 72px) 0; }
 .work-band .band-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
@@ -336,6 +317,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
 </style>
+<link rel="stylesheet" href="/assets/css/inquiry.css">
 </head>
 
 <body class="font-light text-base">
@@ -489,30 +471,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     <div id="request" class="lg:col-span-7 min-w-0">
       <p class="kicker text-sm mb-2">Request Form</p>
       <h2 class="text-2xl md:text-3xl font-normal uppercase tracking-widest mb-8">Tell us more</h2>
-      <form id="request-form" class="space-y-4">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <input type="text" id="r-name" class="form-input" placeholder="FULL NAME" autocomplete="name" required>
-          <input type="email" id="r-email" class="form-input" placeholder="EMAIL ADDRESS" autocomplete="email" required>
-        </div>
-        <div class="request-schedule grid grid-cols-1 md:grid-cols-2 gap-4">
-          <label for="r-phone"><span>Phone number (optional)</span>
-            <input type="tel" id="r-phone" class="form-input" autocomplete="tel">
-          </label>
-          <label for="event_date"><span>Event date</span>
-            <input type="date" id="event_date" class="form-input" required>
-          </label>
-        </div>
-        <input type="text" id="r-location" class="form-input" placeholder="EVENT TYPE &amp; LOCATION" required>
-        <div class="count-row">
-          <label><span>Guests</span><input type="number" id="r-guests" class="form-input" placeholder="0" min="1" inputmode="numeric"></label>
-          <label><span>Waitstaff</span><input type="number" id="r-waitstaff" class="form-input" placeholder="0" min="0" inputmode="numeric"></label>
-          <label><span>Bartenders</span><input type="number" id="r-bartenders" class="form-input" placeholder="0" min="0" inputmode="numeric"></label>
-        </div>
-        <textarea id="r-details" class="form-input" rows="4" placeholder="ADDITIONAL DETAILS (OPTIONAL)"></textarea>
-        <input type="text" id="r-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
-        <button type="submit" id="r-submit" class="brand-button w-full px-8 py-4 text-sm uppercase tracking-widest font-medium mt-2">Submit Request</button>
-        <p id="form-status" role="status" aria-live="polite" class="text-center text-sm text-brand-secondary tracking-widest uppercase mt-3 min-h-[1.25rem]"></p>
-      </form>
+      {% include inquiry.html service="Events & Staffing" %}
     </div>
   </div>
 
@@ -526,79 +485,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 <script>
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-/* Request form */
-const eventDate = document.getElementById('event_date');
-const now = new Date();
-eventDate.min = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'), String(now.getDate()).padStart(2, '0')].join('-');
-
-/* Request form -> Google Sheet (Apps Script), with email fallback */
-const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyfEC_AxQz_3cA2zsGEIjB0ABBA1iS-BE2qXGUK90iJIO4M_9GTNBetYDN_o2R_ONGKIA/exec';
-const form = document.getElementById('request-form');
-const statusEl = document.getElementById('form-status');
-const submitBtn = document.getElementById('r-submit');
-const val = (id) => document.getElementById(id).value.trim();
-
-function mailtoFallback(d) {
-  const nv = (x) => x || 'Not provided';
-  const subject = encodeURIComponent(`MIAMIX Events Staffing Request - ${nv(d.name)}`);
-  const body = encodeURIComponent(
-`Hello MIAMIX Events,
-
-I am requesting staffing for an upcoming event.
-
-CLIENT DETAILS
-Name: ${nv(d.name)}
-Email: ${nv(d.email)}
-Phone: ${nv(d.phone)}
-
-EVENT DETAILS
-Date: ${nv(d.eventDate)}
-Type / Location: ${nv(d.location)}
-Estimated Guests: ${nv(d.guests)}
-
-STAFFING REQUIREMENTS
-Waitstaff: ${nv(d.waitstaff)}
-Bartenders: ${nv(d.bartenders)}
-
-ADDITIONAL DETAILS
-${nv(d.details)}
-
-Thank you.`);
-  window.location.href = `mailto:info@miamix.io?subject=${subject}&body=${body}`;
-}
-
-form.addEventListener('submit', async (e) => {
-  e.preventDefault();
-  const d = {
-    name: val('r-name'), email: val('r-email'), phone: val('r-phone'),
-    eventDate: val('event_date'), location: val('r-location'), guests: val('r-guests'),
-    waitstaff: val('r-waitstaff'), bartenders: val('r-bartenders'), details: val('r-details'),
-    website: val('r-website')
-  };
-  if (!SHEET_ENDPOINT) return mailtoFallback(d);
-
-  submitBtn.disabled = true; submitBtn.style.opacity = '.6';
-  statusEl.style.color = ''; statusEl.textContent = 'Sending...';
-  try {
-    // text/plain avoids a CORS preflight, which Apps Script does not answer.
-    // NOTE: no-cors makes the response unreadable, so success here means "the request left
-    // the browser", not "the sheet saved it". Network failures still reach the catch below.
-    await fetch(SHEET_ENDPOINT, {
-      method: 'POST', mode: 'no-cors',
-      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      body: JSON.stringify(d)
-    });
-    form.reset();
-    statusEl.style.color = '#E12BC0';
-    statusEl.textContent = 'Thank you. We will be in touch shortly.';
-  } catch (err) {
-    statusEl.textContent = 'Could not send. Opening your email app instead.';
-    setTimeout(() => mailtoFallback(d), 800);
-  } finally {
-    submitBtn.disabled = false; submitBtn.style.opacity = '';
-  }
-});
 
 /* Shared endless scroller: clones slides on both sides, then jumps back invisibly */
 function scroller(track) {
