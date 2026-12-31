@@ -291,3 +291,25 @@
   margin: 24px 0;
   border-radius: 0;
 }
+
+/* Channel credit and return link shared by all article layouts. */
+.post-ending {
+  clear: both;
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid var(--bg-stone);
+}
+.post-ending .post-hero-eyebrow {
+  color: var(--text-main);
+  line-height: 1.65;
+  letter-spacing: .16em;
+}
+.post-ending a.post-hero-eyebrow {
+  width: fit-content;
+  margin-bottom: 0;
+  color: var(--primary-pink);
+}
+.post-ending a:hover { color: var(--text-main); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

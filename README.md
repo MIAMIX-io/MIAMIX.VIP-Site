@@ -13,3 +13,7 @@
 4. Publish both files together. The same cover appears wherever that article is shown on the homepage. Article headers and channel pages keep their original images.
 
 Remove the entry to restore the automatic thumbnail. Keep commas between entries only. Leave `_data/thumbs.json` and `assets/thumbs/` alone.
+
+## Poster focus
+
+`_data/poster_focus.json` maps the exact homepage image path (without a leading slash) to a CSS object position. These positions render with the first frame, including carousel copies. New filenames automatically use browser detection near the viewport. To adjust a crop, set a value such as `"50% 25%"`. When replacing an image, use a new filename to avoid reusing a cached crop.

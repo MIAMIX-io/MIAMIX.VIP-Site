@@ -31,13 +31,13 @@ layout: null
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/post.css?v=6">
+  <link rel="stylesheet" href="/assets/css/post.css?v=7">
 </head>
 {%- assign cover_tone = '' -%}
 {%- if ch == 'Inter Miami' or ch == 'InterMIA' or ch == 'Sports' -%}
   {%- assign cover_tone = ' cover-quiet' -%}
 {%- endif -%}
-<body class="post-page{{ cover_tone }}">
+<body id="top" class="post-page{{ cover_tone }}">
   {% include header.html %}
 
   {%- assign hero_img = page.hero_photo | default: page.cover_image | default: page.cover -%}
@@ -63,13 +63,12 @@ layout: null
   <main class="post-body">
     <article class="post-content">
       {{ content }}
+      {% include post-ending.html channel=label %}
     </article>
   </main>
 
   {% include footer.html %}
 
-  <script src="/assets/js/pico.js"></script>
-  <script src="/assets/js/faces.js"></script>
   <script>
   document.addEventListener('DOMContentLoaded', function() {
     // Break a big gallery into the text that follows it, so a story is not
@@ -324,9 +323,8 @@ layout: null
         node.parentNode.replaceChild(frag, node);
       });
     });
-    if (window.miamixPlaceFaces) window.miamixPlaceFaces(document);
+
   });
   </script>
-  <script src="/assets/js/nav.js" defer></script>
 </body>
 </html>

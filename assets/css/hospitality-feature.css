@@ -1,0 +1,47 @@
+/* Shared site.css and post.css provide the article type, palette and hero. */
+.feature-cover { height: auto; min-height: max(580px, 92svh); padding-top: 115px; }
+.feature-cover .post-hero-title {
+  font-size: clamp(1.85rem, min(6.1vw, 9svh), 5.5rem);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.feature .intro { font-size: 1.35em; line-height: 1.45; max-width: 36em; }
+.feature nav {
+  display: flex; flex-wrap: wrap; gap: 12px 26px;
+  border-block: 1px solid var(--bg-stone); padding: 22px 0;
+}
+.feature nav a, .feature dt, .feature .tag {
+  display: block; width: fit-content; margin: 0;
+  font-size: .78rem; line-height: 1.65; letter-spacing: .16em; text-transform: uppercase;
+}
+.feature nav a { color: var(--text-main); border: 0; }
+.feature nav a:hover, .feature .tag, .feature dt { color: var(--primary-pink); }
+.feature [id] { scroll-margin-top: 96px; }
+.feature section, .feature .copy { margin: 48px auto; }
+.feature h2 span.tag { margin-bottom: 8px; }
+.feature figure { margin: 48px 0; }
+.feature figure a { cursor: zoom-in; display: block; border: none; }
+.feature img { width: 100%; display: block; border-radius: 6px; }
+.feature figcaption, #photo p { font-size: .88rem; line-height: 1.5; margin-top: 10px; color: var(--text-muted); }
+.feature .lead img { aspect-ratio: 1.6; object-fit: cover; object-position: center 38%; }
+.feature .pair, .feature .trio { display: grid; grid-template-columns: 3fr 5fr; gap: 16px; margin: 48px 0; }
+.feature :is(.pair,.trio) figure { margin: 0; min-width: 0; }
+.feature .pair img { height: clamp(280px,40vw,540px); object-fit: cover; }
+.feature aside { padding: 28px; background: var(--bg-dark-grey); border-top: 2px solid var(--primary-pink); margin: 40px 0; }
+.feature aside h3 { margin: 0 0 20px; }
+.feature dl { display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; }
+.feature .trio { grid-template-columns: repeat(3,1fr); margin-top: 20px; }
+.feature .trio img { aspect-ratio: 1; object-fit: cover; }
+#photo { margin: auto; background: var(--bg-dark-grey); border: none; padding: 16px; color: var(--text-main); max-width: 98vw; }
+#photo::backdrop { background: rgb(0 0 0 / 90%); }
+#photo img { display: block; max-width: 88vw; max-height: 78svh; margin: auto; }
+#photo button { position: absolute; top: 10px; right: 10px; width: 44px; height: 44px; background: var(--bg-dark-grey); color: var(--text-main); border: none; cursor: pointer; font-size: 28px; }
+@media (max-width: 680px) {
+  .feature-cover { min-height: 82svh; }
+  .feature-cover .post-hero-title { font-size: clamp(1.7rem, 8.4vw, 3rem); }
+  .feature .pair, .feature .trio { grid-template-columns: 1fr; gap: 28px; }
+  .feature .pair img, .feature .trio img, .feature .lead img { height: auto; aspect-ratio: auto; }
+  .feature dl { flex-direction: column; }
+  .feature nav { gap: 10px 16px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

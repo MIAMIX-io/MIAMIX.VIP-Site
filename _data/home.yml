@@ -29,15 +29,15 @@ services:
   items:
     - title: "Video Design"
       text: "Visually striking narratives that capture your brand's essence on every platform."
-      link: /contact
+      link: /services/video-design/
       icon: video
     - title: "Content Creation"
       text: "Concept to execution: tailored content that resonates with your audience."
-      link: /contact
+      link: /services/content-creation/
       icon: content
     - title: "Marketing Strategy"
       text: "Data-driven plans that raise visibility and turn viewers into loyal customers."
-      link: /contact
+      link: /services/marketing-strategy/
       icon: strategy
     - title: "Events & Staffing"
       text: "Professional waitstaff, bartenders and hospitality teams for events across Miami."

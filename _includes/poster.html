@@ -29,10 +29,15 @@
 {%- assign card_title = include.title | default: p.page_title | default: p.title -%}
 <a class="poster" href="{{ p.url | relative_url }}" style="--accent: {{ include.accent | default: '#d9008d' }};" draggable="false">
     <span class="poster-img">
+        {%- assign asset = '' -%}
         {%- if include.row_id and site.data.homepage_covers[stem] -%}
-        <img src="/assets/homepage-covers/{{ site.data.homepage_covers[stem] | uri_escape }}" alt="" width="300" height="400" loading="lazy" decoding="async" draggable="false">
+            {%- assign asset = 'assets/homepage-covers/' | append: site.data.homepage_covers[stem] -%}
         {%- elsif site.data.thumbs contains stem -%}
-        <img src="/assets/thumbs/{{ stem | replace: ' ', '%20' }}.webp" alt="" width="300" height="400" loading="lazy" decoding="async" draggable="false">
+            {%- assign asset = 'assets/thumbs/' | append: stem | append: '.webp' -%}
+        {%- endif -%}
+        {%- if asset != '' -%}
+        {%- assign focus = site.data.poster_focus[asset] -%}
+        <img src="/{{ asset | uri_escape }}" alt="" width="300" height="400" loading="lazy" decoding="async" draggable="false"{% if focus %} data-focus-ready style="object-position: {{ focus }}"{% endif %}>
         {%- elsif p.cover_image -%}
         <img src="{{ p.cover_image | relative_url }}" alt="" width="300" height="400" loading="lazy" decoding="async" draggable="false">
         {%- elsif p.image -%}

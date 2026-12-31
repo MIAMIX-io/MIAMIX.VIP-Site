@@ -15,7 +15,19 @@
 
     function initAll() {
         var rows = document.querySelectorAll('[data-row]');
-        Array.prototype.forEach.call(rows, initRow);
+        if (!('IntersectionObserver' in window)) {
+            Array.prototype.forEach.call(rows, initRow);
+            return;
+        }
+        // Keep normal, scrollable links until a shelf approaches the viewport.
+        var nearby = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (!entry.isIntersecting) return;
+                nearby.unobserve(entry.target);
+                initRow(entry.target);
+            });
+        }, { rootMargin: '900px 0px' });
+        rows.forEach(function (row) { nearby.observe(row); });
     }
 
     if (document.readyState === 'loading') {
@@ -77,6 +89,7 @@
             }
             lastWidth = track.clientWidth;
             updateButtons();
+            if (window.miamixPlaceFaces) window.miamixPlaceFaces(track);
         }
 
         // Keep scrollLeft inside the middle copy. Returns the adjustment applied.
@@ -186,6 +199,5 @@
         });
 
         build();
-        window.addEventListener('load', build);
     }
 })();

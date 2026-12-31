@@ -95,7 +95,6 @@
 
     {% include footer.html %}
 
-    <script src="/assets/js/nav.js" defer></script>
     <script>
     (function () {
         var scriptURL = 'https://script.google.com/macros/s/AKfycbwDp6296JSOiLzAXctG8ulREqRc6TfxZZOHxbLCTQztji-LzNoUNf3DwcYu0k03ITLsHA/exec';
@@ -103,6 +102,10 @@
         var btn = document.getElementById('contact-btn');
         var status = document.getElementById('contact-status');
         var timer;
+        var requested = new URLSearchParams(location.search).get('service');
+        var subjects = {{ site.data.home.services.items | map: 'title' | jsonify }};
+        var subject = document.getElementById('cf-subject');
+        if (!subject.value && subjects.includes(requested)) subject.value = requested;
 
         function say(text, clearAfter) {
             status.textContent = text;
