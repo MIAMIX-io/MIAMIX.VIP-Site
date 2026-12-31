@@ -10,7 +10,7 @@
   display: flex; flex-wrap: wrap; gap: 12px 26px;
   border-block: 1px solid var(--bg-stone); padding: 22px 0;
 }
-.feature nav a, .feature dt, .feature .tag, .feature .end, .feature > a {
+.feature nav a, .feature dt, .feature .tag {
   display: block; width: fit-content; margin: 0;
   font-size: .78rem; line-height: 1.65; letter-spacing: .16em; text-transform: uppercase;
 }
@@ -32,7 +32,6 @@
 .feature dl { display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; }
 .feature .trio { grid-template-columns: repeat(3,1fr); margin-top: 20px; }
 .feature .trio img { aspect-ratio: 1; object-fit: cover; }
-.feature .end { width: 100%; border-top: 1px solid var(--bg-stone); padding: 32px 0 16px; color: var(--text-main); }
 #photo { margin: auto; background: var(--bg-dark-grey); border: none; padding: 16px; color: var(--text-main); max-width: 98vw; }
 #photo::backdrop { background: rgb(0 0 0 / 90%); }
 #photo img { display: block; max-width: 88vw; max-height: 78svh; margin: auto; }

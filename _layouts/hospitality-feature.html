@@ -17,8 +17,8 @@ layout: null
 
   <meta property="og:image" content="{{ page.cover_image | absolute_url }}">
   <meta property="og:title" content="{{ page.title | escape }}">
-  <link rel="stylesheet" href="/assets/css/post.css?v=6">
-  <link rel="stylesheet" href="/assets/css/hospitality-feature.css?v=2">
+  <link rel="stylesheet" href="/assets/css/post.css?v=7">
+  <link rel="stylesheet" href="/assets/css/hospitality-feature.css?v=3">
 </head>
 <body id="top" class="post-page">
   {% include header.html %}
@@ -34,8 +34,7 @@ layout: null
     <div class="post-content feature">
       <p class="intro">{{ page.description | escape }}</p>
       {{ content }}
-      <div class="post-hero-eyebrow end">MIAMIX &nbsp; | &nbsp; Travel, Hospitality &amp; Lifestyle</div>
-      <a class="post-hero-eyebrow" href="#top">Back to top ↑</a>
+      {% include post-ending.html channel="Travel, Hospitality & Lifestyle" %}
     </div>
   </main>
   {% include footer.html %}
