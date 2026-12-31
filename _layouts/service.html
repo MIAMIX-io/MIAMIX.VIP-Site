@@ -47,20 +47,20 @@ layout: null
       <div class="gallery-wrapper">
         <div class="gallery-heading">
           <p>MIAMIX {{ page.title | upcase | escape }}</p>
-          <h2 aria-live="polite" aria-atomic="true">{{ page.gallery.first.caption | escape }}</h2>
+          <h2>{{ page.gallery_heading | escape }}</h2>
         </div>
         <button type="button" class="arrow-btn gallery-nav-btn prev" aria-controls="gallery-track" aria-label="Previous photo">&larr;</button>
         <button type="button" class="arrow-btn gallery-nav-btn next" aria-controls="gallery-track" aria-label="Next photo">&rarr;</button>
         <div class="gallery" id="gallery-track" tabindex="0" aria-label="Photos" role="group">
           {% for photo in page.gallery %}
-          <figure class="gallery-slide" data-caption="{{ photo.caption | escape }}" aria-label="{{ forloop.index }} of {{ forloop.length }}">
+          <figure class="gallery-slide" aria-label="{{ forloop.index }} of {{ forloop.length }}">
             <img src="{{ photo.src }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async" data-focus-ready style="object-position: {{ photo.position }}">
           </figure>
           {% endfor %}
         </div>
       </div>
     </section>
-    <script src="/assets/js/service-gallery.js?v=2" defer></script>
+    <script src="/assets/js/service-gallery.js?v=3" defer></script>
     {% endif %}
     <div class="service-wrap">
       <section class="service-example">

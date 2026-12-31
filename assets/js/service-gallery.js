@@ -2,7 +2,6 @@
 (() => {
   const gallery = document.getElementById('gallery');
   const track = gallery.querySelector('.gallery');
-  const title = gallery.querySelector('h2');
   const photos = Array.from(track.children);
   const count = photos.length;
   if (count < 2) {
@@ -22,11 +21,7 @@
   const jump = () => track.scrollTo({ left: (active + 1) * track.clientWidth, behavior: 'instant' });
   function sync() {
     const i = current();
-    const index = (i + count - 1) % count;
-    if (active !== index) {
-      active = index;
-      title.textContent = photos[active].dataset.caption;
-    }
+    active = (i + count - 1) % count;
     clearTimeout(timer);
     timer = setTimeout(() => {
       if (current() === 0 || current() === count + 1) jump();
