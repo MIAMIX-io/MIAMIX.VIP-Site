@@ -17,20 +17,26 @@ layout: null
 
   <meta property="og:image" content="{{ page.cover_image | absolute_url }}">
   <meta property="og:title" content="{{ page.title | escape }}">
-  <link rel="stylesheet" href="/assets/css/hospitality-feature.css">
+  <link rel="stylesheet" href="/assets/css/post.css?v=6">
+  <link rel="stylesheet" href="/assets/css/hospitality-feature.css?v=2">
 </head>
-<body id="top">
+<body id="top" class="post-page">
   {% include header.html %}
-  <main class="feature">
-    <header>
-      <a class="tag" href="/hospitality/">Travel &nbsp; / &nbsp; Hospitality</a>
-      <h1>{{ page.title | escape }}</h1>
-      <p>{{ page.description }}</p>
-      <div class="tag by">By &nbsp; MIAMI<span>X</span></div>
-    </header>
-    {{ content }}
-    <div class="tag end">MIAMI<span>X</span> &nbsp; | &nbsp; Travel, Hospitality &amp; Lifestyle</div>
-    <a class="tag" href="#top">Back to top ↑</a>
+  <header class="post-hero feature-cover" style="--hero-image: url('{{ page.cover_image | relative_url }}');">
+    <div class="post-hero-overlay"></div>
+    <div class="post-hero-content">
+      <a class="post-hero-eyebrow" href="/hospitality/">Travel &nbsp; / &nbsp; Hospitality</a>
+      <h1 class="post-hero-title">{{ page.title | escape }}</h1>
+      <p class="post-hero-meta">{{ page.date | date: "%B %d, %Y" }} · <span class="post-hero-author">{{ page.author | escape }}</span></p>
+    </div>
+  </header>
+  <main class="post-body">
+    <div class="post-content feature">
+      <p class="intro">{{ page.description | escape }}</p>
+      {{ content }}
+      <div class="post-hero-eyebrow end">MIAMIX &nbsp; | &nbsp; Travel, Hospitality &amp; Lifestyle</div>
+      <a class="post-hero-eyebrow" href="#top">Back to top ↑</a>
+    </div>
   </main>
   {% include footer.html %}
   <dialog id="photo" aria-label="Enlarged photograph">
