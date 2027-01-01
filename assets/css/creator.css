@@ -892,7 +892,7 @@
 }
 
 /* =====================================================================
-   BOOK PREVIEW MODAL - MIAMIX dark glass + #E12BC0 controls
+   BOOK PREVIEW MODAL - Three.js 3D Page-Flip Stage (MIAMIX Dark Glass)
    ===================================================================== */
 .romina-book-modal[hidden] { display: none !important; }
 
@@ -903,26 +903,28 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 20px;
+  padding: 16px;
 }
 
 .romina-book-modal__backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(0,0,0,.86);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  background: rgba(0,0,0,.88);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
 }
 
 .romina-book-modal__dialog {
   position: relative;
   z-index: 1;
   width: 100%;
-  max-width: 780px;
-  max-height: 90vh;
-  background: linear-gradient(180deg, #161316 0%, #0b090c 100%);
+  max-width: 1080px;
+  height: min(88vh, 780px);
+  background:
+    radial-gradient(ellipse 65% 55% at 50% 45%, rgba(225,43,192,.12), transparent 70%),
+    linear-gradient(180deg, #161316 0%, #09080a 100%);
   border: 1px solid rgba(225,43,192,.5);
-  box-shadow: 0 28px 80px rgba(0,0,0,.9), 0 0 36px rgba(225,43,192,.18);
+  box-shadow: 0 30px 90px rgba(0,0,0,.92), 0 0 42px rgba(225,43,192,.18);
   display: flex;
   flex-direction: column;
   color: #fff;
@@ -930,17 +932,19 @@
 
 .romina-book-modal__top,
 .romina-book-modal__foot {
-  padding: 16px 24px;
+  padding: 14px 22px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
   border-bottom: 1px solid rgba(225,43,192,.25);
+  flex-shrink: 0;
 }
 
 .romina-book-modal__foot {
   border-bottom: 0;
   border-top: 1px solid rgba(225,43,192,.25);
+  flex-wrap: wrap;
 }
 
 .romina-book-modal__title {
@@ -976,26 +980,68 @@
   color: #000;
 }
 
-.romina-book-modal__stage {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 28px 20px;
-  overflow-y: auto;
+/* 3D WebGL Viewport */
+.romina-flip-stage {
+  position: relative;
+  flex: 1;
+  min-height: 340px;
+  width: 100%;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
-/* Round arrow buttons matching .rn-controls button */
+.romina-flip-stage.is-dragging {
+  cursor: grabbing;
+}
+
+.romina-flip-stage canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.romina-flip-loader {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: rgba(9, 8, 10, .72);
+  font: 400 12px/1.5 'Jost', sans-serif;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #ff8fe6;
+  z-index: 3;
+  transition: opacity .3s ease;
+}
+
+.romina-flip-loader[hidden] {
+  display: none !important;
+}
+
+/* Controls bar matching pageflip.zjy365.dev */
+.romina-flip-controls {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
 .romina-page-btn {
   border: 1px solid #E12BC0;
   color: #fff;
   background: transparent;
-  width: 44px;
-  height: 44px;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
-  font: 22px Arial, sans-serif;
+  font: 20px Arial, sans-serif;
   cursor: pointer;
   flex-shrink: 0;
+  transition: background .2s ease, color .2s ease;
 }
 
 .romina-page-btn:hover:not(:disabled) {
@@ -1008,106 +1054,50 @@
   cursor: not-allowed;
 }
 
-/* Interior preview page sheet */
-.romina-book-sheet {
-  flex: 1;
-  max-width: 520px;
-  min-height: 430px;
-  margin: 0 auto;
-  background: #faf8f5;
-  color: #161515;
-  padding: 40px 36px;
-  box-shadow: inset 14px 0 24px rgba(0,0,0,.06), 0 18px 46px rgba(0,0,0,.65);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.romina-book-sheet.is-image {
-  padding: 0;
-  background: transparent;
-  box-shadow: none;
-  min-height: 0;
-}
-
-.romina-book-sheet img {
-  width: 100%;
-  max-height: 62vh;
-  object-fit: contain;
-  display: block;
-  margin: 0 auto;
-  border: 1px solid rgba(225,43,192,.35);
-}
-
-.romina-sheet-kicker {
-  font: 500 11px/1.4 'Jost', sans-serif;
-  letter-spacing: 2.5px;
-  text-transform: uppercase;
-  color: #8c857e;
-  border-bottom: 1px solid rgba(0,0,0,.1);
-  padding-bottom: 10px;
-  margin-bottom: 22px;
-}
-
-.romina-book-sheet h4 {
-  font-family: 'transat', 'Jost', sans-serif;
-  font-weight: 300;
-  font-size: 26px;
-  letter-spacing: .04em;
-  text-transform: uppercase;
-  color: #111;
-  margin: 0 0 18px;
-}
-
-.romina-book-sheet p {
-  font-family: "zeitung", Georgia, serif;
-  font-size: 16px;
-  line-height: 1.75;
-  color: #2b2a28;
-  margin: 0 0 14px;
-}
-
-.romina-sheet-folio {
-  margin-top: 24px;
-  text-align: center;
-  font: 400 12px 'Jost', sans-serif;
-  letter-spacing: 2px;
-  color: #8c857e;
-}
-
 .romina-page-count {
-  font: 400 12px 'Jost', sans-serif;
+  font: 400 13px 'Jost', sans-serif;
   letter-spacing: 2px;
   text-transform: uppercase;
-  color: #ff8fe6;
+  color: #fff;
+  min-width: 92px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
 }
 
-.romina-page-dots {
-  display: flex;
-  gap: 8px;
+.romina-flip-hint {
+  font: 300 12px 'Jost', sans-serif;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #aaa;
 }
 
-.romina-page-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  border: 1px solid #E12BC0;
-  padding: 0;
+.romina-flip-reset {
+  border: 1px solid rgba(225,43,192,.55);
   background: transparent;
+  color: #ff8fe6;
+  padding: 7px 14px;
+  font: 400 11px 'Jost', sans-serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
   cursor: pointer;
+  transition: background .2s ease, color .2s ease;
 }
 
-.romina-page-dot.is-active {
+.romina-flip-reset:hover {
   background: #E12BC0;
+  border-color: #E12BC0;
+  color: #fff;
 }
 
 @media (max-width: 900px) {
   .curated-page .romina-books { padding: 56px 0 68px; }
   .curated-page .romina-book-trigger { margin: 0 auto; max-width: 260px; }
   .curated-page .romina-speaking-bar { padding: 22px 20px; }
-  .romina-book-sheet { padding: 26px 20px; min-height: 360px; }
-  .romina-book-modal__stage { padding: 18px 10px; gap: 8px; }
-  .romina-page-btn { width: 36px; height: 36px; font-size: 18px; }
+  .romina-book-modal { padding: 8px; }
+  .romina-book-modal__dialog { height: 86vh; }
+  .romina-flip-hint { display: none; }
+  .romina-book-modal__top,
+  .romina-book-modal__foot { padding: 12px 14px; }
 }
 
 @media (min-width: 901px) {
