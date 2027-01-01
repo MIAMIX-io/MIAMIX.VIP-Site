@@ -1,6 +1,6 @@
 ---
 layout: hospitality-feature
-title: "Hilton Garden Inn Miami South Beach: History, Hospitality, and the Charm of Miami Beach"
+title: "Hilton Garden Inn Miami South Beach"
 description: "On iconic Collins Avenue, contemporary hospitality meets the historical and cultural appeal of one of Florida’s most renowned destinations."
 date: 2026-12-31
 channel: [Hospitality]
