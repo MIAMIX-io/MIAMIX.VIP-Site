@@ -21,15 +21,72 @@ layout: null
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/channel.css">
-  <link rel="stylesheet" href="/assets/css/creator.css?v=3">
+  <link rel="stylesheet" href="/assets/css/creator.css?v=5">
   <link rel="stylesheet" href="/assets/css/creator-cards.css?v=3">
   <link rel="stylesheet" href="/assets/css/romina-podcast.css?v=3">
   <style>
-    /* Ensures 23 preview dots wrap neatly on narrow mobile viewports */
-    .romina-page-dots {
-      flex-wrap: wrap;
-      justify-content: flex-end;
-      gap: 6px;
+    /* 1. Move "Read Preview" button cleanly below book cover & offset pink frame */
+    .curated-page .romina-book-frame + .romina-book-badge,
+    .curated-page .romina-book-trigger > .romina-book-badge {
+      position: static;
+      transform: none;
+      display: block;
+      width: fit-content;
+      margin: 26px auto 0;
+      background: transparent;
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+      color: #fff;
+      border: 1px solid #E12BC0;
+      padding: 10px 22px;
+      font-size: 11px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      transition: background .25s ease, color .25s ease;
+    }
+    .curated-page .romina-book-trigger:hover > .romina-book-badge,
+    .curated-page .romina-book-trigger:focus-visible > .romina-book-badge {
+      background: #E12BC0;
+      color: #fff;
+    }
+
+    /* 2. Bigger 3D Book Stage & Compact Top/Bottom Bars (immune to global site.css footer padding) */
+    .romina-book-modal {
+      padding: 12px;
+    }
+    .romina-book-modal__dialog {
+      max-width: 1220px;
+      height: min(92vh, 880px);
+    }
+    .romina-book-modal__top {
+      padding: 10px 20px !important;
+      margin: 0 !important;
+      min-height: 0 !important;
+    }
+    .romina-book-modal__foot {
+      padding: 10px 20px !important;
+      margin: 0 !important;
+      min-height: 0 !important;
+      background: transparent !important;
+    }
+    .romina-book-modal__title {
+      font-size: 18px;
+      margin: 2px 0 0;
+    }
+    .romina-book-modal__top .romina-cta {
+      padding: 9px 18px;
+      font-size: 12px;
+    }
+    .romina-page-btn {
+      width: 36px;
+      height: 36px;
+      font-size: 17px;
+    }
+    @media (max-width: 900px) {
+      .romina-book-modal { padding: 6px; }
+      .romina-book-modal__dialog { height: 90vh; }
+      .romina-book-modal__top,
+      .romina-book-modal__foot { padding: 8px 12px !important; }
     }
   </style>
 </head>
@@ -162,8 +219,8 @@ layout: null
                   alt="FREEDOM: Reinvention, Lifestyle, and Living on Your Own Terms by Romina Nabhen"
                   loading="lazy"
                 >
-                <span class="romina-book-badge">Read Preview</span>
               </span>
+              <span class="romina-book-badge">Read Preview</span>
             </button>
           </div>
 
@@ -233,7 +290,7 @@ layout: null
     </section>
   </main>
 
-  <!-- INTERACTIVE 3D THREE.JS PAGE-FLIP MODAL (Outside <main>) -->
+  <!-- INTERACTIVE 3D THREE.JS PAGE-FLIP MODAL (Outside <main>, uses <div> bars to avoid global site.css footer padding) -->
   <div
     id="romina-book-modal"
     class="romina-book-modal"
@@ -245,7 +302,7 @@ layout: null
     <div class="romina-book-modal__backdrop" data-close-book></div>
 
     <div class="romina-book-modal__dialog">
-      <header class="romina-book-modal__top">
+      <div class="romina-book-modal__top">
         <div>
           <span class="rn-label">Interactive 3D Preview</span>
           <h3 id="romina-modal-title" class="romina-book-modal__title">FREEDOM — Romina Nabhen</h3>
@@ -264,7 +321,7 @@ layout: null
             &times;
           </button>
         </div>
-      </header>
+      </div>
 
       <!-- Three.js WebGL Stage -->
       <div id="romina-flip-stage" class="romina-flip-stage" aria-label="Interactive 3D book preview. Drag or click pages to turn.">
@@ -273,7 +330,7 @@ layout: null
         </div>
       </div>
 
-      <footer class="romina-book-modal__foot">
+      <div class="romina-book-modal__foot">
         <div class="romina-flip-controls">
           <button type="button" class="romina-page-btn" id="romina-prev-page" aria-label="Previous spread">&#8592;</button>
           <span id="romina-page-count" class="romina-page-count">Cover</span>
@@ -285,7 +342,7 @@ layout: null
         <button type="button" class="romina-flip-reset" id="romina-reset-book">
           Reset &#8634;
         </button>
-      </footer>
+      </div>
     </div>
   </div>
 
@@ -386,15 +443,14 @@ layout: null
           float archPhase = sin(p * PI);
 
           // Cylindrical curl wave traveling from outer edge toward spine
-          float wavePos = clamp((dist * cornerBias) - (1.0 - p) * 0.35, 0.0, 1.0);
-          float bend = uCurl * archPhase * sin(dist * PI) * uPageW * 0.26 * cornerBias;
-          float edgeCurl = uCurl * archPhase * pow(dist, 1.85) * sin((1.0 - p) * PI) * uPageW * 0.14;
+          float bend = uCurl * archPhase * sin(dist * PI) * uPageW * 0.24 * cornerBias;
+          float edgeCurl = uCurl * archPhase * pow(dist, 1.85) * sin((1.0 - p) * PI) * uPageW * 0.13;
 
           // Subtle hover lift at outer edge when sheet is resting
-          float hoverZ = uHoverLift * pow(dist, 2.2) * (1.0 + uTilt * (uv.y - 0.5) * 0.8) * 0.14;
+          float hoverZ = uHoverLift * pow(dist, 2.2) * (1.0 + uTilt * (uv.y - 0.5) * 0.8) * 0.12;
 
           // Local sheet position before spine rotation
-          float localX = x * (1.0 - 0.045 * archPhase * uCurl * dist);
+          float localX = x * (1.0 - 0.042 * archPhase * uCurl * dist);
           float localZ = bend + edgeCurl + hoverZ;
 
           // Rotate sheet around spine (x = 0)
@@ -485,7 +541,8 @@ layout: null
         this.running = false;
 
         this.scene = new THREE.Scene();
-        this.camera = new THREE.PerspectiveCamera(34, 1, 0.1, 30);
+        // Tight near/far clip planes eliminate WebGL depth z-fighting on stacked paper edges
+        this.camera = new THREE.PerspectiveCamera(30, 1, 0.8, 12);
         this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
         this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
         this.renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -495,14 +552,14 @@ layout: null
         this.scene.add(this.bookGroup);
 
         // Soft ambient drop shadow plane behind the spread
-        const shadowGeo = new THREE.PlaneGeometry(this.pageW * 2.12, this.pageH * 1.06);
+        const shadowGeo = new THREE.PlaneGeometry(this.pageW * 2.06, this.pageH * 1.04);
         const shadowMat = new THREE.MeshBasicMaterial({
           color: 0x000000,
           transparent: true,
-          opacity: 0.42
+          opacity: 0.45
         });
         this.tableShadow = new THREE.Mesh(shadowGeo, shadowMat);
-        this.tableShadow.position.z = -0.06;
+        this.tableShadow.position.z = -0.05;
         this.bookGroup.add(this.tableShadow);
 
         this.bindEvents();
@@ -554,7 +611,6 @@ layout: null
         // Pair front + back textures onto physical subdivided sheets (spine at x = 0)
         const sheetCount = Math.ceil(textures.length / 2);
         const sharedGeo = new THREE.PlaneGeometry(this.pageW, this.pageH, 48, 64);
-        // PlaneGeometry UVs already map [0..1] across X and Y; vertex shader positions from UV
 
         for (let i = 0; i < sheetCount; i++) {
           const frontTex = textures[i * 2];
@@ -581,25 +637,27 @@ layout: null
 
       updateStackOrder() {
         const N = this.sheets.length;
-        const step = 0.0022;
+        const step = 0.0032;
         for (let i = 0; i < N; i++) {
           const s = this.sheets[i];
           const isTurning =
             (this.activeTurn && this.activeTurn.sheetIndex === i) ||
             (this.dragState && this.dragState.sheetIndex === i);
 
+          // Hide buried sheets deeper than 2 below top of each pile so outer edges stay razor-clean
+          const isTopLeft = i === this.turnedCount - 1 || i === this.turnedCount - 2;
+          const isTopRight = i === this.turnedCount || i === this.turnedCount + 1;
+          s.mesh.visible = isTurning || isTopLeft || isTopRight;
+
           if (isTurning) {
-            // Turning sheet rises cleanly above both piles so resting pages never poke through
-            s.uniforms.uZOffset.value = N * step + 0.012;
+            s.uniforms.uZOffset.value = N * step + 0.015;
           } else if (i < this.turnedCount) {
-            // Left pile: most recently turned sheet sits highest
             s.progress = 1;
             s.curl = 0;
             s.uniforms.uProgress.value = 1;
             s.uniforms.uCurl.value = 0;
             s.uniforms.uZOffset.value = (i + 1) * step;
           } else {
-            // Right pile: next sheet to turn sits highest
             s.progress = 0;
             s.curl = 0;
             s.uniforms.uProgress.value = 0;
@@ -616,8 +674,6 @@ layout: null
             ? 2
             : 1;
         this.targetCenterX = openRatio === 0 ? -this.pageW * 0.5 : openRatio === 2 ? this.pageW * 0.5 : 0;
-
-        // Resize table shadow to fit single closed cover vs open 2-page spread
         this.tableShadow.visible = openRatio === 1;
       }
 
@@ -672,17 +728,17 @@ layout: null
 
       resize() {
         if (!this.container) return;
-        const w = this.container.clientWidth || 800;
-        const h = this.container.clientHeight || 540;
+        const w = this.container.clientWidth || 960;
+        const h = this.container.clientHeight || 620;
         this.camera.aspect = w / h;
 
-        // Fit full 2-page spread plus page-curl headroom inside viewport on both desktop & mobile
-        const spreadW = this.pageW * 2.28;
-        const spreadH = this.pageH * 1.24;
+        // Tight framing so the book fills ~90% of stage height/width while leaving curl room
+        const spreadW = this.pageW * 2.10;
+        const spreadH = this.pageH * 1.07;
         const fovRad = (this.camera.fov * Math.PI) / 180;
         const distH = (spreadH / 2) / Math.tan(fovRad / 2);
         const distW = (spreadW / 2) / (Math.tan(fovRad / 2) * this.camera.aspect);
-        this.camera.position.set(0, -0.04, Math.max(distH, distW));
+        this.camera.position.set(0, -0.01, Math.max(distH, distW));
         this.camera.lookAt(0, 0, 0);
         this.camera.updateProjectionMatrix();
 
@@ -694,8 +750,8 @@ layout: null
 
         const getNormalizedPointer = (e) => {
           const rect = el.getBoundingClientRect();
-          const nx = ((e.clientX - rect.left) / rect.width) * 2 - 1;  // -1 left .. +1 right
-          const ny = -(((e.clientY - rect.top) / rect.height) * 2 - 1); // -1 bottom .. +1 top
+          const nx = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+          const ny = -(((e.clientY - rect.top) / rect.height) * 2 - 1);
           return { nx, ny, rect };
         };
 
@@ -744,16 +800,15 @@ layout: null
           if (this.activeTurn || this.sheets.length === 0) return;
           const { nx, ny, rect } = getNormalizedPointer(e);
 
-          // Closed cover sits centered, so clicking anywhere on cover turns forward
           const forwardZone = this.turnedCount === 0 ? nx > -0.65 : nx >= 0;
           let direction = 0;
           let sheetIndex = -1;
 
           if (forwardZone && this.turnedCount < this.sheets.length) {
-            direction = 1; // right -> left
+            direction = 1;
             sheetIndex = this.turnedCount;
           } else if (!forwardZone && this.turnedCount > 0) {
-            direction = -1; // left -> right
+            direction = -1;
             sheetIndex = this.turnedCount - 1;
           }
 
@@ -785,7 +840,6 @@ layout: null
           this.dragState = null;
           this.container.classList.remove("is-dragging");
 
-          // Click-to-turn if barely dragged; otherwise commit or snap back with velocity
           let completeTurn = false;
           if (ds.moved < 10) {
             completeTurn = true;
@@ -821,16 +875,13 @@ layout: null
           const dt = Math.min((now - last) / 1000, 0.05);
           last = now;
 
-          // Smoothly center closed cover vs open spread
           const desiredX = this.targetCenterX || 0;
           this.bookGroup.position.x += (desiredX - this.bookGroup.position.x) * Math.min(1, dt * 8);
 
-          // Step active release/click turn animation
           if (this.activeTurn) {
             const t = this.activeTurn;
             t.elapsed += dt;
             const k = Math.min(t.elapsed / t.duration, 1);
-            // Cubic ease-out landing
             const eased = 1 - Math.pow(1 - k, 3);
             const p = t.fromP + (t.toP - t.fromP) * eased;
 
@@ -852,7 +903,6 @@ layout: null
             }
           }
 
-          // Apply subtle hover lift to top resting sheet
           const wantHover = !this.activeTurn && !this.dragState && this.hoverSide !== 0 ? 1 : 0;
           this.hoverCurrent += (wantHover - this.hoverCurrent) * Math.min(1, dt * 10);
 
