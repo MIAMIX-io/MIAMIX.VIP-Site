@@ -233,7 +233,7 @@ layout: null
     </section>
   </main>
 
-  <!-- INTERACTIVE PREVIEW MODAL (Outside <main>) -->
+  <!-- INTERACTIVE 3D THREE.JS PAGE-FLIP MODAL (Outside <main>) -->
   <div
     id="romina-book-modal"
     class="romina-book-modal"
@@ -247,7 +247,7 @@ layout: null
     <div class="romina-book-modal__dialog">
       <header class="romina-book-modal__top">
         <div>
-          <span class="rn-label">Book Preview</span>
+          <span class="rn-label">Interactive 3D Preview</span>
           <h3 id="romina-modal-title" class="romina-book-modal__title">FREEDOM — Romina Nabhen</h3>
         </div>
         <div class="romina-book-modal__actions">
@@ -266,144 +266,685 @@ layout: null
         </div>
       </header>
 
-      <div class="romina-book-modal__stage">
-        <button type="button" class="romina-page-btn" id="romina-prev-page" aria-label="Previous page">&#8249;</button>
-        <div id="romina-book-sheet" class="romina-book-sheet" aria-live="polite"></div>
-        <button type="button" class="romina-page-btn" id="romina-next-page" aria-label="Next page">&#8250;</button>
+      <!-- Three.js WebGL Stage -->
+      <div id="romina-flip-stage" class="romina-flip-stage" aria-label="Interactive 3D book preview. Drag or click pages to turn.">
+        <div id="romina-flip-loader" class="romina-flip-loader">
+          <span id="romina-flip-loader-text">Preparing the pages 0 / 24</span>
+        </div>
       </div>
 
       <footer class="romina-book-modal__foot">
-        <span id="romina-page-count" class="romina-page-count">Page 1 of 23</span>
-        <div id="romina-page-dots" class="romina-page-dots"></div>
+        <div class="romina-flip-controls">
+          <button type="button" class="romina-page-btn" id="romina-prev-page" aria-label="Previous spread">&#8592;</button>
+          <span id="romina-page-count" class="romina-page-count">Cover</span>
+          <button type="button" class="romina-page-btn" id="romina-next-page" aria-label="Next spread">&#8594;</button>
+        </div>
+
+        <span class="romina-flip-hint">Drag a corner &middot; Click to turn &middot; &larr; &rarr; Arrow keys</span>
+
+        <button type="button" class="romina-flip-reset" id="romina-reset-book">
+          Reset &#8634;
+        </button>
       </footer>
     </div>
   </div>
 
-  <script>
-    (function () {
-      var BOOKS = {
-        freedom: {
-          title: "FREEDOM — Romina Nabhen",
-          buyUrl: "https://www.amazon.com/dp/B0HR676NC4",
-          pages: [
-            { image: "/images/books/freedom-01-half-title.jpg", alt: "FREEDOM half-title page" },
-            { image: "/images/books/freedom-02-title-page.jpg", alt: "FREEDOM title page by Romina Nabhen" },
-            { image: "/images/books/freedom-03-copyright.jpg", alt: "FREEDOM copyright page" },
-            { image: "/images/books/freedom-04-illustration.jpg", alt: "FREEDOM frontmatter fashion sketch illustration" },
-            { image: "/images/books/freedom-05-dedication-p5.jpg", alt: "FREEDOM Dedication, page 5" },
-            { image: "/images/books/freedom-06-contents-p6.jpg", alt: "FREEDOM Table of Contents, page 6" },
-            { image: "/images/books/freedom-07-introduction-p7.jpg", alt: "FREEDOM Introduction, page 7" },
-            { image: "/images/books/freedom-08-introduction-p8.jpg", alt: "FREEDOM Introduction signed by Romina Nabhen, page 8" },
-            { image: "/images/books/freedom-09-chapter1-p9.jpg", alt: "FREEDOM Chapter 1: Reinvention, page 9" },
-            { image: "/images/books/freedom-10-chapter1-p10.jpg", alt: "FREEDOM Chapter 1: Accept the Help, page 10" },
-            { image: "/images/books/freedom-11-chapter1-p11.jpg", alt: "FREEDOM Chapter 1: Give Your Day Some Structure, page 11" },
-            { image: "/images/books/freedom-12-chapter1-p12.jpg", alt: "FREEDOM Chapter 1: When Emotions Make Everything Feel Bigger, page 12" },
-            { image: "/images/books/freedom-13-chapter1-p13.jpg", alt: "FREEDOM Chapter 1: Find Your Way Back to Purpose, page 13" },
-            { image: "/images/books/freedom-14-chapter1-p14.jpg", alt: "FREEDOM Chapter 1: Make Room for a Good Evening, page 14" },
-            { image: "/images/books/freedom-15-chapter1-p15.jpg", alt: "FREEDOM Chapter 1: Reinvention Can Begin Before a Crisis, page 15" },
-            { image: "/images/books/freedom-16-chapter1-p16.jpg", alt: "FREEDOM Chapter 1: Your Turn, page 16" },
-            { image: "/images/books/freedom-17-chapter2-p17.jpg", alt: "FREEDOM Chapter 2: A Beautiful Becoming, page 17" },
-            { image: "/images/books/freedom-18-chapter2-p18.jpg", alt: "FREEDOM Chapter 2 excerpt, page 18" },
-            { image: "/images/books/freedom-19-chapter2-p19.jpg", alt: "FREEDOM Chapter 2: Beauty on Your Own Terms, page 19" },
-            { image: "/images/books/freedom-20-chapter2-p20.jpg", alt: "FREEDOM Chapter 2: Give Yourself Room to Change, page 20" },
-            { image: "/images/books/freedom-21-acknowledgments-p77.jpg", alt: "FREEDOM Acknowledgments, page 77" },
-            { image: "/images/books/freedom-22-about-author-p78.jpg", alt: "FREEDOM About the Author, page 78" },
-            { image: "/images/books/freedom-23-continue-conversation-p79.jpg", alt: "FREEDOM Let's Continue the Conversation, page 79" }
-          ]
-        }
+  <!-- Three.js ES Module (loaded lazily from CDN when preview opens) -->
+  <script type="module">
+    const BOOKS = {
+      freedom: {
+        title: "FREEDOM — Romina Nabhen",
+        buyUrl: "https://www.amazon.com/dp/B0HR676NC4",
+        /* 24 printed sides = 12 physical double-sided sheets (Front Cover + 23 interior pages) */
+        sides: [
+          "/images/books/freedom-cover.jpg",
+          "/images/books/freedom-01-half-title.jpg",
+          "/images/books/freedom-02-title-page.jpg",
+          "/images/books/freedom-03-copyright.jpg",
+          "/images/books/freedom-04-illustration.jpg",
+          "/images/books/freedom-05-dedication-p5.jpg",
+          "/images/books/freedom-06-contents-p6.jpg",
+          "/images/books/freedom-07-introduction-p7.jpg",
+          "/images/books/freedom-08-introduction-p8.jpg",
+          "/images/books/freedom-09-chapter1-p9.jpg",
+          "/images/books/freedom-10-chapter1-p10.jpg",
+          "/images/books/freedom-11-chapter1-p11.jpg",
+          "/images/books/freedom-12-chapter1-p12.jpg",
+          "/images/books/freedom-13-chapter1-p13.jpg",
+          "/images/books/freedom-14-chapter1-p14.jpg",
+          "/images/books/freedom-15-chapter1-p15.jpg",
+          "/images/books/freedom-16-chapter1-p16.jpg",
+          "/images/books/freedom-17-chapter2-p17.jpg",
+          "/images/books/freedom-18-chapter2-p18.jpg",
+          "/images/books/freedom-19-chapter2-p19.jpg",
+          "/images/books/freedom-20-chapter2-p20.jpg",
+          "/images/books/freedom-21-acknowledgments-p77.jpg",
+          "/images/books/freedom-22-about-author-p78.jpg",
+          "/images/books/freedom-23-continue-conversation-p79.jpg"
+        ]
+      }
+    };
+
+    const modal = document.getElementById("romina-book-modal");
+    const stageEl = document.getElementById("romina-flip-stage");
+    const loaderEl = document.getElementById("romina-flip-loader");
+    const loaderText = document.getElementById("romina-flip-loader-text");
+    const titleEl = document.getElementById("romina-modal-title");
+    const buyEl = document.getElementById("romina-modal-buy");
+    const prevBtn = document.getElementById("romina-prev-page");
+    const nextBtn = document.getElementById("romina-next-page");
+    const resetBtn = document.getElementById("romina-reset-book");
+    const countEl = document.getElementById("romina-page-count");
+
+    let THREE = null;
+    let engine = null;
+    let openerEl = null;
+
+    /* ------------------------------------------------------------------
+       Analytical Cylindrical Page-Curl Shader Material (Double-Sided)
+       ------------------------------------------------------------------ */
+    function createPaperMaterial(THREE, frontTex, backTex, pageW, pageH) {
+      const uniforms = {
+        uFrontMap: { value: frontTex },
+        uBackMap: { value: backTex },
+        uProgress: { value: 0 },     // 0 = flat right, 1 = flat left
+        uCurl: { value: 0 },         // curl intensity (0 at rest, peaks mid-turn)
+        uTilt: { value: 0 },         // fold axis angle from upper/lower corner grab
+        uHoverLift: { value: 0 },    // subtle corner lift on hover
+        uZOffset: { value: 0 },      // resting pile stack height
+        uPageW: { value: pageW },
+        uPageH: { value: pageH }
       };
 
-      var modal = document.getElementById("romina-book-modal");
-      if (!modal) return;
+      const vertexShader = `
+        uniform float uProgress;
+        uniform float uCurl;
+        uniform float uTilt;
+        uniform float uHoverLift;
+        uniform float uZOffset;
+        uniform float uPageW;
+        uniform float uPageH;
 
-      var titleEl = document.getElementById("romina-modal-title");
-      var buyEl = document.getElementById("romina-modal-buy");
-      var sheetEl = document.getElementById("romina-book-sheet");
-      var prevBtn = document.getElementById("romina-prev-page");
-      var nextBtn = document.getElementById("romina-next-page");
-      var countEl = document.getElementById("romina-page-count");
-      var dotsEl = document.getElementById("romina-page-dots");
+        varying vec2 vUv;
+        varying vec3 vWorldNormal;
+        varying vec3 vWorldPos;
+        varying float vBendShade;
 
-      var active = null;
-      var index = 0;
-      var opener = null;
+        const float PI = 3.141592653589793;
 
-      function render() {
-        var total = active.pages.length;
-        var p = active.pages[index];
+        /* Analytical Spine Rotation + Cylindrical Fold Arc */
+        vec3 deformSheet(vec2 uv) {
+          float x = uv.x * uPageW;
+          float y = (uv.y - 0.5) * uPageH;
 
-        if (p.image) {
-          sheetEl.classList.add("is-image");
-          sheetEl.innerHTML = '<img src="' + p.image + '" alt="' + (p.alt || active.title) + '">';
-        } else {
-          sheetEl.classList.remove("is-image");
-          sheetEl.innerHTML =
-            "<div>" +
-              '<div class="romina-sheet-kicker">' + (p.kicker || "") + "</div>" +
-              "<h4>" + (p.heading || "") + "</h4>" +
-              (p.body || "") +
-            "</div>" +
-            '<div class="romina-sheet-folio">' + (p.folio || index + 1) + "</div>";
+          float p = clamp(uProgress, 0.0, 1.0);
+          float spineAngle = p * PI;
+
+          // Distance from spine normalized [0..1] + corner-tilt bias
+          float dist = uv.x;
+          float cornerBias = 1.0 + uTilt * (uv.y - 0.5) * 0.55;
+          float archPhase = sin(p * PI);
+
+          // Cylindrical curl wave traveling from outer edge toward spine
+          float wavePos = clamp((dist * cornerBias) - (1.0 - p) * 0.35, 0.0, 1.0);
+          float bend = uCurl * archPhase * sin(dist * PI) * uPageW * 0.26 * cornerBias;
+          float edgeCurl = uCurl * archPhase * pow(dist, 1.85) * sin((1.0 - p) * PI) * uPageW * 0.14;
+
+          // Subtle hover lift at outer edge when sheet is resting
+          float hoverZ = uHoverLift * pow(dist, 2.2) * (1.0 + uTilt * (uv.y - 0.5) * 0.8) * 0.14;
+
+          // Local sheet position before spine rotation
+          float localX = x * (1.0 - 0.045 * archPhase * uCurl * dist);
+          float localZ = bend + edgeCurl + hoverZ;
+
+          // Rotate sheet around spine (x = 0)
+          float cosA = cos(spineAngle);
+          float sinA = sin(spineAngle);
+
+          vec3 pos;
+          pos.x = localX * cosA - localZ * sinA;
+          pos.y = y;
+          pos.z = localX * sinA + localZ * cosA + uZOffset;
+          return pos;
         }
 
-        prevBtn.disabled = index === 0;
-        nextBtn.disabled = index === total - 1;
-        countEl.textContent = "Page " + (index + 1) + " of " + total;
+        void main() {
+          vUv = uv;
 
-        dotsEl.innerHTML = "";
-        active.pages.forEach(function (_, i) {
-          var dot = document.createElement("button");
-          dot.type = "button";
-          dot.className = "romina-page-dot" + (i === index ? " is-active" : "");
-          dot.setAttribute("aria-label", "Preview page " + (i + 1));
-          dot.addEventListener("click", function () {
-            index = i;
-            render();
+          vec3 pos = deformSheet(uv);
+
+          // Finite-difference deformed surface normal
+          float eps = 0.008;
+          vec3 pU = deformSheet(min(uv + vec2(eps, 0.0), vec2(1.0)));
+          vec3 pV = deformSheet(min(uv + vec2(0.0, eps), vec2(1.0)));
+          vec3 n = normalize(cross(pU - pos, pV - pos));
+
+          vBendShade = pos.z - uZOffset;
+          vWorldNormal = normalize(normalMatrix * n);
+          vec4 worldPos = modelMatrix * vec4(pos, 1.0);
+          vWorldPos = worldPos.xyz;
+
+          gl_Position = projectionMatrix * viewMatrix * worldPos;
+        }
+      `;
+
+      const fragmentShader = `
+        uniform sampler2D uFrontMap;
+        uniform sampler2D uBackMap;
+
+        varying vec2 vUv;
+        varying vec3 vWorldNormal;
+        varying float vBendShade;
+
+        void main() {
+          bool isFront = gl_FrontFacing;
+          vec2 sampleUv = isFront ? vUv : vec2(1.0 - vUv.x, vUv.y);
+          vec4 texColor = isFront ? texture2D(uFrontMap, sampleUv) : texture2D(uBackMap, sampleUv);
+
+          vec3 n = normalize(isFront ? vWorldNormal : -vWorldNormal);
+          vec3 lightDir = normalize(vec3(0.32, 0.55, 1.0));
+          vec3 viewDir = vec3(0.0, 0.0, 1.0);
+
+          float diff = max(dot(n, lightDir), 0.0);
+          // Soft studio ambient + directional paper shading + spine gutter shadow
+          float spineAO = smoothstep(0.0, 0.09, sampleUv.x) * 0.12 + 0.88;
+          float spec = pow(max(dot(reflect(-lightDir, n), viewDir), 0.0), 22.0) * 0.07;
+
+          float lighting = (0.70 + 0.34 * diff) * spineAO;
+          vec3 finalRgb = texColor.rgb * lighting + vec3(spec);
+
+          gl_FragColor = vec4(finalRgb, 1.0);
+        }
+      `;
+
+      return new THREE.ShaderMaterial({
+        uniforms,
+        vertexShader,
+        fragmentShader,
+        side: THREE.DoubleSide
+      });
+    }
+
+    /* ------------------------------------------------------------------
+       Three.js Book Scene & Drag/Flip Controller
+       ------------------------------------------------------------------ */
+    class FlipBookEngine {
+      constructor(THREE, container) {
+        this.THREE = THREE;
+        this.container = container;
+        this.pageW = 1.0;
+        this.pageH = 1.38; // Portrait book ratio matching threejs-page-flip (1 : 1.377)
+        this.sheets = [];
+        this.turnedCount = 0; // How many sheets lie on the left pile (0..N)
+        this.activeTurn = null;
+        this.dragState = null;
+        this.hoverSide = 0;   // +1 right, -1 left
+        this.hoverTilt = 0;
+        this.hoverCurrent = 0;
+        this.rafId = null;
+        this.running = false;
+
+        this.scene = new THREE.Scene();
+        this.camera = new THREE.PerspectiveCamera(34, 1, 0.1, 30);
+        this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+        this.renderer.outputColorSpace = THREE.SRGBColorSpace;
+        container.appendChild(this.renderer.domElement);
+
+        this.bookGroup = new THREE.Group();
+        this.scene.add(this.bookGroup);
+
+        // Soft ambient drop shadow plane behind the spread
+        const shadowGeo = new THREE.PlaneGeometry(this.pageW * 2.12, this.pageH * 1.06);
+        const shadowMat = new THREE.MeshBasicMaterial({
+          color: 0x000000,
+          transparent: true,
+          opacity: 0.42
+        });
+        this.tableShadow = new THREE.Mesh(shadowGeo, shadowMat);
+        this.tableShadow.position.z = -0.06;
+        this.bookGroup.add(this.tableShadow);
+
+        this.bindEvents();
+        this.resize();
+      }
+
+      async loadBook(sides) {
+        const THREE = this.THREE;
+        // Clear old sheets
+        this.sheets.forEach((s) => {
+          this.bookGroup.remove(s.mesh);
+          s.mesh.geometry.dispose();
+          s.mesh.material.dispose();
+        });
+        this.sheets = [];
+        this.turnedCount = 0;
+        this.activeTurn = null;
+
+        const totalSides = sides.length;
+        let loaded = 0;
+        loaderEl.hidden = false;
+        loaderText.textContent = `Preparing the pages 0 / ${totalSides}`;
+
+        const loader = new THREE.TextureLoader();
+        const maxAniso = Math.min(this.renderer.capabilities.getMaxAnisotropy(), 8);
+
+        const loadTex = (url) =>
+          new Promise((resolve) => {
+            loader.load(
+              url,
+              (tex) => {
+                tex.colorSpace = THREE.SRGBColorSpace;
+                tex.anisotropy = maxAniso;
+                loaded++;
+                loaderText.textContent = `Preparing the pages ${loaded} / ${totalSides}`;
+                resolve(tex);
+              },
+              undefined,
+              () => {
+                loaded++;
+                loaderText.textContent = `Preparing the pages ${loaded} / ${totalSides}`;
+                resolve(new THREE.Texture());
+              }
+            );
           });
-          dotsEl.appendChild(dot);
+
+        const textures = await Promise.all(sides.map(loadTex));
+
+        // Pair front + back textures onto physical subdivided sheets (spine at x = 0)
+        const sheetCount = Math.ceil(textures.length / 2);
+        const sharedGeo = new THREE.PlaneGeometry(this.pageW, this.pageH, 48, 64);
+        // PlaneGeometry UVs already map [0..1] across X and Y; vertex shader positions from UV
+
+        for (let i = 0; i < sheetCount; i++) {
+          const frontTex = textures[i * 2];
+          const backTex = textures[i * 2 + 1] || textures[i * 2];
+          const mat = createPaperMaterial(THREE, frontTex, backTex, this.pageW, this.pageH);
+          const mesh = new THREE.Mesh(sharedGeo, mat);
+          mesh.frustumCulled = false;
+          this.bookGroup.add(mesh);
+
+          this.sheets.push({
+            index: i,
+            mesh,
+            uniforms: mat.uniforms,
+            progress: 0,
+            curl: 0,
+            tilt: 0
+          });
+        }
+
+        this.updateStackOrder();
+        this.updateUI();
+        loaderEl.hidden = true;
+      }
+
+      updateStackOrder() {
+        const N = this.sheets.length;
+        const step = 0.0022;
+        for (let i = 0; i < N; i++) {
+          const s = this.sheets[i];
+          const isTurning =
+            (this.activeTurn && this.activeTurn.sheetIndex === i) ||
+            (this.dragState && this.dragState.sheetIndex === i);
+
+          if (isTurning) {
+            // Turning sheet rises cleanly above both piles so resting pages never poke through
+            s.uniforms.uZOffset.value = N * step + 0.012;
+          } else if (i < this.turnedCount) {
+            // Left pile: most recently turned sheet sits highest
+            s.progress = 1;
+            s.curl = 0;
+            s.uniforms.uProgress.value = 1;
+            s.uniforms.uCurl.value = 0;
+            s.uniforms.uZOffset.value = (i + 1) * step;
+          } else {
+            // Right pile: next sheet to turn sits highest
+            s.progress = 0;
+            s.curl = 0;
+            s.uniforms.uProgress.value = 0;
+            s.uniforms.uCurl.value = 0;
+            s.uniforms.uZOffset.value = (N - i) * step;
+          }
+        }
+
+        // Center closed cover or open spread gracefully
+        const openRatio =
+          this.turnedCount === 0 && !this.activeTurn && !this.dragState
+            ? 0
+            : this.turnedCount === N && !this.activeTurn && !this.dragState
+            ? 2
+            : 1;
+        this.targetCenterX = openRatio === 0 ? -this.pageW * 0.5 : openRatio === 2 ? this.pageW * 0.5 : 0;
+
+        // Resize table shadow to fit single closed cover vs open 2-page spread
+        this.tableShadow.visible = openRatio === 1;
+      }
+
+      updateUI() {
+        const N = this.sheets.length;
+        if (this.turnedCount === 0) {
+          countEl.textContent = "Cover";
+        } else if (this.turnedCount >= N) {
+          countEl.textContent = "End";
+        } else {
+          const leftSide = this.turnedCount * 2;
+          const rightSide = leftSide + 1;
+          countEl.textContent = `${leftSide} — ${rightSide}`;
+        }
+        prevBtn.disabled = this.turnedCount <= 0 && !this.activeTurn;
+        nextBtn.disabled = this.turnedCount >= N && !this.activeTurn;
+      }
+
+      turnForward(tilt = 0.15) {
+        if (this.activeTurn || this.dragState) return;
+        if (this.turnedCount >= this.sheets.length) return;
+        const idx = this.turnedCount;
+        this.startTurnAnimation(idx, 0, 1, tilt, 0.58);
+      }
+
+      turnBackward(tilt = -0.15) {
+        if (this.activeTurn || this.dragState) return;
+        if (this.turnedCount <= 0) return;
+        const idx = this.turnedCount - 1;
+        this.startTurnAnimation(idx, 1, 0, tilt, 0.58);
+      }
+
+      resetToCover() {
+        this.activeTurn = null;
+        this.dragState = null;
+        this.turnedCount = 0;
+        this.updateStackOrder();
+        this.updateUI();
+      }
+
+      startTurnAnimation(sheetIndex, fromP, toP, tilt, duration = 0.52) {
+        this.activeTurn = {
+          sheetIndex,
+          fromP,
+          toP,
+          tilt,
+          elapsed: 0,
+          duration
+        };
+        this.updateStackOrder();
+      }
+
+      resize() {
+        if (!this.container) return;
+        const w = this.container.clientWidth || 800;
+        const h = this.container.clientHeight || 540;
+        this.camera.aspect = w / h;
+
+        // Fit full 2-page spread plus page-curl headroom inside viewport on both desktop & mobile
+        const spreadW = this.pageW * 2.28;
+        const spreadH = this.pageH * 1.24;
+        const fovRad = (this.camera.fov * Math.PI) / 180;
+        const distH = (spreadH / 2) / Math.tan(fovRad / 2);
+        const distW = (spreadW / 2) / (Math.tan(fovRad / 2) * this.camera.aspect);
+        this.camera.position.set(0, -0.04, Math.max(distH, distW));
+        this.camera.lookAt(0, 0, 0);
+        this.camera.updateProjectionMatrix();
+
+        this.renderer.setSize(w, h, false);
+      }
+
+      bindEvents() {
+        const el = this.renderer.domElement;
+
+        const getNormalizedPointer = (e) => {
+          const rect = el.getBoundingClientRect();
+          const nx = ((e.clientX - rect.left) / rect.width) * 2 - 1;  // -1 left .. +1 right
+          const ny = -(((e.clientY - rect.top) / rect.height) * 2 - 1); // -1 bottom .. +1 top
+          return { nx, ny, rect };
+        };
+
+        el.addEventListener("pointermove", (e) => {
+          const { nx, ny } = getNormalizedPointer(e);
+
+          if (this.dragState) {
+            const ds = this.dragState;
+            const span = Math.max(ds.rectWidth * 0.46, 140);
+            const dx = e.clientX - ds.startX;
+            let rawP = ds.direction === 1 ? -dx / span : 1 - dx / span;
+            ds.progress = Math.max(0.01, Math.min(0.99, rawP));
+            ds.moved = Math.max(ds.moved, Math.abs(dx));
+            ds.tilt = Math.max(-0.85, Math.min(0.85, ny * 0.85));
+
+            const now = performance.now();
+            const dt = Math.max(now - ds.lastTime, 8);
+            ds.velocity = (ds.progress - ds.lastP) / (dt / 1000);
+            ds.lastP = ds.progress;
+            ds.lastTime = now;
+
+            const s = this.sheets[ds.sheetIndex];
+            s.uniforms.uProgress.value = ds.progress;
+            s.uniforms.uCurl.value = 1.05;
+            s.uniforms.uTilt.value = ds.tilt;
+            return;
+          }
+
+          // Hover corner lift
+          if (nx >= -0.05 && this.turnedCount < this.sheets.length) {
+            this.hoverSide = 1;
+            this.hoverTilt = ny * 0.8;
+          } else if (nx < -0.05 && this.turnedCount > 0) {
+            this.hoverSide = -1;
+            this.hoverTilt = ny * 0.8;
+          } else {
+            this.hoverSide = 0;
+          }
+        });
+
+        el.addEventListener("pointerleave", () => {
+          this.hoverSide = 0;
+        });
+
+        el.addEventListener("pointerdown", (e) => {
+          if (this.activeTurn || this.sheets.length === 0) return;
+          const { nx, ny, rect } = getNormalizedPointer(e);
+
+          // Closed cover sits centered, so clicking anywhere on cover turns forward
+          const forwardZone = this.turnedCount === 0 ? nx > -0.65 : nx >= 0;
+          let direction = 0;
+          let sheetIndex = -1;
+
+          if (forwardZone && this.turnedCount < this.sheets.length) {
+            direction = 1; // right -> left
+            sheetIndex = this.turnedCount;
+          } else if (!forwardZone && this.turnedCount > 0) {
+            direction = -1; // left -> right
+            sheetIndex = this.turnedCount - 1;
+          }
+
+          if (sheetIndex === -1) return;
+
+          el.setPointerCapture(e.pointerId);
+          this.container.classList.add("is-dragging");
+
+          const startP = direction === 1 ? 0.02 : 0.98;
+          this.dragState = {
+            pointerId: e.pointerId,
+            sheetIndex,
+            direction,
+            startX: e.clientX,
+            rectWidth: rect.width,
+            progress: startP,
+            lastP: startP,
+            lastTime: performance.now(),
+            velocity: 0,
+            moved: 0,
+            tilt: Math.max(-0.85, Math.min(0.85, ny * 0.85))
+          };
+          this.updateStackOrder();
+        });
+
+        const finishPointer = (e) => {
+          if (!this.dragState || e.pointerId !== this.dragState.pointerId) return;
+          const ds = this.dragState;
+          this.dragState = null;
+          this.container.classList.remove("is-dragging");
+
+          // Click-to-turn if barely dragged; otherwise commit or snap back with velocity
+          let completeTurn = false;
+          if (ds.moved < 10) {
+            completeTurn = true;
+          } else if (ds.direction === 1) {
+            completeTurn = ds.progress > 0.34 || ds.velocity > 0.85;
+          } else {
+            completeTurn = ds.progress < 0.66 || ds.velocity < -0.85;
+          }
+
+          const targetP =
+            ds.direction === 1
+              ? completeTurn ? 1 : 0
+              : completeTurn ? 0 : 1;
+
+          const remaining = Math.abs(targetP - ds.progress);
+          const speedBoost = Math.min(Math.abs(ds.velocity) * 0.08, 0.2);
+          const duration = Math.max(0.2, remaining * 0.52 - speedBoost);
+
+          this.startTurnAnimation(ds.sheetIndex, ds.progress, targetP, ds.tilt, duration);
+        };
+
+        el.addEventListener("pointerup", finishPointer);
+        el.addEventListener("pointercancel", finishPointer);
+      }
+
+      start() {
+        if (this.running) return;
+        this.running = true;
+        let last = performance.now();
+
+        const tick = (now) => {
+          if (!this.running) return;
+          const dt = Math.min((now - last) / 1000, 0.05);
+          last = now;
+
+          // Smoothly center closed cover vs open spread
+          const desiredX = this.targetCenterX || 0;
+          this.bookGroup.position.x += (desiredX - this.bookGroup.position.x) * Math.min(1, dt * 8);
+
+          // Step active release/click turn animation
+          if (this.activeTurn) {
+            const t = this.activeTurn;
+            t.elapsed += dt;
+            const k = Math.min(t.elapsed / t.duration, 1);
+            // Cubic ease-out landing
+            const eased = 1 - Math.pow(1 - k, 3);
+            const p = t.fromP + (t.toP - t.fromP) * eased;
+
+            const s = this.sheets[t.sheetIndex];
+            s.uniforms.uProgress.value = p;
+            s.uniforms.uCurl.value = 1.0;
+            s.uniforms.uTilt.value = t.tilt * (1 - k * 0.4);
+            s.uniforms.uHoverLift.value = 0;
+
+            if (k >= 1) {
+              if (t.toP === 1 && t.sheetIndex === this.turnedCount) {
+                this.turnedCount++;
+              } else if (t.toP === 0 && t.sheetIndex === this.turnedCount - 1) {
+                this.turnedCount--;
+              }
+              this.activeTurn = null;
+              this.updateStackOrder();
+              this.updateUI();
+            }
+          }
+
+          // Apply subtle hover lift to top resting sheet
+          const wantHover = !this.activeTurn && !this.dragState && this.hoverSide !== 0 ? 1 : 0;
+          this.hoverCurrent += (wantHover - this.hoverCurrent) * Math.min(1, dt * 10);
+
+          for (let i = 0; i < this.sheets.length; i++) {
+            const u = this.sheets[i].uniforms;
+            const isRightTop = this.hoverSide === 1 && i === this.turnedCount;
+            const isLeftTop = this.hoverSide === -1 && i === this.turnedCount - 1;
+            if (!this.activeTurn && !this.dragState && (isRightTop || isLeftTop)) {
+              u.uHoverLift.value = (isRightTop ? 1 : -1) * this.hoverCurrent;
+              u.uTilt.value = this.hoverTilt;
+            } else if (
+              (!this.activeTurn || this.activeTurn.sheetIndex !== i) &&
+              (!this.dragState || this.dragState.sheetIndex !== i)
+            ) {
+              u.uHoverLift.value = 0;
+            }
+          }
+
+          this.renderer.render(this.scene, this.camera);
+          this.rafId = requestAnimationFrame(tick);
+        };
+
+        this.rafId = requestAnimationFrame(tick);
+      }
+
+      stop() {
+        this.running = false;
+        if (this.rafId) cancelAnimationFrame(this.rafId);
+      }
+    }
+
+    /* ------------------------------------------------------------------
+       Modal Open / Close & Controls Wiring
+       ------------------------------------------------------------------ */
+    async function openBookModal(bookKey, triggerBtn) {
+      const book = BOOKS[bookKey];
+      if (!book) return;
+
+      openerEl = triggerBtn || null;
+      titleEl.textContent = book.title;
+      buyEl.href = book.buyUrl;
+
+      modal.hidden = false;
+      document.body.style.overflow = "hidden";
+
+      if (!THREE) {
+        loaderEl.hidden = false;
+        loaderText.textContent = "Loading 3D engine...";
+        THREE = await import("https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js");
+      }
+
+      if (!engine) {
+        engine = new FlipBookEngine(THREE, stageEl);
+        window.addEventListener("resize", () => {
+          if (!modal.hidden && engine) engine.resize();
         });
       }
 
-      function close() {
-        modal.hidden = true;
-        document.body.style.overflow = "";
-        if (opener) opener.focus();
-      }
+      engine.resize();
+      engine.start();
+      await engine.loadBook(book.sides);
+      engine.resize();
+    }
 
-      document.querySelectorAll("[data-open-book]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          var book = BOOKS[btn.getAttribute("data-open-book")];
-          if (!book) return;
-          active = book;
-          index = 0;
-          opener = btn;
-          titleEl.textContent = book.title;
-          buyEl.href = book.buyUrl;
-          render();
-          modal.hidden = false;
-          document.body.style.overflow = "hidden";
-        });
-      });
+    function closeBookModal() {
+      modal.hidden = true;
+      document.body.style.overflow = "";
+      if (engine) engine.stop();
+      if (openerEl) openerEl.focus();
+    }
 
-      modal.querySelectorAll("[data-close-book]").forEach(function (el) {
-        el.addEventListener("click", close);
+    document.querySelectorAll("[data-open-book]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        openBookModal(btn.getAttribute("data-open-book"), btn);
       });
+    });
 
-      prevBtn.addEventListener("click", function () {
-        if (index > 0) { index--; render(); }
-      });
+    modal.querySelectorAll("[data-close-book]").forEach((el) => {
+      el.addEventListener("click", closeBookModal);
+    });
 
-      nextBtn.addEventListener("click", function () {
-        if (active && index < active.pages.length - 1) { index++; render(); }
-      });
+    prevBtn.addEventListener("click", () => engine && engine.turnBackward());
+    nextBtn.addEventListener("click", () => engine && engine.turnForward());
+    resetBtn.addEventListener("click", () => engine && engine.resetToCover());
 
-      document.addEventListener("keydown", function (e) {
-        if (modal.hidden) return;
-        if (e.key === "Escape") close();
-        if (e.key === "ArrowLeft" && index > 0) { index--; render(); }
-        if (e.key === "ArrowRight" && active && index < active.pages.length - 1) { index++; render(); }
-      });
-    })();
+    document.addEventListener("keydown", (e) => {
+      if (modal.hidden) return;
+      if (e.key === "Escape") closeBookModal();
+      if (e.key === "ArrowLeft" && engine) engine.turnBackward();
+      if (e.key === "ArrowRight" && engine) engine.turnForward();
+      if (e.key === "Home" && engine) engine.resetToCover();
+    });
   </script>
 
   {% include footer.html %}
