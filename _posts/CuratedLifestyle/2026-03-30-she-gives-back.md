@@ -15,31 +15,6 @@ _thumbnail: /images/curated/IMG_5786.webp
 ---
 
 <style>
-.post-page .post-hero {
-  height: auto;
-  min-height: 0;
-  aspect-ratio: 16 / 9;
-}
-.post-page .post-hero::after {
-  background-position: 50% 12%;
-  animation: none;
-}
-.post-page .post-hero-content {
-  padding-bottom: clamp(24px, 3vw, 56px);
-}
-@media (max-width: 850px) {
-  .post-page .post-hero {
-    aspect-ratio: auto;
-    padding-top: calc(80px + 56.25vw);
-    background-image: none;
-  }
-  .post-page .post-hero::after {
-    inset: 80px 0 auto;
-    aspect-ratio: 16 / 9;
-  }
-  .post-page .post-hero-content { padding-top: 16px; }
-  .post-page .post-hero-overlay { background: linear-gradient(transparent 45%, #000 85%); }
-}
 .post-content .gallery.she-portraits {
   display: flex;
   align-items: center;
