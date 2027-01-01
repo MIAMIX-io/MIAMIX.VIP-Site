@@ -8,37 +8,13 @@ cover_image: /images/curated/Mothers-Day-Adriana-9.webp
 external_url: www.victoriassecret.com
 channel: [Curated Lifestyle]
 business_name: Victoria Secret
+author: "Romina Nabhen"
 featured: false
 _thumbnail: >-
   /images/curated/Mothers-Day-Adriana-9.webp
 ---
 
 <style>
-/* Keep the title below the faces even when it wraps. */
-.post-page .post-hero {
-  height: auto;
-  min-height: 0;
-  padding-top: 46vw;
-  background: #000;
-}
-.post-page .post-hero::before { display: none; }
-.post-page .post-hero::after {
-  inset: 0 0 auto;
-  aspect-ratio: 4 / 3;
-  background-position: center;
-  animation: none;
-}
-.post-page .post-hero-overlay {
-  background: linear-gradient(transparent 32vw, rgba(0,0,0,.62) 49vw, #000 75vw);
-}
-.post-page .post-hero-content { padding-bottom: 36px; }
-@media (max-width: 850px) {
-  .post-page .post-hero { padding-top: calc(80px + 70vw); }
-  .post-page .post-hero::after { top: 80px; }
-  .post-page .post-hero-overlay {
-    background: linear-gradient(transparent calc(80px + 48vw), #000 calc(80px + 75vw));
-  }
-}
 .post-content .gallery.mothers-portraits {
   display: flex;
   justify-content: center;
