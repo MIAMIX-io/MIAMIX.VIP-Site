@@ -21,7 +21,7 @@ layout: null
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/channel.css">
-  <link rel="stylesheet" href="/assets/css/creator.css?v=5">
+  <link rel="stylesheet" href="/assets/css/creator.css?v=6">
   <link rel="stylesheet" href="/assets/css/creator-cards.css?v=3">
   <link rel="stylesheet" href="/assets/css/romina-podcast.css?v=3">
   <style>
@@ -50,7 +50,35 @@ layout: null
       color: #fff;
     }
 
-    /* 2. Bigger 3D Book Stage & Compact Top/Bottom Bars (immune to global site.css footer padding) */
+    /* 2. Unboxed 4 Pillars — plain editorial metadata line with pink middots */
+    .curated-page .romina-book-pillars {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 30px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0;
+      row-gap: 8px;
+    }
+    .curated-page .romina-book-pillars li {
+      font-size: 12px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      font-weight: 300;
+      color: #ccc;
+      padding: 0;
+      border: 0;
+      background: none;
+    }
+    .curated-page .romina-book-pillars li + li::before {
+      content: "·";
+      color: #E12BC0;
+      margin: 0 12px;
+      font-weight: 500;
+    }
+
+    /* 3. Bigger 3D Book Stage & Compact Top/Bottom Bars (immune to global site.css footer padding) */
     .romina-book-modal {
       padding: 12px;
     }
@@ -407,7 +435,7 @@ layout: null
         uProgress: { value: 0 },     // 0 = flat right, 1 = flat left
         uCurl: { value: 0 },         // curl intensity (0 at rest, peaks mid-turn)
         uTilt: { value: 0 },         // fold axis angle from upper/lower corner grab
-        uHoverLift: { value: 0 },    // subtle corner lift on hover
+        uHoverLift: { value: 0 },    // subtle corner lift on hover (always >= 0)
         uZOffset: { value: 0 },      // resting pile stack height
         uPageW: { value: pageW },
         uPageH: { value: pageH }
@@ -424,8 +452,6 @@ layout: null
 
         varying vec2 vUv;
         varying vec3 vWorldNormal;
-        varying vec3 vWorldPos;
-        varying float vBendShade;
 
         const float PI = 3.141592653589793;
 
@@ -437,50 +463,50 @@ layout: null
           float p = clamp(uProgress, 0.0, 1.0);
           float spineAngle = p * PI;
 
-          // Distance from spine normalized [0..1] + corner-tilt bias
+          // Distance from spine normalized [0..1] + clamped positive corner-tilt bias
           float dist = uv.x;
-          float cornerBias = 1.0 + uTilt * (uv.y - 0.5) * 0.55;
+          float cornerBias = clamp(1.0 + uTilt * (uv.y - 0.5) * 0.55, 0.45, 1.55);
           float archPhase = sin(p * PI);
 
-          // Cylindrical curl wave traveling from outer edge toward spine
-          float bend = uCurl * archPhase * sin(dist * PI) * uPageW * 0.24 * cornerBias;
-          float edgeCurl = uCurl * archPhase * pow(dist, 1.85) * sin((1.0 - p) * PI) * uPageW * 0.13;
+          // Cylindrical curl wave (applied in world +Z so turning sheets always arch toward camera)
+          float bend = uCurl * archPhase * sin(dist * PI) * uPageW * 0.22 * cornerBias;
+          float edgeCurl = uCurl * archPhase * pow(dist, 1.85) * sin((1.0 - p) * PI) * uPageW * 0.11;
 
-          // Subtle hover lift at outer edge when sheet is resting
-          float hoverZ = uHoverLift * pow(dist, 2.2) * (1.0 + uTilt * (uv.y - 0.5) * 0.8) * 0.12;
+          // Subtle hover lift strictly toward camera (+Z), never dipping into resting pile
+          float cornerWeight = clamp(0.65 + uTilt * (uv.y - 0.5) * 0.7, 0.15, 1.35);
+          float hoverWorldZ = max(uHoverLift, 0.0) * pow(dist, 2.2) * cornerWeight * 0.085;
 
-          // Local sheet position before spine rotation
+          // Foreshorten X slightly while curled so sheet length stays physically consistent
           float localX = x * (1.0 - 0.042 * archPhase * uCurl * dist);
-          float localZ = bend + edgeCurl + hoverZ;
 
-          // Rotate sheet around spine (x = 0)
+          // Rotate sheet around spine (x = 0) and lift arch + hover cleanly in +Z
           float cosA = cos(spineAngle);
           float sinA = sin(spineAngle);
 
           vec3 pos;
-          pos.x = localX * cosA - localZ * sinA;
+          pos.x = localX * cosA;
           pos.y = y;
-          pos.z = localX * sinA + localZ * cosA + uZOffset;
+          pos.z = localX * sinA + bend + edgeCurl + hoverWorldZ + uZOffset;
           return pos;
         }
 
         void main() {
           vUv = uv;
-
           vec3 pos = deformSheet(uv);
 
-          // Finite-difference deformed surface normal
+          // Central finite differences so outer boundary vertices (uv = 1.0 or 0.0) never divide by zero / NaN
           float eps = 0.008;
-          vec3 pU = deformSheet(min(uv + vec2(eps, 0.0), vec2(1.0)));
-          vec3 pV = deformSheet(min(uv + vec2(0.0, eps), vec2(1.0)));
-          vec3 n = normalize(cross(pU - pos, pV - pos));
+          float u0 = max(uv.x - eps, 0.0);
+          float u1 = min(uv.x + eps, 1.0);
+          float v0 = max(uv.y - eps, 0.0);
+          float v1 = min(uv.y + eps, 1.0);
 
-          vBendShade = pos.z - uZOffset;
+          vec3 dU = deformSheet(vec2(u1, uv.y)) - deformSheet(vec2(u0, uv.y));
+          vec3 dV = deformSheet(vec2(uv.x, v1)) - deformSheet(vec2(uv.x, v0));
+          vec3 n = normalize(cross(dU, dV));
+
           vWorldNormal = normalize(normalMatrix * n);
-          vec4 worldPos = modelMatrix * vec4(pos, 1.0);
-          vWorldPos = worldPos.xyz;
-
-          gl_Position = projectionMatrix * viewMatrix * worldPos;
+          gl_Position = projectionMatrix * modelViewMatrix * vec4(pos, 1.0);
         }
       `;
 
@@ -490,7 +516,6 @@ layout: null
 
         varying vec2 vUv;
         varying vec3 vWorldNormal;
-        varying float vBendShade;
 
         void main() {
           bool isFront = gl_FrontFacing;
@@ -504,9 +529,9 @@ layout: null
           float diff = max(dot(n, lightDir), 0.0);
           // Soft studio ambient + directional paper shading + spine gutter shadow
           float spineAO = smoothstep(0.0, 0.09, sampleUv.x) * 0.12 + 0.88;
-          float spec = pow(max(dot(reflect(-lightDir, n), viewDir), 0.0), 22.0) * 0.07;
+          float spec = pow(max(dot(reflect(-lightDir, n), viewDir), 0.0), 22.0) * 0.06;
 
-          float lighting = (0.70 + 0.34 * diff) * spineAO;
+          float lighting = (0.72 + 0.32 * diff) * spineAO;
           vec3 finalRgb = texColor.rgb * lighting + vec3(spec);
 
           gl_FragColor = vec4(finalRgb, 1.0);
@@ -541,7 +566,6 @@ layout: null
         this.running = false;
 
         this.scene = new THREE.Scene();
-        // Tight near/far clip planes eliminate WebGL depth z-fighting on stacked paper edges
         this.camera = new THREE.PerspectiveCamera(30, 1, 0.8, 12);
         this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
         this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
@@ -552,14 +576,14 @@ layout: null
         this.scene.add(this.bookGroup);
 
         // Soft ambient drop shadow plane behind the spread
-        const shadowGeo = new THREE.PlaneGeometry(this.pageW * 2.06, this.pageH * 1.04);
+        const shadowGeo = new THREE.PlaneGeometry(this.pageW * 2.04, this.pageH * 1.03);
         const shadowMat = new THREE.MeshBasicMaterial({
           color: 0x000000,
           transparent: true,
           opacity: 0.45
         });
         this.tableShadow = new THREE.Mesh(shadowGeo, shadowMat);
-        this.tableShadow.position.z = -0.05;
+        this.tableShadow.position.z = -0.04;
         this.bookGroup.add(this.tableShadow);
 
         this.bindEvents();
@@ -568,7 +592,6 @@ layout: null
 
       async loadBook(sides) {
         const THREE = this.THREE;
-        // Clear old sheets
         this.sheets.forEach((s) => {
           this.bookGroup.remove(s.mesh);
           s.mesh.geometry.dispose();
@@ -593,6 +616,8 @@ layout: null
               (tex) => {
                 tex.colorSpace = THREE.SRGBColorSpace;
                 tex.anisotropy = maxAniso;
+                tex.wrapS = THREE.ClampToEdgeWrapping;
+                tex.wrapT = THREE.ClampToEdgeWrapping;
                 loaded++;
                 loaderText.textContent = `Preparing the pages ${loaded} / ${totalSides}`;
                 resolve(tex);
@@ -608,7 +633,6 @@ layout: null
 
         const textures = await Promise.all(sides.map(loadTex));
 
-        // Pair front + back textures onto physical subdivided sheets (spine at x = 0)
         const sheetCount = Math.ceil(textures.length / 2);
         const sharedGeo = new THREE.PlaneGeometry(this.pageW, this.pageH, 48, 64);
 
@@ -637,40 +661,48 @@ layout: null
 
       updateStackOrder() {
         const N = this.sheets.length;
-        const step = 0.0032;
+        const turningIdx = this.activeTurn
+          ? this.activeTurn.sheetIndex
+          : this.dragState
+          ? this.dragState.sheetIndex
+          : -1;
+
+        // Render only the 1 visible resting sheet on each pile (+ any actively turning sheet)
+        let topLeft = this.turnedCount - 1;
+        if (topLeft === turningIdx) topLeft = this.turnedCount - 2;
+
+        let topRight = this.turnedCount;
+        if (topRight === turningIdx) topRight = this.turnedCount + 1;
+
         for (let i = 0; i < N; i++) {
           const s = this.sheets[i];
-          const isTurning =
-            (this.activeTurn && this.activeTurn.sheetIndex === i) ||
-            (this.dragState && this.dragState.sheetIndex === i);
+          const isTurning = i === turningIdx;
+          const isVisibleLeft = i === topLeft;
+          const isVisibleRight = i === topRight;
 
-          // Hide buried sheets deeper than 2 below top of each pile so outer edges stay razor-clean
-          const isTopLeft = i === this.turnedCount - 1 || i === this.turnedCount - 2;
-          const isTopRight = i === this.turnedCount || i === this.turnedCount + 1;
-          s.mesh.visible = isTurning || isTopLeft || isTopRight;
+          s.mesh.visible = isTurning || isVisibleLeft || isVisibleRight;
 
           if (isTurning) {
-            s.uniforms.uZOffset.value = N * step + 0.015;
+            s.uniforms.uZOffset.value = 0.012;
           } else if (i < this.turnedCount) {
             s.progress = 1;
             s.curl = 0;
             s.uniforms.uProgress.value = 1;
             s.uniforms.uCurl.value = 0;
-            s.uniforms.uZOffset.value = (i + 1) * step;
+            s.uniforms.uZOffset.value = 0.001;
           } else {
             s.progress = 0;
             s.curl = 0;
             s.uniforms.uProgress.value = 0;
             s.uniforms.uCurl.value = 0;
-            s.uniforms.uZOffset.value = (N - i) * step;
+            s.uniforms.uZOffset.value = 0.002;
           }
         }
 
-        // Center closed cover or open spread gracefully
         const openRatio =
-          this.turnedCount === 0 && !this.activeTurn && !this.dragState
+          this.turnedCount === 0 && turningIdx === -1
             ? 0
-            : this.turnedCount === N && !this.activeTurn && !this.dragState
+            : this.turnedCount === N && turningIdx === -1
             ? 2
             : 1;
         this.targetCenterX = openRatio === 0 ? -this.pageW * 0.5 : openRatio === 2 ? this.pageW * 0.5 : 0;
@@ -732,7 +764,6 @@ layout: null
         const h = this.container.clientHeight || 620;
         this.camera.aspect = w / h;
 
-        // Tight framing so the book fills ~90% of stage height/width while leaving curl room
         const spreadW = this.pageW * 2.10;
         const spreadH = this.pageH * 1.07;
         const fovRad = (this.camera.fov * Math.PI) / 180;
@@ -911,7 +942,8 @@ layout: null
             const isRightTop = this.hoverSide === 1 && i === this.turnedCount;
             const isLeftTop = this.hoverSide === -1 && i === this.turnedCount - 1;
             if (!this.activeTurn && !this.dragState && (isRightTop || isLeftTop)) {
-              u.uHoverLift.value = (isRightTop ? 1 : -1) * this.hoverCurrent;
+              // Always positive so both left and right top pages lift cleanly toward +Z
+              u.uHoverLift.value = this.hoverCurrent;
               u.uTilt.value = this.hoverTilt;
             } else if (
               (!this.activeTurn || this.activeTurn.sheetIndex !== i) &&
