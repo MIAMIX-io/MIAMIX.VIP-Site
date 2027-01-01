@@ -15,36 +15,6 @@ _thumbnail: /images/curated/luxury-meets-heart/369a2796.webp
 ---
 
 <style>
-/* Keep all five guests visible, with room for the title beneath the certificates. */
-.post-page .post-hero {
-  flex-direction: column;
-  align-items: center;
-  height: auto;
-  min-height: 0;
-  padding-top: 80px;
-  background-image: none;
-}
-.post-page .post-hero::after {
-  position: relative;
-  order: -1;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  background-size: cover;
-  background-position: 50% 40%;
-  background-repeat: no-repeat;
-  animation: none;
-}
-.post-page .post-hero-content {
-  margin-top: -4vw;
-  padding-bottom: clamp(32px, 5vw, 64px);
-}
-.post-page .post-hero-overlay {
-  background: linear-gradient(transparent 45%, rgba(0,0,0,.16) 60%, #000 88%);
-}
-@media (max-width: 700px) {
-  .post-page .post-hero-content { margin-top: 20px; }
-  .post-page .post-hero-overlay { background: linear-gradient(transparent 50%, #000 85%); }
-}
 .post-content .gallery--carousel[data-ratio="3:2"] .carousel-slide {
   height: min(52vw, 786.67px);
 }
@@ -128,6 +98,6 @@ Jimmy Choo Coral Gables played a vital role in shaping the event’s success. Th
 
 The event was made possible by Doral Genesis, a luxury automotive brand known for refined design, innovation, and an elevated client journey. Beyond its commitment to excellence, Doral Genesis continues to demonstrate leadership in community engagement, supporting initiatives that bridge luxury with meaningful social impact.
 
-What made An Afternoon with Purpose truly special was its sense of intention. This was not merely a social gathering or a shopping moment, but a thoughtfully curated experience designed to foster awareness and generosity. As guests departed, they carried with them more than memories of a beautiful afternoon they left with a renewed belief that when luxury meets heart, real impact follows.
+What made An Afternoon with Purpose truly special was its sense of intention. This was not merely a social gathering or a shopping moment, but a thoughtfully curated experience designed to foster awareness and generosity. As guests departed, they carried them more than memories of a beautiful afternoon they left with a renewed belief that when luxury meets heart, real impact follows.
 
 {% include gallery.html folder="/images/curated/luxury-meets-heart" images="369a2685.webp|369a2803.webp|369a2757.webp" type="carousel" ratio="3:2" %}
