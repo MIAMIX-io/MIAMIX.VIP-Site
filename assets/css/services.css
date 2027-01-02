@@ -76,7 +76,7 @@
   color: #fff; font-size: 21px; font-weight: 300; cursor: pointer;
   transition: color .3s, border-color .3s, background .3s, transform .15s;
 }
-.arrow-btn:hover { color: var(--primary-pink); border-color: var(--primary-pink); background: rgba(225,43,192,.1); }
+.arrow-btn:hover { color: var(--primary-pink); border-color: var(--primary-pink); background: rgba(225,54,196,.1); }
 .arrow-btn:active { transform: scale(.94); }
 
 /* Gallery: full-bleed, gradient on the text side so photos stay bright */

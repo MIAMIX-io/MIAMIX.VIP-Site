@@ -27,7 +27,7 @@
 .post-hero-eyebrow {
   display: block; font-family: "gotti-variable", "transat", "Jost", sans-serif; font-size: 0.78rem; font-weight: 400;
   font-style: normal; font-synthesis: none;
-  letter-spacing: 0.28em; text-transform: uppercase; color: #E12BC0; margin-bottom: 16px;
+  letter-spacing: 0.28em; text-transform: uppercase; color: #E136C4; margin-bottom: 16px;
 }
 .post-hero-title {
   font-family: 'transat', 'Jost', sans-serif; font-weight: 200; text-transform: uppercase;
@@ -50,8 +50,8 @@
 .post-content h2, .post-content h3 { font-weight: 300; text-transform: uppercase; letter-spacing: 0.04em; margin: 56px 0 20px; color: #fff; }
 .post-content h2 { font-size: 1.9rem; line-height: 1.2; }
 .post-content h3 { font-size: 1.45rem; line-height: 1.3; }
-.post-content a { color: #E12BC0; text-decoration: none; border-bottom: 1px solid rgba(225,43,192,0.5); }
-.post-content blockquote { border-left: 3px solid #E12BC0; padding-left: 24px; margin: 48px 0; font-family: "zeitung", "transat", "Jost", sans-serif; font-style: italic; font-weight: 100; font-synthesis: none; font-size: 22px; line-height: 1.6; color: #fff; }
+.post-content a { color: #E136C4; text-decoration: none; border-bottom: 1px solid rgba(225,54,196,0.5); }
+.post-content blockquote { border-left: 3px solid #E136C4; padding-left: 24px; margin: 48px 0; font-family: "zeitung", "transat", "Jost", sans-serif; font-style: italic; font-weight: 100; font-synthesis: none; font-size: 22px; line-height: 1.6; color: #fff; }
 
 /* Single images: large, inline, full width of text column */
 .post-content > p > img:only-child,
@@ -186,7 +186,7 @@
 .post-content .carousel-btn--next { right: 18px; }
 .post-content .carousel-dots { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .post-content .carousel-dot { width: 8px; height: 8px; border-radius: 50%; border: 0; background: #444; cursor: pointer; padding: 0; }
-.post-content .carousel-dot.is-active { background: #E12BC0; }
+.post-content .carousel-dot.is-active { background: #E136C4; }
 
 @media (max-width: 900px) {
   .post-content .gallery--carousel .carousel-slide {
