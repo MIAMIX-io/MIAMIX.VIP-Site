@@ -84,7 +84,7 @@ export default {
       parts: [{ text: pageContext + messages[messages.length - 1].text }]
     });
 
-    const model = "gemini-2.5-flash";
+    const model = "gemini-3-flash-preview";
     const apiUrl = new URL(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`);
     apiUrl.searchParams.set("key", env.GEMINI_API_KEY);
 
