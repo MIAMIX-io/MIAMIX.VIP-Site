@@ -1,6 +1,6 @@
 # Homepage settings. Edit here instead of the HTML.
 
-gemini_worker_url: ""
+gemini_worker_url: "https://miamix-gemini-proxy.robert-249.workers.dev/api/chat"
 hero:
   title: "50th Annual Art Deco Weekend"
   subtitle: "JANUARY 15–17, 2027 • OCEAN DRIVE, MIAMI BEACH"
