@@ -1,5 +1,5 @@
 /* channel.css : all channel landing pages - matches site
-   Jost 200/300, black, pink #E12BC0 only for accents */
+   Transat / Zeitung / Gotti Variable, black / #292524 stone, pink #E136C4 only for accents */
 
 body { background: #000; color: #fff; font-family: 'transat', 'Jost', 'Montserrat', sans-serif; font-weight: 300; }
 
@@ -23,10 +23,10 @@ body { background: #000; color: #fff; font-family: 'transat', 'Jost', 'Montserra
 .ch-hero-content {
   position: relative; z-index: 2; max-width: 760px; width: 100%; margin: 0 auto 0 0;
   background: rgba(0,0,0,.42); backdrop-filter: blur(4px);
-  padding: 28px 28px 24px; border-radius: 12px; border-left: 3px solid #E12BC0;
+  padding: 28px 28px 24px; border-radius: 12px; border-left: 3px solid #E136C4;
 }
 .ch-eyebrow {
-  margin: 0 0 12px; color: #E12BC0;
+  margin: 0 0 12px; color: #E136C4;
   font-size: .85rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase;
   text-shadow: 0 1px 8px rgba(0,0,0,.9);
 }
@@ -46,7 +46,7 @@ body { background: #000; color: #fff; font-family: 'transat', 'Jost', 'Montserra
 /* Left-aligned to line up with Latest Stories / Curated Lifestyle / grid */
 .channel-intro { padding: 64px 0 0; background: #292524; }
 .intro-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; text-align: left; }
-.intro-eyebrow { margin: 0 0 12px; color: #E12BC0; font-size: .85rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; }
+.intro-eyebrow { margin: 0 0 12px; color: #E136C4; font-size: .85rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; }
 .intro-eyebrow span { color: #fff; }
 .intro-inner h2 { margin: 0 0 18px; font-weight: 200; font-size: clamp(1.6rem, 4vw, 2.2rem); letter-spacing: .12em; text-transform: uppercase; line-height: 1.2; }
 .intro-inner p:last-child { margin: 0; color: #e6e6e6; font-size: 1.05rem; line-height: 1.8; max-width: 640px; }
@@ -73,7 +73,7 @@ body { background: #000; color: #fff; font-family: 'transat', 'Jost', 'Montserra
 }
 .card {
   background: #0F0F0F;
-  border: 1px solid rgba(225,43,192,.3);
+  border: 1px solid rgba(225,54,196,.3);
   border-radius: 16px;
   overflow: hidden;
   display: flex;
@@ -84,7 +84,7 @@ body { background: #000; color: #fff; font-family: 'transat', 'Jost', 'Montserra
 }
 
 .card:hover {
-  border-color: #E12BC0;
+  border-color: #E136C4;
   transform: translateY(-4px);
   box-shadow: 0 16px 34px rgba(0,0,0,.55);
 }
@@ -93,11 +93,11 @@ body { background: #000; color: #fff; font-family: 'transat', 'Jost', 'Montserra
 .card-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.25,.46,.45,.94); display: block; }
 .card:hover .card-media img { transform: scale(1.05); }
 .card-content { padding: 32px 28px 36px; display: flex; flex-direction: column; gap: 12px; }
-.card-eyebrow { font-size: 11px; color: #E12BC0; text-transform: uppercase; letter-spacing: 3px; font-weight: 400; margin: 0; }
+.card-eyebrow { font-size: 11px; color: #E136C4; text-transform: uppercase; letter-spacing: 3px; font-weight: 400; margin: 0; }
 .card-title { font-size: 22px; font-weight: 200; line-height: 1.2; margin: 0; color: #fff; }
-.card:hover .card-title { color: #E12BC0; }
+.card:hover .card-title { color: #E136C4; }
 .card-sub { font-size: 14px; color: #bbb; text-transform: none; letter-spacing: 0; font-weight: 300; line-height: 1.55; margin: 0; }
-.card-read { font-size: 11px; color: #E12BC0; letter-spacing: 2px; margin-top: 6px; }
+.card-read { font-size: 11px; color: #E136C4; letter-spacing: 2px; margin-top: 6px; }
 .channel-empty { text-align: center; color: #aaa; font-size: 1rem; letter-spacing: .04em; padding: 40px 0; }
 
 /* ---------- MOBILE - hero + grid only, nav lives in site.css ---------- */
@@ -165,8 +165,8 @@ body { background: #000; color: #fff; font-family: 'transat', 'Jost', 'Montserra
   background:
     linear-gradient(to top, #000 0%, rgba(0,0,0,.6) 8%, rgba(0,0,0,0) 22%),
     radial-gradient(90% 75% at 100% 100%, rgba(150,40,210,.42) 0%, rgba(150,40,210,0) 62%),
-    radial-gradient(110% 85% at 0% 100%, rgba(225,43,192,.58) 0%, rgba(225,43,192,0) 62%),
-    radial-gradient(70% 55% at 88% 0%, rgba(225,43,192,.16) 0%, rgba(225,43,192,0) 70%),
+    radial-gradient(110% 85% at 0% 100%, rgba(225,54,196,.58) 0%, rgba(225,54,196,0) 62%),
+    radial-gradient(70% 55% at 88% 0%, rgba(225,54,196,.16) 0%, rgba(225,54,196,0) 70%),
     radial-gradient(ellipse at center, rgba(0,0,0,0) 50%, rgba(0,0,0,.35) 100%),
     linear-gradient(to top, rgba(0,0,0,.6) 0%, rgba(0,0,0,.2) 45%, rgba(0,0,0,.12) 75%, rgba(0,0,0,.35) 100%);
 }
@@ -176,7 +176,7 @@ body { background: #000; color: #fff; font-family: 'transat', 'Jost', 'Montserra
   -webkit-text-fill-color: var(--primary-pink) !important;
   -webkit-text-stroke: 0 !important;
   background: none !important;
-  text-shadow: 0 0 40px rgba(225,43,192,.6), 0 2px 20px rgba(0,0,0,.8);
+  text-shadow: 0 0 40px rgba(225,54,196,.6), 0 2px 20px rgba(0,0,0,.8);
 }
 
 body.fashion .channel-content .card-grid,

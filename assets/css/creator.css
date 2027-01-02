@@ -130,19 +130,19 @@
   height: 1px;
   z-index: 2;
   pointer-events: none;
-  background: linear-gradient(90deg, rgba(225,43,192,0) 0%, rgba(225,43,192,.75) 50%, rgba(225,43,192,0) 100%);
-  box-shadow: 0 0 22px rgba(225,43,192,.45);
+  background: linear-gradient(90deg, rgba(225,54,196,0) 0%, rgba(225,54,196,.75) 50%, rgba(225,54,196,0) 100%);
+  box-shadow: 0 0 22px rgba(225,54,196,.45);
 }
 
 .curated-page .romina-hero {
-  background: radial-gradient(70% 90% at 88% 15%, rgba(225,43,192,.16) 0%, rgba(225,43,192,0) 65%), #000;
+  background: radial-gradient(70% 90% at 88% 15%, rgba(225,54,196,.16) 0%, rgba(225,54,196,0) 65%), #000;
 }
 .curated-page .bio { background: #000; }
 
 .curated-page .romina-strip,
 .curated-page .mid-break,
 .curated-page .curated-stories {
-  background: linear-gradient(180deg, #2b2a28 0%, #1f1e1d 100%);
+  background: linear-gradient(180deg, #292524 0%, #1f1e1d 100%);
   box-shadow: inset 0 44px 60px -44px rgba(0,0,0,.7), inset 0 -44px 60px -44px rgba(0,0,0,.7);
 }
 
@@ -154,7 +154,7 @@
 .curated-page .romina-hero-single { max-width: 760px; margin: 0 auto; }
 
 .curated-page .romina-eyebrow {
-  color: #E12BC0;
+  color: #E136C4;
   font-size: 14px;
   letter-spacing: 3px;
   text-transform: uppercase;
@@ -172,7 +172,7 @@
   color: #fff;
   margin: 0 0 28px;
 }
-.curated-page .romina-name span { color: #E12BC0; display: block; }
+.curated-page .romina-name span { color: #E136C4; display: block; }
 .curated-page .romina-byline {
   font-size: clamp(20px, 2.2vw, 28px);
   line-height: 1.2;
@@ -191,7 +191,7 @@
   margin: 0 0 36px;
 }
 .curated-page .romina-intro-block {
-  border-left: 2px solid #E12BC0;
+  border-left: 2px solid #E136C4;
   padding-left: 24px;
   margin-top: 8px;
 }
@@ -219,14 +219,14 @@
 .curated-page .romina-cta {
   display: inline-block;
   color: #fff;
-  border: 1px solid #E12BC0;
+  border: 1px solid #E136C4;
   padding: 12px 22px;
   font-size: 13px;
   letter-spacing: 2px;
   text-transform: uppercase;
   text-decoration: none;
 }
-.curated-page .romina-cta:hover { background: #E12BC0; }
+.curated-page .romina-cta:hover { background: #E136C4; }
 
 /* Hero headshot: top-aligned. This is the hero only, not the post cards. */
 .curated-page .portrait-wrap { position: relative; margin: 0 16px 32px 0; }
@@ -234,7 +234,7 @@
   content: "";
   position: absolute;
   inset: 18px -16px -16px 18px;
-  border: 2px solid #E12BC0;
+  border: 2px solid #E136C4;
   z-index: 0;
   pointer-events: none;
 }
@@ -269,14 +269,14 @@
   object-position: top center;
   display: block;
   background: #111;
-  border: 1px solid rgba(225,43,192,.4);
+  border: 1px solid rgba(225,54,196,.4);
   transform: none;
   box-shadow: none;
 }
 .curated-page .romina-strip .gallery-grid img:hover {
   transform: none;
   box-shadow: none;
-  border-color: rgba(225,43,192,.4);
+  border-color: rgba(225,54,196,.4);
 }
 
 /* =====================================================================
@@ -331,7 +331,7 @@
   font-weight: 100;
   font-synthesis: none;
   color: #fff;
-  border-left: 3px solid #E12BC0;
+  border-left: 3px solid #E136C4;
   padding-left: 20px;
   margin: 36px 0;
 }
@@ -360,7 +360,7 @@
   object-position: top center;
   display: block;
   background: #111;
-  border: 1px solid rgba(225,43,192,.35);
+  border: 1px solid rgba(225,54,196,.35);
   box-shadow: 0 24px 60px rgba(0,0,0,.6);
 }
 .curated-page .mid-break-figure figcaption {
@@ -368,7 +368,7 @@
   line-height: 1.6;
   font-style: italic;
   color: #fff;
-  border-left: 3px solid #E12BC0;
+  border-left: 3px solid #E136C4;
   padding-left: 20px;
   margin-top: 28px;
   max-width: 700px;
@@ -394,7 +394,7 @@
   display: block;
   width: 56px;
   height: 1px;
-  background: #E12BC0;
+  background: #E136C4;
   margin: 18px auto 0;
 }
 .curated-page .curated-stories .stories-sub {
@@ -436,7 +436,7 @@
   height: auto;
   overflow: hidden;
   background: #111;
-  border: 1px solid rgba(225,43,192,.35);
+  border: 1px solid rgba(225,54,196,.35);
   border-radius: 0;
 }
 .curated-page .curated-card__media img {
@@ -464,8 +464,8 @@
   text-decoration: none;
   text-shadow: 0 2px 10px rgba(0,0,0,0.9);
 }
-.curated-page .curated-card__title a:hover { color: #E12BC0; }
-.curated-page .curated-card:hover .curated-card__title a { color: #E12BC0; }
+.curated-page .curated-card__title a:hover { color: #E136C4; }
+.curated-page .curated-card:hover .curated-card__title a { color: #E136C4; }
 .curated-page .curated-card__excerpt {
   margin-top: 10px;
   font-size: .95rem;
@@ -477,12 +477,12 @@
 .curated-page .curated-card__read {
   margin-top: 12px;
   padding-bottom: 3px;
-  border-bottom: 1px solid #E12BC0;
+  border-bottom: 1px solid #E136C4;
   font-size: .68rem;
   font-weight: 400;
   letter-spacing: .24em;
   text-transform: uppercase;
-  color: #E12BC0;
+  color: #E136C4;
   text-decoration: none;
 }
 .curated-page .curated-card__read:hover { color: #fff; border-color: #fff; }
@@ -498,7 +498,7 @@
   background: linear-gradient(180deg, rgba(0,0,0,.92), rgba(20,0,18,.88)) !important;
   backdrop-filter: blur(20px) !important;
   -webkit-backdrop-filter: blur(20px) !important;
-  border-top: 2px solid #E12BC0 !important;
+  border-top: 2px solid #E136C4 !important;
 }
 .curated-page .main-nav .dropdown a {
   text-transform: none !important;
@@ -509,17 +509,17 @@
 
 /* =====================================================================
    ROMINA BOOKS - follows .curated-stories (stone), so returns to #000
-   Julio 2-column layout styled with MIAMIX tokens (#E12BC0, transat, zeitung)
+   Julio 2-column layout styled with MIAMIX tokens (#E136C4, transat, zeitung)
    ===================================================================== */
 .curated-page .romina-books {
-  background: radial-gradient(65% 80% at 15% 20%, rgba(225,43,192,.12) 0%, rgba(225,43,192,0) 65%), #000;
+  background: radial-gradient(65% 80% at 15% 20%, rgba(225,54,196,.12) 0%, rgba(225,54,196,0) 65%), #000;
   padding: 90px 0 110px;
 }
 
 .curated-page .romina-books-head {
   padding-bottom: 24px;
   margin-bottom: 56px;
-  border-bottom: 1px solid rgba(225,43,192,.28);
+  border-bottom: 1px solid rgba(225,54,196,.28);
 }
 
 .curated-page .romina-books-head h2 {
@@ -543,10 +543,10 @@
 .curated-page .romina-book-row + .romina-book-row {
   margin-top: 64px;
   padding-top: 64px;
-  border-top: 1px solid rgba(225,43,192,.25);
+  border-top: 1px solid rgba(225,54,196,.25);
 }
 
-/* Clickable cover with .portrait-wrap style offset #E12BC0 frame */
+/* Clickable cover with .portrait-wrap style offset #E136C4 frame */
 .curated-page .romina-book-trigger {
   appearance: none;
   background: none;
@@ -569,7 +569,7 @@
   content: "";
   position: absolute;
   inset: 14px -14px -14px 14px;
-  border: 2px solid #E12BC0;
+  border: 2px solid #E136C4;
   z-index: 0;
   pointer-events: none;
   transition: transform .35s ease;
@@ -583,7 +583,7 @@
   object-fit: cover;
   display: block;
   background: #111;
-  border: 1px solid rgba(225,43,192,.45);
+  border: 1px solid rgba(225,54,196,.45);
   box-shadow: 0 20px 50px rgba(0,0,0,.75);
   transition: transform .35s ease, box-shadow .35s ease;
 }
@@ -591,7 +591,7 @@
 .curated-page .romina-book-trigger:hover .romina-book-frame img,
 .curated-page .romina-book-trigger:focus-visible .romina-book-frame img {
   transform: translate(-4px, -4px);
-  box-shadow: 0 24px 56px rgba(225,43,192,.28);
+  box-shadow: 0 24px 56px rgba(225,54,196,.28);
 }
 
 /* "Read Preview" badge positioned cleanly below the cover & offset frame */
@@ -601,7 +601,7 @@
   margin: 26px auto 0;
   background: transparent;
   color: #fff;
-  border: 1px solid #E12BC0;
+  border: 1px solid #E136C4;
   padding: 10px 22px;
   font-size: 11px;
   letter-spacing: 2.5px;
@@ -613,7 +613,7 @@
 
 .curated-page .romina-book-trigger:hover .romina-book-badge,
 .curated-page .romina-book-trigger:focus-visible .romina-book-badge {
-  background: #E12BC0;
+  background: #E136C4;
   color: #fff;
 }
 
@@ -654,7 +654,7 @@
   font-weight: 100;
   font-synthesis: none;
   color: #fff;
-  border-left: 3px solid #E12BC0;
+  border-left: 3px solid #E136C4;
   padding-left: 20px;
   margin: 0 0 26px;
 }
@@ -702,7 +702,7 @@
 
 .curated-page .romina-book-pillars li + li::before {
   content: "·";
-  color: #E12BC0;
+  color: #E136C4;
   margin: 0 12px;
   font-weight: 500;
 }
@@ -716,7 +716,7 @@
 }
 
 .curated-page .romina-cta--solid {
-  background: #E12BC0;
+  background: #E136C4;
   color: #fff;
 }
 
@@ -732,7 +732,7 @@
 }
 
 .curated-page button.romina-cta:hover {
-  background: #E12BC0;
+  background: #E136C4;
 }
 
 .curated-page .romina-book-formats {
@@ -747,8 +747,8 @@
 .curated-page .romina-speaking-bar {
   margin-top: 64px;
   padding: 28px 32px;
-  background: linear-gradient(180deg, #2b2a28 0%, #1f1e1d 100%);
-  border: 1px solid rgba(225,43,192,.35);
+  background: linear-gradient(180deg, #292524 0%, #1f1e1d 100%);
+  border: 1px solid rgba(225,54,196,.35);
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -781,11 +781,11 @@
 
 .curated-page .romina-speaking-links a {
   padding-bottom: 3px;
-  border-bottom: 1px solid #E12BC0;
+  border-bottom: 1px solid #E136C4;
   font-size: 12px;
   letter-spacing: 2px;
   text-transform: uppercase;
-  color: #E12BC0;
+  color: #E136C4;
   text-decoration: none;
   align-self: flex-start;
 }
@@ -825,10 +825,10 @@
   max-width: 1220px;
   height: min(92vh, 880px);
   background:
-    radial-gradient(ellipse 65% 55% at 50% 45%, rgba(225,43,192,.12), transparent 70%),
+    radial-gradient(ellipse 65% 55% at 50% 45%, rgba(225,54,196,.12), transparent 70%),
     linear-gradient(180deg, #161316 0%, #09080a 100%);
-  border: 1px solid rgba(225,43,192,.5);
-  box-shadow: 0 30px 90px rgba(0,0,0,.92), 0 0 42px rgba(225,43,192,.18);
+  border: 1px solid rgba(225,54,196,.5);
+  box-shadow: 0 30px 90px rgba(0,0,0,.92), 0 0 42px rgba(225,54,196,.18);
   display: flex;
   flex-direction: column;
   color: #fff;
@@ -843,14 +843,14 @@
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  border-bottom: 1px solid rgba(225,43,192,.25);
+  border-bottom: 1px solid rgba(225,54,196,.25);
   flex-shrink: 0;
   background: transparent;
 }
 
 .romina-book-modal__foot {
   border-bottom: 0;
-  border-top: 1px solid rgba(225,43,192,.25);
+  border-top: 1px solid rgba(225,54,196,.25);
   flex-wrap: wrap;
 }
 
@@ -876,7 +876,7 @@
 }
 
 .romina-book-modal__close {
-  border: 1px solid #E12BC0;
+  border: 1px solid #E136C4;
   background: transparent;
   color: #fff;
   width: 36px;
@@ -888,7 +888,7 @@
 }
 
 .romina-book-modal__close:hover {
-  background: #E12BC0;
+  background: #E136C4;
   color: #000;
 }
 
@@ -944,7 +944,7 @@
 }
 
 .romina-page-btn {
-  border: 1px solid #E12BC0;
+  border: 1px solid #E136C4;
   color: #fff;
   background: transparent;
   width: 36px;
@@ -957,7 +957,7 @@
 }
 
 .romina-page-btn:hover:not(:disabled) {
-  background: #E12BC0;
+  background: #E136C4;
   color: #000;
 }
 
@@ -984,7 +984,7 @@
 }
 
 .romina-flip-reset {
-  border: 1px solid rgba(225,43,192,.55);
+  border: 1px solid rgba(225,54,196,.55);
   background: transparent;
   color: #ff8fe6;
   padding: 6px 14px;
@@ -996,8 +996,8 @@
 }
 
 .romina-flip-reset:hover {
-  background: #E12BC0;
-  border-color: #E12BC0;
+  background: #E136C4;
+  border-color: #E136C4;
   color: #fff;
 }
 
@@ -1028,7 +1028,7 @@
     background: linear-gradient(180deg, rgba(0,0,0,.96), rgba(20,0,18,.92)) !important;
     backdrop-filter: blur(20px) !important;
     -webkit-backdrop-filter: blur(20px) !important;
-    border-top: 2px solid #E12BC0 !important;
+    border-top: 2px solid #E136C4 !important;
   }
 
   /* Books & 3D Modal mobile adjustments */
@@ -1125,7 +1125,7 @@
    ROMINA PODCAST CAROUSEL (.rn-show / .rn-label)
    ===================================================================== */
 .rn-show {
-  --pink: #e136c4;
+  --pink: #E136C4;
   scroll-margin-top: 86px;
   padding: clamp(42px,5vw,68px) 0;
   text-align: center;
@@ -1140,7 +1140,7 @@
 }
 .rn-show h2 { font: 300 clamp(30px,5vw,58px)/1.15 transat,Jost,sans-serif; margin: 10px 0 0; }
 .rn-show h2 span { color: var(--pink); }
-.rn-show em { font-family: zeitung,Georgia,serif; }
+.rn-show em { font-family: "zeitung", "transat", "Jost", sans-serif; }
 .rn-stage {
   display: flex;
   overflow-x: auto;
@@ -1157,7 +1157,7 @@
   object-fit: cover;
   box-shadow: 0 0 25px #e136c425;
 }
-.rn-card h3 { color: white; font: 400 clamp(18px,2vw,24px)/1.24 zeitung,Georgia,serif; margin: 7px 0; }
+.rn-card h3 { color: white; font: 400 clamp(18px,2vw,24px)/1.24 "zeitung", "transat", "Jost", sans-serif; margin: 7px 0; }
 .rn-ready .rn-stage {
   display: grid;
   grid-template-columns: 100%;
@@ -1197,7 +1197,7 @@
   position: absolute; bottom: 14px; right: 14px;
   display: grid; place-items: center; width: 54px; height: 54px;
   padding: 0; border: 1px solid #fff9; border-radius: 50%;
-  background: #e136c4; color: #120913; cursor: pointer;
+  background: #E136C4; color: #120913; cursor: pointer;
   box-shadow: 0 3px 16px #0008;
 }
 .current .rn-play:hover { background: #ff8fe6; }

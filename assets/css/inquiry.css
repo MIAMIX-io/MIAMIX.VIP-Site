@@ -2,7 +2,7 @@
 .iq-section h2 { margin-bottom: 22px; }
 .iq-section > div { align-self: start; }
 .iq-section .iq-contact { display: inline-block; margin-top: 22px; color: var(--primary-pink); }
-.mx-inquiry { --accent: #e12bc0; color-scheme: dark; color: white; display: grid; gap: 26px; min-width: 0; font: 300 1rem/1.45 transat,Jost,sans-serif; }
+.mx-inquiry { --accent: #E136C4; color-scheme: dark; color: white; display: grid; gap: 26px; min-width: 0; font: 300 1rem/1.45 transat,Jost,sans-serif; }
 .mx-inquiry [hidden] { display: none !important; }
 .mx-inquiry fieldset { border: 0; padding: 0; min-width: 0; margin: 0; }
 .mx-inquiry > fieldset { border-top: 1px solid #444; }

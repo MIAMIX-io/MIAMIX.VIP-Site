@@ -1,5 +1,5 @@
 /* MIAMIX homepage: hero, streaming-style rows, posters, services.
-   Direction: razor-thin type (Jost 200/300), high contrast, minimal. */
+   Direction: Transat / Zeitung / Gotti Variable (Jost fallback), high contrast, minimal. */
 
 .hero, .rows, .services-wrapper { font-family: 'transat', 'Jost', 'Montserrat', sans-serif; -webkit-font-smoothing: antialiased; }
 
@@ -28,17 +28,17 @@
    index.html uses .hero-badge + plain h1/p, NOT .hero-eyebrow/.hero-title,
    so style those exact selectors here. */
 .hero-content { position: relative; z-index: 2; max-width: 760px; margin: 0; padding: 8px 0 0; text-align: left; align-self: flex-start; }
-.hero-content .hero-badge { display: inline-block; margin-bottom: 20px; font-size: .9rem; font-weight: 400; letter-spacing: .3em; text-transform: uppercase; color: var(--primary-pink, #E12BC0); }
+.hero-content .hero-badge { display: inline-block; margin-bottom: 20px; font-size: .9rem; font-weight: 400; letter-spacing: .3em; text-transform: uppercase; color: var(--primary-pink, #E136C4); }
 .hero-content h1 { margin: 0 0 16px; font-size: clamp(2.75rem, 6vw, 4.8rem); font-weight: 200; letter-spacing: .05em; line-height: 1.05; text-transform: uppercase; color: #fff; }
 .hero-content p { margin: 0 0 8px; font-size: clamp(1rem, 1.6vw, 1.3rem); font-weight: 300; font-style: italic; line-height: 1.6; letter-spacing: .04em; color: #e6e6e6; }
-.hero-eyebrow { display: block; margin-bottom: 20px; font-size: .9rem; font-weight: 400; letter-spacing: .3em; text-transform: uppercase; color: var(--primary-pink, #E12BC0); }
+.hero-eyebrow { display: block; margin-bottom: 20px; font-size: .9rem; font-weight: 400; letter-spacing: .3em; text-transform: uppercase; color: var(--primary-pink, #E136C4); }
 .hero h1, .hero p { max-width: 760px; text-shadow: 0 2px 18px rgba(0,0,0,.55); }
 .hero-btn {   /* same look as Request Staff */
     position: static; display: inline-block; margin-top: 32px; padding: 16px 36px;
-    background: var(--primary-pink, #E12BC0); color: #fff; border: 1px solid var(--primary-pink, #E12BC0);
+    background: var(--primary-pink, #E136C4); color: #fff; border: 1px solid var(--primary-pink, #E136C4);
     font-size: .85rem; font-weight: 400; letter-spacing: .25em; text-transform: uppercase; transition: all .3s ease;
 }
-.hero-btn:hover { background: #000; color: var(--primary-pink, #E12BC0); }
+.hero-btn:hover { background: #000; color: var(--primary-pink, #E136C4); }
 @keyframes hero-drift { from { background-position: 0% 0; } to { background-position: 100% 0; } }
 @media (prefers-reduced-motion: reduce) { .hero::before { animation: none; } }
 
@@ -162,7 +162,7 @@
 
 /* --- SERVICES (modern, minimal) --- */
 .services-wrapper {
-    --magenta: var(--primary-pink, #E12BC0);
+    --magenta: var(--primary-pink, #E136C4);
     --line: #444;
     position: relative; isolation: isolate; overflow: hidden;
     background: var(--bg-dark-grey);
@@ -180,7 +180,7 @@
     background:
       linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.78) 55%, rgba(0,0,0,.55) 100%),
       linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,.15) 50%, rgba(0,0,0,.45) 100%),
-      radial-gradient(80% 90% at 50% 40%, rgba(225,43,192,.10) 0%, rgba(0,0,0,0) 60%);
+      radial-gradient(80% 90% at 50% 40%, rgba(225,54,196,.10) 0%, rgba(0,0,0,0) 60%);
     backdrop-filter: blur(1px);
     -webkit-backdrop-filter: blur(1px);
 }
@@ -221,7 +221,7 @@
 .rows .row, .rows .poster { --accent: var(--primary-pink) !important; }
 
 .rows > .row:nth-child(odd)  { background: #000; }
-.rows > .row:nth-child(even) { background: #2b2a28; }
+.rows > .row:nth-child(even) { background: #292524; }
 
 .rows > .row + .row { border-top: 1px solid var(--primary-pink); }
 .rows .poster-img { border-color: color-mix(in srgb, var(--primary-pink) 55%, transparent); }
@@ -286,11 +286,11 @@
   height: 210px !important;
   padding: 22px !important;
   background: #000 !important;
-  border: 1px solid rgba(225,43,192,.35) !important;
+  border: 1px solid rgba(225,54,196,.35) !important;
   box-sizing: border-box !important;
   overflow: hidden !important;
 }
-.brand-logos .partner-tile--light { background: #f5f1e8 !important; }
+.brand-logos .partner-tile--light { background: #E7E5E4 !important; }
 .brand-logos .partner-tile img,
 .brand-logos > img {
   width: auto !important;

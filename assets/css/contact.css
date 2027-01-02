@@ -1,12 +1,12 @@
 /* contact.css : contact page, styled to match MIAMIX site
-   Jost 200/300, black / stone, pink #E12BC0 only for accents */
+   Transat / Zeitung / Gotti Variable, black / #292524 stone, pink #E136C4 only for accents */
 
-:root { --accent: #E12BC0; --line: #444; --field: #0a0a0a; --mute: #ccc; }
+:root { --accent: #E136C4; --line: #444; --field: #0a0a0a; --mute: #ccc; }
 
 body.contact {
   margin: 0;
   background:
-    radial-gradient(900px 320px at 6% 0%, rgba(225,43,192,.16), transparent 70%),
+    radial-gradient(900px 320px at 6% 0%, rgba(225,54,196,.16), transparent 70%),
     #000;
   color: #fff;
   font-family: 'transat', 'Jost', 'Montserrat', sans-serif;
@@ -123,7 +123,7 @@ body.contact ::selection { background: var(--accent); color: #fff; }
 .contact-form input:focus,
 .contact-form textarea:focus {
   outline: none; border-color: var(--accent); background: #000;
-  box-shadow: 0 0 0 2px rgba(225,43,192,.25);
+  box-shadow: 0 0 0 2px rgba(225,54,196,.25);
 }
 
 .contact-form .hp { position: absolute; left: -9999px; height: 0; width: 0; opacity: 0; }
@@ -135,14 +135,14 @@ body.contact ::selection { background: var(--accent); color: #fff; }
   background: var(--accent);
   color: #fff;
   border: 1px solid var(--accent);
-  box-shadow: 0 0 20px rgba(225,43,192,.4);
+  box-shadow: 0 0 20px rgba(225,54,196,.4);
   font: 500 .9rem 'transat', 'Jost', 'Montserrat', sans-serif;
   letter-spacing: .28em;
   text-transform: uppercase;
   cursor: pointer;
   transition: background .3s, color .3s, box-shadow .3s;
 }
-.contact-submit:hover { background: #000; color: var(--accent); box-shadow: 0 0 30px rgba(225,43,192,.6); }
+.contact-submit:hover { background: #000; color: var(--accent); box-shadow: 0 0 30px rgba(225,54,196,.6); }
 .contact-submit:disabled { opacity: .6; cursor: default; }
 
 .contact-status {

@@ -4,7 +4,7 @@
   flex: none;
   aspect-ratio: 3 / 4;
   max-height: 68vh;
-  border-color: rgba(225,43,192,.28);
+  border-color: rgba(225,54,196,.28);
 }
 .curated-page .curated-card__body {
   flex: 1;
@@ -13,7 +13,7 @@
   align-items: flex-start;
   padding: 18px;
   background: #191817;
-  border-top: 1px solid #e136c4;
+  border-top: 1px solid #E136C4;
 }
 .curated-page .curated-card__meta {
   margin-bottom: 8px;
@@ -38,7 +38,7 @@
   letter-spacing: .22em;
   color: rgba(255,255,255,.7);
 }
-.curated-page .curated-card__read:hover { color: #E12BC0; border-color: transparent; }
+.curated-page .curated-card__read:hover { color: #E136C4; border-color: transparent; }
 @media (max-width: 900px) {
   .curated-page .curated-card__media { max-height: 62vh; }
   .curated-page .curated-card__body { padding: 16px; }
