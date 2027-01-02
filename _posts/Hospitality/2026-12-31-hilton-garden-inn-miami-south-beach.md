@@ -35,12 +35,15 @@ published: true
 <p>As part of the internationally recognized Hilton family, the hotel offers a hospitality experience designed for travelers seeking comfort, convenience, and a strategic location from which to enjoy the city. Its hotel identity blends naturally into a destination that welcomes both leisure travelers and business visitors.</p>
 <p>The guest experience is also shaped by the smallest details: a welcoming front desk, clear information about available services, and a dedicated team committed to making every stay memorable. In the hospitality industry, genuine human connection remains one of the most valuable differentiators.</p>
 </section>
-<div class="pair">
-<figure class=""><a href="/images/hospitality/hilton-garden-inn/reception.jpg" aria-label="Enlarge photo: A member of the front desk team takes a call."><img src="/images/hospitality/hilton-garden-inn/reception.jpg" alt="A member of the front desk team takes a call." loading="lazy"></a><figcaption class="post-hero-meta">A member of the front desk team takes a call.</figcaption></figure>
-<figure class=""><a href="/images/hospitality/hilton-garden-inn/lobby.jpg" aria-label="Enlarge photo: The lobby reception desk and pantry."><img src="/images/hospitality/hilton-garden-inn/lobby.jpg" alt="The lobby reception desk and pantry." loading="lazy"></a><figcaption class="post-hero-meta">The lobby reception desk and pantry.</figcaption></figure>
+<div class="pair pair--portrait">
+<figure class=""><a href="/images/hospitality/hilton-garden-inn/entrance.jpg" aria-label="Enlarge photo: Illuminated steps lead up to the hotel entrance."><img src="/images/hospitality/hilton-garden-inn/entrance.jpg" alt="Illuminated steps lead up to the hotel entrance." loading="lazy"></a><figcaption class="post-hero-meta">Illuminated steps lead up to the hotel entrance.</figcaption></figure>
+<figure class=""><a href="/images/hospitality/hilton-garden-inn/desk-staff.jpg" aria-label="Enlarge photo: A member of the front desk team assists guests at reception."><img src="/images/hospitality/hilton-garden-inn/desk-staff.jpg" alt="A member of the front desk team assists guests at reception." loading="lazy"></a><figcaption class="post-hero-meta">A member of the front desk team assists guests at reception.</figcaption></figure>
 </div>
 <blockquote aria-hidden="true">“In the hospitality industry, genuine human connection remains one of the most valuable differentiators.”</blockquote>
-<figure class=""><a href="/images/hospitality/hilton-garden-inn/lounge.jpg" aria-label="Enlarge photo: A communal table beside the lounge windows."><img src="/images/hospitality/hilton-garden-inn/lounge.jpg" alt="A communal table beside the lounge windows." loading="lazy"></a><figcaption class="post-hero-meta">A communal table beside the lounge windows.</figcaption></figure>
+<div class="pair pair--portrait">
+<figure class=""><a href="/images/hospitality/hilton-garden-inn/reception.jpg" aria-label="Enlarge photo: A member of the front desk team takes a call."><img src="/images/hospitality/hilton-garden-inn/reception.jpg" alt="A member of the front desk team takes a call." loading="lazy"></a><figcaption class="post-hero-meta">A member of the front desk team takes a call.</figcaption></figure>
+<figure class=""><a href="/images/hospitality/hilton-garden-inn/story-poster.jpg" aria-label="Enlarge photo: A Stay With a Story — the 1935 Embassy Hotel heritage overview."><img src="/images/hospitality/hilton-garden-inn/story-poster.jpg" alt="A Stay With a Story — the 1935 Embassy Hotel heritage overview." loading="lazy"></a><figcaption class="post-hero-meta">A Stay With a Story — the 1935 Embassy Hotel heritage overview.</figcaption></figure>
+</div>
 <section id="staying">
 <h2><span class="tag eyebrow">03</span>Staying in South Beach</h2>
 <p>The hotel’s location provides convenient access to the surrounding Miami Beach area, from its beautiful beaches to its shopping districts, restaurants, and architectural landmarks. Collins Avenue also offers a direct connection to the distinctive urban character of this neighborhood, where the South Florida lifestyle comes to life at every turn.</p>
@@ -63,5 +66,6 @@ published: true
 <figure class=""><a href="/images/hospitality/hilton-garden-inn/room.jpg" aria-label="Enlarge photo: A guest room overlooking the ocean."><img src="/images/hospitality/hilton-garden-inn/room.jpg" alt="A guest room overlooking the ocean." loading="lazy"></a><figcaption class="post-hero-meta">A guest room overlooking the ocean.</figcaption></figure>
 <figure class=""><a href="/images/hospitality/hilton-garden-inn/double.jpg" aria-label="Enlarge photo: Sunset light in a double room."><img src="/images/hospitality/hilton-garden-inn/double.jpg" alt="Sunset light in a double room." loading="lazy"></a><figcaption class="post-hero-meta">Sunset light in a double room.</figcaption></figure>
 </div>
+{% include gallery.html type="carousel" folder="/images/hospitality/hilton-garden-inn" images="south-beach-aerial.jpg|lounge.jpg|lobby.jpg|collins-day.jpg|facade-day.jpg|facade-sunset.jpg|facade-night.jpg" %}
 </section>
 </article>
