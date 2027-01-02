@@ -1,7 +1,46 @@
-name: MIAMIX IO
-title: MIAMIX IO
-description: "MIAMIX - Curated stories on sports, fashion, culture, travel, hospitality, health and Miami lifestyle."
-url: "https://miamix.io"
-defaults: [{scope: {path: "", type: "posts"}, values: {layout: "post"}}]
-permalink: /:slug/
-timezone: America/New_York
+# Homepage settings. Edit here instead of the HTML.
+
+gemini_worker_url: ""
+hero:
+  title: "50th Annual Art Deco Weekend"
+  subtitle: "JANUARY 15–17, 2027 • OCEAN DRIVE, MIAMI BEACH"
+  cta_text: "Plan Your Weekend"
+  cta_url: https://artdecoweekend.org
+  image: /assets/hero/miamix-art-deco.webp
+
+latest:
+  eyebrow: "Just Dropped"
+  title: "Latest Stories"
+  tagline: "The newest from every MIAMIX channel."
+  accent: "#d9008d"
+  count: 12
+
+featured:
+  eyebrow: "Spotlight"
+  title: "Featured Partners"
+  tagline: "Brands and organizations we're proud to showcase."
+  accent: "#e0a800"
+
+services:
+  eyebrow: "Work With Us"
+  title: "Stories that move people"
+  intro: "MIAMIX is a full-service creative agency. We produce the video, content and campaigns that put brands in front of Miami and beyond."
+  cta_text: "Start a project"
+  cta_url: /contact
+  items:
+    - title: "Video Design"
+      text: "Visually striking narratives that capture your brand's essence on every platform."
+      link: /services/video-design/
+      icon: video
+    - title: "Content Creation"
+      text: "Concept to execution: tailored content that resonates with your audience."
+      link: /services/content-creation/
+      icon: content
+    - title: "Marketing Strategy"
+      text: "Data-driven plans that raise visibility and turn viewers into loyal customers."
+      link: /services/marketing-strategy/
+      icon: strategy
+    - title: "Events & Staffing"
+      text: "Professional waitstaff, bartenders and hospitality teams for events across Miami."
+      link: /events
+      icon: events
